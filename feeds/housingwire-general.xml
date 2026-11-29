@@ -12,7 +12,7 @@
 	<atom:link href="https://www.housingwire.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.housingwire.com/</link>
 	<description>HousingWire is the nation&#039;s most influential source of news and information on housing and mortgage lending.</description>
-	<lastBuildDate>Fri, 27 Nov 2026 21:46:50 +0000</lastBuildDate>
+	<lastBuildDate>Sat, 28 Nov 2026 18:54:50 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,26 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">165477913</site>	<item>
+		<title>AI vs. housing: A battle for the direction of mortgage rates in 2027</title>
+		<link>https://www.housingwire.com/articles/ai-stocks-mortgage-rates-yield/</link>
+					<comments>https://www.housingwire.com/articles/ai-stocks-mortgage-rates-yield/#respond</comments>
+		
+		<dc:creator><![CDATA[Logan Mohtashami]]></dc:creator>
+		<pubDate>Sat, 28 Nov 2026 18:51:23 +0000</pubDate>
+				<category><![CDATA[Housing Market]]></category>
+		<category><![CDATA[Mortgage Rates]]></category>
+		<category><![CDATA[Housing Market Tracker]]></category>
+		<category><![CDATA[HWmember]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=612636</guid>
+
+					<description><![CDATA[<p>Market volatility has made the spreads worse recently while keeping mortgage rates calm</p>]]></description>
+		
+					<wfw:commentRss>https://www.housingwire.com/articles/ai-stocks-mortgage-rates-yield/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">612636</post-id>	</item>
+		<item>
 		<title>Will the Anthropic IPO supercharge San Francisco’s already-hot housing market?</title>
 		<link>https://www.housingwire.com/articles/anthropic-ipo-sf-housing/</link>
 					<comments>https://www.housingwire.com/articles/anthropic-ipo-sf-housing/#respond</comments>
@@ -218,24 +238,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">612423</post-id>	</item>
-		<item>
-		<title>6 best online real estate courses in New York for 2026</title>
-		<link>https://www.housingwire.com/articles/6-best-online-real-estate-courses-in-new-york-for-2026/</link>
-					<comments>https://www.housingwire.com/articles/6-best-online-real-estate-courses-in-new-york-for-2026/#comments</comments>
-		
-		<dc:creator><![CDATA[Sara Stover, Gina Baker]]></dc:creator>
-		<pubDate>Fri, 27 Nov 2026 06:00:00 +0000</pubDate>
-				<category><![CDATA[Real Estate Education]]></category>
-		<category><![CDATA[Vetted by HousingWire]]></category>
-		<category><![CDATA[Real Estate Licensing]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=612430</guid>
-
-					<description><![CDATA[<p>Looking to become a real estate agent in New York State? We've researched the best online real estate courses in New York to help you ace the state exam and set you up for success. </p>]]></description>
-		
-					<wfw:commentRss>https://www.housingwire.com/articles/6-best-online-real-estate-courses-in-new-york-for-2026/feed/</wfw:commentRss>
-			<slash:comments>409284</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">612430</post-id>	</item>
 	</channel>
 </rss>
