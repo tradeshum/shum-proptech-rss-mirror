@@ -12,7 +12,7 @@
 	<atom:link href="https://geekestateblog.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://geekestateblog.com/</link>
 	<description></description>
-	<lastBuildDate>Mon, 23 Nov 2026 03:21:35 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 30 Nov 2026 19:04:55 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,42 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">22008561</site>	<item>
+		<title>Meet the Real Estate Tech Entrepreneur: Nick Roe from RoostHaven</title>
+		<link>https://geekestateblog.com/meet-the-real-estate-tech-entrepreneur-nick-roe-from-roosthaven/</link>
+		
+		<dc:creator><![CDATA[Geek Estate Team]]></dc:creator>
+		<pubDate>Mon, 30 Nov 2026 19:02:37 +0000</pubDate>
+				<category><![CDATA[Entrepreneurs and Tech]]></category>
+		<category><![CDATA[Founder Interview]]></category>
+		<category><![CDATA[re tech entrepreneur interview]]></category>
+		<guid isPermaLink="false">https://geekestateblog.com/?p=24582</guid>
+
+					<description><![CDATA[<p>In our latest real estate tech entrepreneur interview, we’re speaking with Nick Roe from RoostHaven. Without further ado… 1. Who are you and what do you do? I&#8217;m Nick Roe, co-founder and CEO of RoostHaven. RoostHaven is where real estate deals get done — a...</p>
+<p>The post <a href="https://geekestateblog.com/meet-the-real-estate-tech-entrepreneur-nick-roe-from-roosthaven/">Meet the Real Estate Tech Entrepreneur: Nick Roe from RoostHaven</a> appeared first on <a href="https://geekestateblog.com">GeekEstate Blog</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p>In our latest real estate tech entrepreneur interview, we’re speaking with Nick Roe from <a href="https://www.roosthaven.com/">RoostHaven</a>.</p>
+<p>Without further ado…</p>
+<p><img fetchpriority="high" decoding="async" class="alignright size-medium wp-image-24583" src="http://geekestateblog.com/wp-content/uploads/2026/11/nick-roe-300x300.jpg" alt="" width="300" height="300" srcset="https://geekestateblog.com/wp-content/uploads/2026/11/nick-roe-300x300.jpg 300w, https://geekestateblog.com/wp-content/uploads/2026/11/nick-roe-1024x1024.jpg 1024w, https://geekestateblog.com/wp-content/uploads/2026/11/nick-roe-150x150.jpg 150w, https://geekestateblog.com/wp-content/uploads/2026/11/nick-roe-768x768.jpg 768w, https://geekestateblog.com/wp-content/uploads/2026/11/nick-roe-570x570.jpg 570w, https://geekestateblog.com/wp-content/uploads/2026/11/nick-roe-500x500.jpg 500w, https://geekestateblog.com/wp-content/uploads/2026/11/nick-roe-1000x1000.jpg 1000w, https://geekestateblog.com/wp-content/uploads/2026/11/nick-roe-700x700.jpg 700w, https://geekestateblog.com/wp-content/uploads/2026/11/nick-roe.jpg 1080w" sizes="(max-width: 300px) 100vw, 300px" /></p>
+<p><strong>1. Who are you and what do you do?</strong></p>
+<p>I&#8217;m Nick Roe, co-founder and CEO of RoostHaven. RoostHaven is where real estate deals get done — a brokerage-agnostic platform where buyers, sellers, and their agents keep the whole transaction in one place: tours, disclosures, offers, and an AI assistant that knows the deal. My co-founder Abhishek comes from Auction.com and Trulia. I&#8217;m still a licensed agent, and my own team runs every listing on the platform.</p>
+<p><strong>2. What problem does your product solve?</strong></p>
+<p>A home purchase runs across email threads, texts, PDFs, and two different brokerages&#8217; portals, and none of it talks to each other. So when a buyer asks an AI chatbot the night before closing whether they can walk over a sticking door, the AI guesses. RoostHaven puts the transaction itself on the platform: agents bring their listings, buyers link to their agent, and showings, disclosures, and offers flow through one file. The AI assistant answers from the actual contract and documents and shows its sources. Because a deal always has two sides at two companies, it had to be neutral — it works across brokerages instead of stopping at one brand&#8217;s walls.</p>
+<p><strong>3. What are you most excited about right now?</strong></p>
+<p>We just won Inman&#8217;s 2026 Best of Proptech award for Conversational AI, over some much bigger names. But what I&#8217;m more excited about is what listing-side supply unlocks for consumers: when agents put showing hours and disclosures on their listings, buyers can book tours instantly and compare homes by actual disclosed condition instead of photos. No search site offers that.</p>
+<p><strong>4. What&#8217;s next for you?</strong></p>
+<p>Roost AI already works the deal as the specialist — it knows the contract, the disclosures, and the numbers. What we&#8217;re building toward is letting your own AI assistant, whatever generalist you already use, pick up those same tools and work alongside you, your agent, and Roost on the deal, under your own login and permissions. Everyone else is trying to sell you their AI; we think the deal file should be open to yours too. Longer term, the transaction layer, not the search box, is where real estate gets rebuilt.</p>
+<p><img decoding="async" class="aligncenter wp-image-24584" src="http://geekestateblog.com/wp-content/uploads/2026/11/roosthaven-screenshot-1024x576.png" alt="" width="599" height="337" srcset="https://geekestateblog.com/wp-content/uploads/2026/11/roosthaven-screenshot-1024x576.png 1024w, https://geekestateblog.com/wp-content/uploads/2026/11/roosthaven-screenshot-300x169.png 300w, https://geekestateblog.com/wp-content/uploads/2026/11/roosthaven-screenshot-768x432.png 768w, https://geekestateblog.com/wp-content/uploads/2026/11/roosthaven-screenshot-1536x864.png 1536w, https://geekestateblog.com/wp-content/uploads/2026/11/roosthaven-screenshot-700x394.png 700w, https://geekestateblog.com/wp-content/uploads/2026/11/roosthaven-screenshot-539x303.png 539w, https://geekestateblog.com/wp-content/uploads/2026/11/roosthaven-screenshot.png 1920w" sizes="(max-width: 599px) 100vw, 599px" /></p>
+<p><strong>What’s a cause you’re passionate about and why?</strong></p>
+<p>Pet adoption. Our dog Daisy and our cat Zelda are both rescues, and they&#8217;re as much a part of the family as the kids. There are too many good animals sitting in shelters waiting for someone to show up — adopt, don&#8217;t shop, and if you can&#8217;t adopt, foster or give to your local rescue.</p>
+<p><em><img decoding="async" class="alignright size-thumbnail wp-image-23187" src="http://geekestateblog.com/wp-content/uploads/2024/01/Meet-the-150x150.png" alt="" width="150" height="150" srcset="https://geekestateblog.com/wp-content/uploads/2024/01/Meet-the-150x150.png 150w, https://geekestateblog.com/wp-content/uploads/2024/01/Meet-the-300x300.png 300w, https://geekestateblog.com/wp-content/uploads/2024/01/Meet-the.png 500w" sizes="(max-width: 150px) 100vw, 150px" />Thanks to Nick for sharing his story. If you’d like to connect, <a href="https://www.linkedin.com/in/nick-roe-real/">find him on LinkedIn here</a>.</em></p>
+<p>We’re constantly looking for great real estate tech entrepreneurs to feature. If that’s you, <a href="https://crystal.geekestate.com/founder-interview-series/">all the details are here</a> — then drop us a line (community @ geekestate dot com).</p>
+<p>The post <a href="https://geekestateblog.com/meet-the-real-estate-tech-entrepreneur-nick-roe-from-roosthaven/">Meet the Real Estate Tech Entrepreneur: Nick Roe from RoostHaven</a> appeared first on <a href="https://geekestateblog.com">GeekEstate Blog</a>.</p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">24582</post-id>	</item>
+		<item>
 		<title>The Great Real Estate Rapture: Why AI Is About to Turn Your Agent Into a Historical Reenactor</title>
 		<link>https://geekestateblog.com/the-great-real-estate-rapture-why-ai-is-about-to-turn-your-agent-into-a-historical-reenactor/</link>
 		
@@ -48,7 +84,7 @@
 <p dir="ltr" data-path-to-node="2">They are catastrophically underestimating how completely AI is about to break the human brain&#8217;s tolerance for nonsense.</p>
 <p dir="ltr" data-path-to-node="3">We are already raising a generation of consumers who experience mild cardiac arrest if they have to make a phone call to order Thai food.<span class=""> Within three years,</span> your personal AI will negotiate your cable bill,<span class=""> argue with your insurance company,</span><span class=""> book your vacations,</span> and gently ghost your toxic acquaintances. You honestly think this hyper-pampered,<span class=""> friction-allergic consumer is going to wake up on a Saturday morning,</span><span class=""> put on hard pants,</span> and voluntarily spend six weeks trading passive-aggressive emails with seven different middlemen just to buy a three-bedroom ranch? <b data-path-to-node="3" data-index-in-node="567">Not a chance.</b> Consumer behavior isn&#8217;t going to &#8220;gradually evolve.&#8221; It is going to violently snap from <i class="" data-path-to-node="3" data-index-in-node="669">&#8220;high-touch emotional journey&#8221;</i> to <i data-path-to-node="3" data-index-in-node="703">&#8220;why can&#8217;t I Apple Pay this house while sitting in traffic?&#8221;</i></p>
 <p dir="ltr" data-path-to-node="4">And the second that snap happens,<span class=""> AI isn&#8217;t just going to nibble at the edges of real estate.</span><span class=""> It is going to wood-chipper the entire transaction stack—starting with the three biggest rackets in the building.</span></p>
-<p dir="ltr" data-path-to-node="4"><img fetchpriority="high" decoding="async" class="aligncenter wp-image-24579" src="http://geekestateblog.com/wp-content/uploads/2026/11/Gemini_Generated_Image_qcj03nqcj03nqcj0-1024x572.jpeg" alt="" width="600" height="335" srcset="https://geekestateblog.com/wp-content/uploads/2026/11/Gemini_Generated_Image_qcj03nqcj03nqcj0-1024x572.jpeg 1024w, https://geekestateblog.com/wp-content/uploads/2026/11/Gemini_Generated_Image_qcj03nqcj03nqcj0-300x167.jpeg 300w, https://geekestateblog.com/wp-content/uploads/2026/11/Gemini_Generated_Image_qcj03nqcj03nqcj0-768x429.jpeg 768w, https://geekestateblog.com/wp-content/uploads/2026/11/Gemini_Generated_Image_qcj03nqcj03nqcj0-1536x857.jpeg 1536w, https://geekestateblog.com/wp-content/uploads/2026/11/Gemini_Generated_Image_qcj03nqcj03nqcj0-2048x1143.jpeg 2048w, https://geekestateblog.com/wp-content/uploads/2026/11/Gemini_Generated_Image_qcj03nqcj03nqcj0-700x391.jpeg 700w" sizes="(max-width: 600px) 100vw, 600px" /></p>
+<p dir="ltr" data-path-to-node="4"><img loading="lazy" decoding="async" class="aligncenter wp-image-24579" src="http://geekestateblog.com/wp-content/uploads/2026/11/Gemini_Generated_Image_qcj03nqcj03nqcj0-1024x572.jpeg" alt="" width="600" height="335" srcset="https://geekestateblog.com/wp-content/uploads/2026/11/Gemini_Generated_Image_qcj03nqcj03nqcj0-1024x572.jpeg 1024w, https://geekestateblog.com/wp-content/uploads/2026/11/Gemini_Generated_Image_qcj03nqcj03nqcj0-300x167.jpeg 300w, https://geekestateblog.com/wp-content/uploads/2026/11/Gemini_Generated_Image_qcj03nqcj03nqcj0-768x429.jpeg 768w, https://geekestateblog.com/wp-content/uploads/2026/11/Gemini_Generated_Image_qcj03nqcj03nqcj0-1536x857.jpeg 1536w, https://geekestateblog.com/wp-content/uploads/2026/11/Gemini_Generated_Image_qcj03nqcj03nqcj0-2048x1143.jpeg 2048w, https://geekestateblog.com/wp-content/uploads/2026/11/Gemini_Generated_Image_qcj03nqcj03nqcj0-700x391.jpeg 700w" sizes="auto, (max-width: 600px) 100vw, 600px" /></p>
 <p id="p-rc_ff5aea9f1d6dc287-20" dir="ltr" data-path-to-node="5"><span class="" data-path-to-node="5,0">First, <b data-path-to-node="5,0" data-index-in-node="7">the sacred 6% commission is dead meat.</b> The original essay confidently declares that few serious observers believe the human agent will be automated out of existence</span><span class="" data-path-to-node="5,2">. That is adorable. The only reason we have been handing over $30,000 to $60,000 per transaction is that buyers were terrified of 40-page contracts and sellers were terrified of awkward conversations. Enter Agentic AI. Your AI doesn&#8217;t need a five-figure commission check to unlock a Supra lockbox, walk into a kitchen, point at a slab of stone, and whisper, <i data-path-to-node="5,2" data-index-in-node="358">&#8220;Quartz.&#8221;</i> An AI agent can analyze 500 neighborhood comps in 0.3 seconds, spot the suspiciously fresh paint job hiding a foundation crack in the basement, draft a ruthless inspection contingency at 2:14 AM, and negotiate a $15,000 seller credit without ever once asking to take a photo of you holding a giant cardboard key. Human real estate agents won&#8217;t disappear entirely—they&#8217;ll just become an artisanal novelty, like hiring a bespoke butter churner or a Victorian town crier.</span></p>
 <p dir="ltr" data-path-to-node="6">Second, <b data-path-to-node="6" data-index-in-node="8">title insurance is about to be exposed as the greatest medieval cosplay in modern finance.</b><span class=""> Right now,</span> American homebuyers fork over thousands of dollars so a title company can perform a mystical séance over dusty county courthouse records from 1978, just to make sure the previous owner&#8217;s great-uncle didn&#8217;t accidentally deed the garage to a goat. It is a glorified database lookup masquerading as a blood oath, boasting a loss ratio lower than a carnival ring-toss game. An AI doesn&#8217;t need three weeks and a $3,500 closing fee to verify who owns a plot of dirt.<span class=""> It will ingest 150 years of municipal liens,</span> probate filings, tax records, and easements,<span class=""> verify a crystal-clear chain of title,</span><span class=""> and underwrite the policy in the time it takes you to sneeze.</span><span class=""> The entire title industry is about to learn the hard way that its moat was actually just a puddle of unindexed PDFs.</span></p>
 <p id="p-rc_ff5aea9f1d6dc287-21" dir="ltr" data-path-to-node="7"><span class="" data-path-to-node="7,0">Third, <b data-path-to-node="7,0" data-index-in-node="7">the mortgage bureaucracy is going to get vaporized.</b> The essay shrugs off Zillow Home Loans growing 75% and 32% year-over-year, wondering how software can possibly change mortgages when macroeconomic interest rates run the show</span><span class="" data-path-to-node="7,2">. Easy: by firing the army of human friction standing between you and the money. Today, getting a mortgage requires submitting 47 PDFs, two years of tax returns, a hair follicle, and a signed letter of explanation detailing why your college roommate Venmoed you $48 for &#8220;nacho emergency&#8221; in 2024. Billions of dollars in origination fees, junk fees, and rate-sheet padding exist solely to pay small cities of loan officers, processors, and underwriters to stare at spreadsheets and confirm you aren&#8217;t three raccoons in a trench coat. AI underwriting crushes origination costs to near zero and approves loans in four minutes flat. Better yet, autonomous AI mortgage agents won&#8217;t stop at closing—they will stalk the bond market 24/7 and automatically refinance your house while you sleep the exact millisecond rates dip 15 basis points.</span></p>
@@ -191,7 +227,7 @@
 <li>RoadWarrior, which is a truck-safe routing app used by over 60k professional drivers. Until two weeks ago the MapQuest mobile app was ranked somewhere around No. 128 in the App Store.</li>
 </ol>
 <p>Then on August 27, an executive order renamed Lake Ontario to &#8220;Lake America&#8221; as part of the trade tensions with Canada. Google Maps changed the name. Then Apple Maps changed the name. MapQuest immediately posted a screenshot of our map on X saying “<a href="https://x.com/MapQuest/status/2093038963196117303">We’re not changing it</a>.”</p>
-<p><img decoding="async" class="aligncenter size-full wp-image-24540" src="http://geekestateblog.com/wp-content/uploads/2026/09/Screenshot-2026-09-11-at-12.49.59-PM.png" alt="We're not changing it - Lake Ontario" width="592" height="664" srcset="https://geekestateblog.com/wp-content/uploads/2026/09/Screenshot-2026-09-11-at-12.49.59-PM.png 592w, https://geekestateblog.com/wp-content/uploads/2026/09/Screenshot-2026-09-11-at-12.49.59-PM-267x300.png 267w" sizes="(max-width: 592px) 100vw, 592px" /></p>
+<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-24540" src="http://geekestateblog.com/wp-content/uploads/2026/09/Screenshot-2026-09-11-at-12.49.59-PM.png" alt="We're not changing it - Lake Ontario" width="592" height="664" srcset="https://geekestateblog.com/wp-content/uploads/2026/09/Screenshot-2026-09-11-at-12.49.59-PM.png 592w, https://geekestateblog.com/wp-content/uploads/2026/09/Screenshot-2026-09-11-at-12.49.59-PM-267x300.png 267w" sizes="auto, (max-width: 592px) 100vw, 592px" /></p>
 <p>That was it. No press release, no statement of values. Just one post (or, <a href="https://x.com/MapQuest/status/2093069649713733725">two</a>).</p>
 <p>Here is what happened next:</p>
 <ul>
@@ -233,7 +269,7 @@ Speed matters more than polish. The executive order dropped on a Wednesday. The 
 					<description><![CDATA[<p>I’m dating myself here, but there was a time when going to the movies felt relatively simple. In the 1980s, the number of movies competing for our attention was a fraction of what we have access to today. You went to the theater, or you...</p>
 <p>The post <a href="https://geekestateblog.com/when-content-becomes-infinite-humanity-becomes-scarce/">When Content Becomes Infinite, Humanity Becomes Scarce</a> appeared first on <a href="https://geekestateblog.com">GeekEstate Blog</a>.</p>
 ]]></description>
-										<content:encoded><![CDATA[<p><a href="http://geekestateblog.com/wp-content/uploads/2026/09/hal9000-im-sorry-dave.gif"><img decoding="async" class="alignnone size-full wp-image-24532" src="http://geekestateblog.com/wp-content/uploads/2026/09/hal9000-im-sorry-dave.gif" alt="" width="220" height="220" /></a></p>
+										<content:encoded><![CDATA[<p><a href="http://geekestateblog.com/wp-content/uploads/2026/09/hal9000-im-sorry-dave.gif"><img loading="lazy" decoding="async" class="alignnone size-full wp-image-24532" src="http://geekestateblog.com/wp-content/uploads/2026/09/hal9000-im-sorry-dave.gif" alt="" width="220" height="220" /></a></p>
 <p>I’m dating myself here, but there was a time when going to the movies felt relatively simple.</p>
 <p>In the 1980s, the number of movies competing for our attention was a fraction of what we have access to today. You went to the theater, or you walked the aisles of Blockbuster. There were fewer choices, and because there were fewer choices, the good stuff had a way of finding you.</p>
 <p>Then came cable. DVDs. On-demand. Streaming.</p>
@@ -429,46 +465,5 @@ Speed matters more than polish. The executive order dropped on a Wednesday. The 
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">24519</post-id>	</item>
-		<item>
-		<title>2026 REACH Commercial Scale-Up Cohort Announced</title>
-		<link>https://geekestateblog.com/2026-reach-commercial-scale-up-cohort-announced/</link>
-		
-		<dc:creator><![CDATA[Geek Estate Team]]></dc:creator>
-		<pubDate>Mon, 10 Aug 2026 15:30:37 +0000</pubDate>
-				<category><![CDATA[Entrepreneurs and Tech]]></category>
-		<category><![CDATA[Startups]]></category>
-		<category><![CDATA[centercheck]]></category>
-		<category><![CDATA[embue]]></category>
-		<category><![CDATA[hellopackage]]></category>
-		<category><![CDATA[parkquility]]></category>
-		<category><![CDATA[reach commercial]]></category>
-		<category><![CDATA[rentflow]]></category>
-		<category><![CDATA[shortlyst]]></category>
-		<category><![CDATA[sklut]]></category>
-		<category><![CDATA[snaprefund]]></category>
-		<guid isPermaLink="false">https://geekestateblog.com/?p=24515</guid>
-
-					<description><![CDATA[<p>The REACH Commercial program, backed by the National Association of Realtors and Second Century Ventures, announced the eight companies selected for its 2026 Commercial Scale-Up program: CenterCheck: store-level sales monitoring that gives retailers and shopping centers accurate sales reporting, shopper demographics, and transaction journey insights for their physical locations....</p>
-<p>The post <a href="https://geekestateblog.com/2026-reach-commercial-scale-up-cohort-announced/">2026 REACH Commercial Scale-Up Cohort Announced</a> appeared first on <a href="https://geekestateblog.com">GeekEstate Blog</a>.</p>
-]]></description>
-										<content:encoded><![CDATA[<p><img loading="lazy" decoding="async" class="aligncenter  wp-image-24096" src="http://geekestateblog.com/wp-content/uploads/2025/02/reach-commercial-1024x394.png" alt="" width="600" height="231" srcset="https://geekestateblog.com/wp-content/uploads/2025/02/reach-commercial-1024x394.png 1024w, https://geekestateblog.com/wp-content/uploads/2025/02/reach-commercial-300x116.png 300w, https://geekestateblog.com/wp-content/uploads/2025/02/reach-commercial-768x296.png 768w, https://geekestateblog.com/wp-content/uploads/2025/02/reach-commercial-700x270.png 700w, https://geekestateblog.com/wp-content/uploads/2025/02/reach-commercial.png 1200w" sizes="auto, (max-width: 600px) 100vw, 600px" /></p>
-<p>The <a href="https://nar-reach.com/reach-commercial/">REACH Commercial program</a>, backed by <a href="https://www.nar.realtor/">the National Association of Realtors</a> and <a href="http://www.secondcenturyventures.com/">Second Century Ventures</a>, announced <a href="https://www.nar.realtor/newsroom/second-century-ventures-announces-8-companies-for-2026-reach-commercial-scale-up-program">the eight companies selected for its 2026 Commercial Scale-Up program</a>:</p>
-<ul>
-<li data-list-item-id="ea3a1ee543ec37b8bd35b90301d59c6aa"><a href="https://centercheck.com/">CenterCheck</a>: store-level sales monitoring that gives retailers and shopping centers accurate sales reporting, shopper demographics, and transaction journey insights for their physical locations.</li>
-<li data-list-item-id="eff418660b08056e8ee5725542efd06f9"><a href="https://embue.com/">Embue</a>: AI-powered control and sensing that cuts apartment buildings’ utility costs by 25% within the first hour of use, giving owners immediate, measurable savings without any hardware overhaul.</li>
-<li data-list-item-id="e849bbab82babd2184033e9cf98486601"><a href="https://hellopackage.com/">HelloPackage</a>: AI-powered package management system for multifamily and student-housing communities —computer vision, driver coordination, and hands-on service—so leasing teams stay focused on leasing, not packages.</li>
-<li data-list-item-id="e139aca3a2e7eb32123dbe87f15a55340"><a href="http://www.parkquility.com/">Parkquility</a>: a license plate registration based parking management platform that maximizes net operating income for property owners while delivering a seamless, frictionless experience for drivers and visitors.</li>
-<li data-list-item-id="ebd8704d8ef76646881bd77ac16bc9eaa"><a href="https://www.therentflow.com/">RentFlow</a>: the first platform to align commercial rent with business tenant cash flow, keeping property owners paid on time while turning rent-payment and cash flow data into real-time asset intelligence.</li>
-<li data-list-item-id="e8e062429e30130447f5e883525327fca"><a href="http://www.shortlyst.us/">Shortlyst</a>: the sourcing engine for short-term retail activations, connecting property owners with vetted, activation-ready brands to fill vacant space, generate revenue, and drive foot traffic.</li>
-<li data-list-item-id="e41d231378a5174f6d66f822652f2cca1"><a href="http://www.sklut.io/">SKLUT</a>: a mobile-first facial recognition access platform networking commercial, residential, and event venues across New York City into one system, enabling seamless entry and exit from a single mobile device.</li>
-<li data-list-item-id="ea5b03857ae4fa2b882276c8428bf917c"><a href="http://www.snaprefund.io/">SnapRefund</a>: gives insurers and insurance agents payment automation that streamlines refunds and improves operational efficiency across their claims and billing workflows.</li>
-</ul>
-<p>Congratulations to the companies selected!</p>
-<p>The post <a href="https://geekestateblog.com/2026-reach-commercial-scale-up-cohort-announced/">2026 REACH Commercial Scale-Up Cohort Announced</a> appeared first on <a href="https://geekestateblog.com">GeekEstate Blog</a>.</p>
-]]></content:encoded>
-					
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">24515</post-id>	</item>
 	</channel>
 </rss>
