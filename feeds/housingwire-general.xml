@@ -12,7 +12,7 @@
 	<atom:link href="https://www.housingwire.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.housingwire.com/</link>
 	<description>HousingWire is the nation&#039;s most influential source of news and information on housing and mortgage lending.</description>
-	<lastBuildDate>Mon, 30 Nov 2026 22:04:27 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 02 Dec 2026 16:58:59 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,234 +28,229 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">165477913</site>	<item>
-		<title>Older homes, flat prices: What sellers should fix before listing</title>
-		<link>https://www.housingwire.com/articles/older-homes-fix-before-listing/</link>
-					<comments>https://www.housingwire.com/articles/older-homes-fix-before-listing/#respond</comments>
+		<title>Warren Buffett dies at 96, what it means for Berkshire housing units</title>
+		<link>https://www.housingwire.com/articles/warren-buffett-dies-96-berkshire/</link>
+					<comments>https://www.housingwire.com/articles/warren-buffett-dies-96-berkshire/#respond</comments>
 		
-		<dc:creator><![CDATA[Arthur Kulchitskiy]]></dc:creator>
-		<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
-				<category><![CDATA[Contributors]]></category>
-		<category><![CDATA[Housing Market]]></category>
-		<category><![CDATA[Opinion]]></category>
-		<category><![CDATA[Construction]]></category>
-		<category><![CDATA[Housing Market Data]]></category>
-		<category><![CDATA[HWmember]]></category>
+		<dc:creator><![CDATA[Brooklee Han]]></dc:creator>
+		<pubDate>Wed, 02 Dec 2026 16:58:56 +0000</pubDate>
+				<category><![CDATA[Brokerage]]></category>
 		<category><![CDATA[Real Estate]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=612308</guid>
-
-					<description><![CDATA[<p>Portland area prices rose 1.4% in one year as construction inputs rose 7.1%, shifting more projects to credits and disclosures 
-</p>]]></description>
-		
-					<wfw:commentRss>https://www.housingwire.com/articles/older-homes-fix-before-listing/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">612308</post-id>	</item>
-		<item>
-		<title>Deed fraud gets paid at the closing table. That&#8217;s where we have to stop it.</title>
-		<link>https://www.housingwire.com/articles/deed-fraud-closing-table/</link>
-					<comments>https://www.housingwire.com/articles/deed-fraud-closing-table/#respond</comments>
-		
-		<dc:creator><![CDATA[Jon Dovidio]]></dc:creator>
-		<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
-				<category><![CDATA[Contributors]]></category>
-		<category><![CDATA[Opinion]]></category>
-		<category><![CDATA[Title]]></category>
+		<category><![CDATA[Berkshire Hathaway]]></category>
+		<category><![CDATA[HomeServices of America]]></category>
 		<category><![CDATA[HWmember]]></category>
-		<category><![CDATA[Real Estate Fraud]]></category>
-		<category><![CDATA[Title insurance]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=612311</guid>
+		<category><![CDATA[Warren Buffett]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=613010</guid>
 
-					<description><![CDATA[<p>ALTA data shows three in five title pros saw seller impersonation attempts this year 
-</p>]]></description>
+					<description><![CDATA[<p>Berkshire owns HomeServices of America and Clayton, and Gregory Abel has led as CEO since 2025.</p>]]></description>
 		
-					<wfw:commentRss>https://www.housingwire.com/articles/deed-fraud-closing-table/feed/</wfw:commentRss>
+					<wfw:commentRss>https://www.housingwire.com/articles/warren-buffett-dies-96-berkshire/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
-		<post-id xmlns="com-wordpress:feed-additions:1">612311</post-id>	</item>
+		<post-id xmlns="com-wordpress:feed-additions:1">613010</post-id>	</item>
 		<item>
-		<title>HUD seeks key manufactured housing committee nominees</title>
-		<link>https://www.housingwire.com/articles/hud-manufactured-homes-committee/</link>
-					<comments>https://www.housingwire.com/articles/hud-manufactured-homes-committee/#respond</comments>
+		<title>Commission litigation continues as Batton appeals filed, MV Realty sued in Michigan</title>
+		<link>https://www.housingwire.com/articles/batton-settlement-appeals-mv-realty/</link>
+					<comments>https://www.housingwire.com/articles/batton-settlement-appeals-mv-realty/#respond</comments>
 		
-		<dc:creator><![CDATA[Tyler Williams]]></dc:creator>
-		<pubDate>Mon, 30 Nov 2026 21:12:27 +0000</pubDate>
+		<dc:creator><![CDATA[Brooklee Han]]></dc:creator>
+		<pubDate>Wed, 02 Dec 2026 14:51:26 +0000</pubDate>
+				<category><![CDATA[Brokerage]]></category>
+		<category><![CDATA[Legal]]></category>
+		<category><![CDATA[Real Estate]]></category>
+		<category><![CDATA[Commission Lawsuit]]></category>
+		<category><![CDATA[HWmember]]></category>
+		<category><![CDATA[Keller Williams]]></category>
+		<category><![CDATA[REMAX]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=612995</guid>
+
+					<description><![CDATA[<p>Keller Williams and REMAX settlement approvals are under appeal, Michigan alleges a 40-year listing right tied to $300 to $5,000 payments</p>]]></description>
+		
+					<wfw:commentRss>https://www.housingwire.com/articles/batton-settlement-appeals-mv-realty/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">612995</post-id>	</item>
+		<item>
+		<title>Mortgage applications fall 3.6% as rates dip to 7.28%</title>
+		<link>https://www.housingwire.com/articles/mortgage-applications-fall-3-6/</link>
+					<comments>https://www.housingwire.com/articles/mortgage-applications-fall-3-6/#respond</comments>
+		
+		<dc:creator><![CDATA[Sarah Wolak]]></dc:creator>
+		<pubDate>Wed, 02 Dec 2026 14:49:09 +0000</pubDate>
+				<category><![CDATA[Mortgage]]></category>
+		<category><![CDATA[HWmember]]></category>
+		<category><![CDATA[Mortgage Applications]]></category>
+		<category><![CDATA[Mortgage Bankers Association]]></category>
+		<category><![CDATA[Xactus]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=612994</guid>
+
+					<description><![CDATA[<p>MBA says the refinance index is at its slowest pace since January 2025, with rates still above 7% 
+</p>]]></description>
+		
+					<wfw:commentRss>https://www.housingwire.com/articles/mortgage-applications-fall-3-6/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">612994</post-id>	</item>
+		<item>
+		<title>2027 housing reform brawls pit state lawmakers against cities</title>
+		<link>https://www.housingwire.com/articles/2027-housing-reform-brawls/</link>
+					<comments>https://www.housingwire.com/articles/2027-housing-reform-brawls/#respond</comments>
+		
+		<dc:creator><![CDATA[Richard Lawson]]></dc:creator>
+		<pubDate>Wed, 02 Dec 2026 12:47:17 +0000</pubDate>
 				<category><![CDATA[Housing Market]]></category>
 		<category><![CDATA[Policy]]></category>
 		<category><![CDATA[The Builder's Daily]]></category>
-		<category><![CDATA[HUD]]></category>
+		<category><![CDATA[Housing Policy]]></category>
 		<category><![CDATA[HWmember]]></category>
-		<category><![CDATA[Manufactured Housing]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=612750</guid>
+		<category><![CDATA[Zoning]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=612968</guid>
 
-					<description><![CDATA[<p>The advisory panel advises on installation standards and HUD Code tied to ROAD permanent chassis removal provisions</p>]]></description>
+					<description><![CDATA[<p>Texas mayors are pushing back as Virginia, Michigan, Nevada, and Illinois weigh how much zoning power states should take</p>]]></description>
 		
-					<wfw:commentRss>https://www.housingwire.com/articles/hud-manufactured-homes-committee/feed/</wfw:commentRss>
+					<wfw:commentRss>https://www.housingwire.com/articles/2027-housing-reform-brawls/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
-		<post-id xmlns="com-wordpress:feed-additions:1">612750</post-id>	</item>
+		<post-id xmlns="com-wordpress:feed-additions:1">612968</post-id>	</item>
 		<item>
-		<title>Movement appoints Andrew Gertig as managing director</title>
-		<link>https://www.housingwire.com/articles/movement-andrew-gertig-managing-director/</link>
-					<comments>https://www.housingwire.com/articles/movement-andrew-gertig-managing-director/#respond</comments>
+		<title>Before you scale a lead channel, price the loan, not the lead</title>
+		<link>https://www.housingwire.com/articles/price-loan-not-lead/</link>
+					<comments>https://www.housingwire.com/articles/price-loan-not-lead/#respond</comments>
 		
-		<dc:creator><![CDATA[HousingWire Automation]]></dc:creator>
-		<pubDate>Mon, 30 Nov 2026 21:08:33 +0000</pubDate>
+		<dc:creator><![CDATA[Jake Waldron]]></dc:creator>
+		<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+				<category><![CDATA[Contributors]]></category>
+		<category><![CDATA[Mortgage]]></category>
+		<category><![CDATA[Opinion]]></category>
+		<category><![CDATA[HWmember]]></category>
+		<category><![CDATA[mortgage]]></category>
+		<category><![CDATA[Origination]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=612314</guid>
+
+					<description><![CDATA[<p>MBA data shows $11,615 per loan cost and a $30 pretax loss per loan; margins leave little room for hidden channel drag 
+</p>]]></description>
+		
+					<wfw:commentRss>https://www.housingwire.com/articles/price-loan-not-lead/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">612314</post-id>	</item>
+		<item>
+		<title>Why AI hasn’t lowered your cost per loan</title>
+		<link>https://www.housingwire.com/articles/ai-cost-per-loan/</link>
+					<comments>https://www.housingwire.com/articles/ai-cost-per-loan/#respond</comments>
+		
+		<dc:creator><![CDATA[Kunal Patel]]></dc:creator>
+		<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
 				<category><![CDATA[Mortgage]]></category>
-		<category><![CDATA[People Movers]]></category>
+		<category><![CDATA[Sponsored]]></category>
+		<category><![CDATA[Technology]]></category>
+		<category><![CDATA[Artificial Intelligence]]></category>
 		<category><![CDATA[HWmember]]></category>
-		<category><![CDATA[Movement Mortgage]]></category>
-		<category><![CDATA[Team Leaders]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=612758</guid>
+		<category><![CDATA[Mortgage Servicing]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=612784</guid>
 
-					<description><![CDATA[<p>Gertig joins after six years at Cash App and will focus on connecting tech, data and products across Movement divisions</p>]]></description>
+					<description><![CDATA[<p>When vetting AI vendors, lenders should ask whether the system evaluates the entire loan file, which policies it applies and who approves what it learns</p>]]></description>
 		
-					<wfw:commentRss>https://www.housingwire.com/articles/movement-andrew-gertig-managing-director/feed/</wfw:commentRss>
+					<wfw:commentRss>https://www.housingwire.com/articles/ai-cost-per-loan/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
-		<post-id xmlns="com-wordpress:feed-additions:1">612758</post-id>	</item>
+		<post-id xmlns="com-wordpress:feed-additions:1">612784</post-id>	</item>
 		<item>
-		<title>New Jersey passes law clarifying treatment of second-lien reverse mortgages</title>
-		<link>https://www.housingwire.com/articles/nj-reverse-mortgage-exemption/</link>
-					<comments>https://www.housingwire.com/articles/nj-reverse-mortgage-exemption/#respond</comments>
+		<title>Start the conversation: How to position reverse mortgages with today’s homeowners</title>
+		<link>https://www.housingwire.com/articles/reverse-mortgages-strategy-2027/</link>
+					<comments>https://www.housingwire.com/articles/reverse-mortgages-strategy-2027/#respond</comments>
 		
-		<dc:creator><![CDATA[Neil Pierson]]></dc:creator>
-		<pubDate>Mon, 30 Nov 2026 19:02:21 +0000</pubDate>
+		<dc:creator><![CDATA[Finance of America]]></dc:creator>
+		<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
 				<category><![CDATA[Mortgage]]></category>
-		<category><![CDATA[Reverse]]></category>
-		<category><![CDATA[HECM]]></category>
+		<category><![CDATA[Sponsored]]></category>
+		<category><![CDATA[Finance of America]]></category>
+		<category><![CDATA[HELOC]]></category>
+		<category><![CDATA[Homeownership]]></category>
 		<category><![CDATA[HWmember]]></category>
-		<category><![CDATA[New Jersey]]></category>
-		<category><![CDATA[NRMLA]]></category>
-		<category><![CDATA[Regulatory Compliance]]></category>
-		<category><![CDATA[Reverse Mortgage Daily]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=612706</guid>
+		<category><![CDATA[mortgage]]></category>
+		<category><![CDATA[Mortgage Servicing]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=612877</guid>
 
-					<description><![CDATA[<p>SB 1420, signed Nov. 20, clarifies reverse mortgages are not subject to equal payment schedule requirements</p>]]></description>
+					<description><![CDATA[<p>How mortgage originators can overcome misconceptions, recognize consumer interest and prepare to make reverse mortgages part of their 2027 reverse growth strategy</p>]]></description>
 		
-					<wfw:commentRss>https://www.housingwire.com/articles/nj-reverse-mortgage-exemption/feed/</wfw:commentRss>
+					<wfw:commentRss>https://www.housingwire.com/articles/reverse-mortgages-strategy-2027/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
-		<post-id xmlns="com-wordpress:feed-additions:1">612706</post-id>	</item>
+		<post-id xmlns="com-wordpress:feed-additions:1">612877</post-id>	</item>
 		<item>
-		<title>Luminate Bank picks up Sammamish Mortgage assets and team</title>
-		<link>https://www.housingwire.com/articles/luminate-bank-acquires-sammamish-mortgage/</link>
-					<comments>https://www.housingwire.com/articles/luminate-bank-acquires-sammamish-mortgage/#respond</comments>
+		<title>House sends sweeping permit reform legislation to Trump&#8217;s desk</title>
+		<link>https://www.housingwire.com/articles/house-votes-to-pass-baaja/</link>
+					<comments>https://www.housingwire.com/articles/house-votes-to-pass-baaja/#respond</comments>
+		
+		<dc:creator><![CDATA[Tyler Williams]]></dc:creator>
+		<pubDate>Wed, 02 Dec 2026 00:35:45 +0000</pubDate>
+				<category><![CDATA[Housing Market]]></category>
+		<category><![CDATA[Policy]]></category>
+		<category><![CDATA[The Builder's Daily]]></category>
+		<category><![CDATA[Housing Policy]]></category>
+		<category><![CDATA[HWmember]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=612930</guid>
+
+					<description><![CDATA[<p>BAAJA targets NEPA and NHPA timelines for federally-backed housing projects, and now awaits President Trump's signature</p>]]></description>
+		
+					<wfw:commentRss>https://www.housingwire.com/articles/house-votes-to-pass-baaja/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">612930</post-id>	</item>
+		<item>
+		<title>Democrats push to restore CFPB at Minority Day hearing</title>
+		<link>https://www.housingwire.com/articles/restore-cfpb-house-hearing/</link>
+					<comments>https://www.housingwire.com/articles/restore-cfpb-house-hearing/#respond</comments>
+		
+		<dc:creator><![CDATA[Sarah Wolak]]></dc:creator>
+		<pubDate>Tue, 01 Dec 2026 22:16:38 +0000</pubDate>
+				<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Regulatory]]></category>
+		<category><![CDATA[CFPB]]></category>
+		<category><![CDATA[Congress]]></category>
+		<category><![CDATA[DOGE]]></category>
+		<category><![CDATA[House Financial Services Committees]]></category>
+		<category><![CDATA[HWmember]]></category>
+		<category><![CDATA[Maxine Waters]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=612914</guid>
+
+					<description><![CDATA[<p>Democrats cited 27 million complaints in two years, with the bureau bringing one enforcement action</p>]]></description>
+		
+					<wfw:commentRss>https://www.housingwire.com/articles/restore-cfpb-house-hearing/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">612914</post-id>	</item>
+		<item>
+		<title>NFM Lending picks up Legacy Mutual originators </title>
+		<link>https://www.housingwire.com/articles/nfm-lending-picks-up-legacy-mutual-originators/</link>
+					<comments>https://www.housingwire.com/articles/nfm-lending-picks-up-legacy-mutual-originators/#respond</comments>
 		
 		<dc:creator><![CDATA[Flávia Furlan Nunes]]></dc:creator>
-		<pubDate>Mon, 30 Nov 2026 18:30:00 +0000</pubDate>
+		<pubDate>Tue, 01 Dec 2026 21:35:51 +0000</pubDate>
 				<category><![CDATA[Mortgage]]></category>
 		<category><![CDATA[Origination]]></category>
-		<category><![CDATA[Banking]]></category>
 		<category><![CDATA[HWmember]]></category>
-		<category><![CDATA[Mergers and Acquisitions]]></category>
-		<category><![CDATA[Minneapolis]]></category>
-		<category><![CDATA[Washington]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=612692</guid>
+		<category><![CDATA[IMBs]]></category>
+		<category><![CDATA[Lenders]]></category>
+		<category><![CDATA[Loan Officer]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=612915</guid>
 
-					<description><![CDATA[<p>Deal expands bank’s home lending footprint in the Pacific Northwest</p>]]></description>
+					<description><![CDATA[<p>Staff moves follow Prosperity Bank’s acquisition of Texas Partners Bank </p>]]></description>
 		
-					<wfw:commentRss>https://www.housingwire.com/articles/luminate-bank-acquires-sammamish-mortgage/feed/</wfw:commentRss>
+					<wfw:commentRss>https://www.housingwire.com/articles/nfm-lending-picks-up-legacy-mutual-originators/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
-		<post-id xmlns="com-wordpress:feed-additions:1">612692</post-id>	</item>
-		<item>
-		<title>Did buyers get forced into dual agency in California new builds?</title>
-		<link>https://www.housingwire.com/articles/w-real-estate-dual-agency-lawsuit/</link>
-					<comments>https://www.housingwire.com/articles/w-real-estate-dual-agency-lawsuit/#respond</comments>
-		
-		<dc:creator><![CDATA[Brooklee Han]]></dc:creator>
-		<pubDate>Mon, 30 Nov 2026 17:29:51 +0000</pubDate>
-				<category><![CDATA[Brokerage]]></category>
-		<category><![CDATA[Legal]]></category>
-		<category><![CDATA[Marketing & Sales]]></category>
-		<category><![CDATA[Real Estate]]></category>
-		<category><![CDATA[The Builder's Daily]]></category>
-		<category><![CDATA[California]]></category>
-		<category><![CDATA[Homebuilders]]></category>
-		<category><![CDATA[Homebuyers]]></category>
-		<category><![CDATA[HWmember]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=612697</guid>
-
-					<description><![CDATA[<p>Sonoma County case seeks class status for at least 730 buyers, trial is set for May 2027</p>]]></description>
-		
-					<wfw:commentRss>https://www.housingwire.com/articles/w-real-estate-dual-agency-lawsuit/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">612697</post-id>	</item>
-		<item>
-		<title>What thousands of cold calls taught me about rate-shocked sellers</title>
-		<link>https://www.housingwire.com/articles/rate-lock-sellers-insights/</link>
-					<comments>https://www.housingwire.com/articles/rate-lock-sellers-insights/#respond</comments>
-		
-		<dc:creator><![CDATA[Greg McDaniel]]></dc:creator>
-		<pubDate>Mon, 30 Nov 2026 16:40:16 +0000</pubDate>
-				<category><![CDATA[Agent]]></category>
-		<category><![CDATA[Contributors]]></category>
-		<category><![CDATA[Mortgage Rates]]></category>
-		<category><![CDATA[Real Estate]]></category>
-		<category><![CDATA[First-Time Homebuyers]]></category>
-		<category><![CDATA[HWmember]]></category>
-		<category><![CDATA[Lead Generation]]></category>
-		<category><![CDATA[Rate Lock]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=612660</guid>
-
-					<description><![CDATA[<p>Many homeowners prefer to stay put, even with mobility needs, rather than swap low-rate loans for 7% financing</p>]]></description>
-		
-					<wfw:commentRss>https://www.housingwire.com/articles/rate-lock-sellers-insights/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">612660</post-id>	</item>
-		<item>
-		<title>United Fidelity Bank fails amid multifamily loan concentration</title>
-		<link>https://www.housingwire.com/articles/united-fidelity-bank-failure/</link>
-					<comments>https://www.housingwire.com/articles/united-fidelity-bank-failure/#respond</comments>
-		
-		<dc:creator><![CDATA[Flávia Furlan Nunes]]></dc:creator>
-		<pubDate>Mon, 30 Nov 2026 16:28:50 +0000</pubDate>
-				<category><![CDATA[Mortgage]]></category>
-		<category><![CDATA[Regulatory]]></category>
-		<category><![CDATA[Banking]]></category>
-		<category><![CDATA[Federal Deposit Insurance Corporation]]></category>
-		<category><![CDATA[HWmember]]></category>
-		<category><![CDATA[Office of the Comptroller of the Currency]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=612673</guid>
-
-					<description><![CDATA[<p>First Citizens agreed to assume deposits and assets</p>]]></description>
-		
-					<wfw:commentRss>https://www.housingwire.com/articles/united-fidelity-bank-failure/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">612673</post-id>	</item>
-		<item>
-		<title>NAR links capital gains exclusions to 638,000 missing listings</title>
-		<link>https://www.housingwire.com/articles/nar-capital-gains-exclusion/</link>
-					<comments>https://www.housingwire.com/articles/nar-capital-gains-exclusion/#respond</comments>
-		
-		<dc:creator><![CDATA[HousingWire Automation]]></dc:creator>
-		<pubDate>Mon, 30 Nov 2026 15:14:28 +0000</pubDate>
-				<category><![CDATA[Housing Market]]></category>
-		<category><![CDATA[Legislation]]></category>
-		<category><![CDATA[Real Estate]]></category>
-		<category><![CDATA[Home Equity]]></category>
-		<category><![CDATA[HWmember]]></category>
-		<category><![CDATA[National Association of Realtors]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=612664</guid>
-
-					<description><![CDATA[<p>Proposal would raise exclusions to $500,000 single and $1 million joint, then index to inflation</p>]]></description>
-		
-					<wfw:commentRss>https://www.housingwire.com/articles/nar-capital-gains-exclusion/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">612664</post-id>	</item>
+		<post-id xmlns="com-wordpress:feed-additions:1">612915</post-id>	</item>
 	</channel>
 </rss>
