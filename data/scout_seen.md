@@ -39,6 +39,10 @@ Match by SUBJECT (brand + project, person, place, event), not by article headlin
 2026-11-30 | sent | Robert A.M. Stern tower, Lower Fifth Avenue penthouse record, Greenwich Village, NYC
 2026-11-30 | sent | Frank Lloyd Wright Eppstein House, Michigan, for sale
 2026-11-30 | sent | New Zealand golden visa rules relaxed
+2026-12-03 | sent | Chedi (GHM) branded residences strategy, Gulf hotel openings (Skift)
+2026-12-03 | sent | Palm Beach, $100M Regency mansion, Marion Sims Wyeth
+2026-12-03 | sent | Palm Desert, Coachella Valley, $62M mansion record
+2026-12-03 | sent | NYC, The Surrey, $1M-a-month rental record
 
 ## Marked skip by the owner
 2026-11-18 | skip | Waldorf Astoria Residences (the UAE projects in Ras Al Khaimah and Abu Dhabi are sold out, nothing to offer or link to for now; revisit only if resales or a new UAE launch appear)
