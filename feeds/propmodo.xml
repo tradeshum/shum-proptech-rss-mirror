@@ -13,7 +13,7 @@
 	<atom:link href="https://propmodo.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://propmodo.com/</link>
 	<description>Decoding Real Estate</description>
-	<lastBuildDate>Thu, 03 Dec 2026 20:14:22 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 03 Dec 2026 23:35:16 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -29,6 +29,192 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Before You Buy: Aligning Real Estate Technology with Your Company’s Culture</title>
+		<link>https://propmodo.com/before-you-buy-aligning-real-estate-technology-with-your-companys-culture/</link>
+		
+		<dc:creator><![CDATA[Robin Barone]]></dc:creator>
+		<pubDate>Thu, 03 Dec 2026 23:35:13 +0000</pubDate>
+				<category><![CDATA[Perspectives]]></category>
+		<category><![CDATA[PropTech]]></category>
+		<guid isPermaLink="false">https://propmodo.com/?p=182250</guid>
+
+					<description><![CDATA[<p>Similar portfolios don’t mean similar businesses, and real estate technology works best when it reflects a company’s ownership goals, culture and workflows.</p>
+<p>The post <a href="https://propmodo.com/before-you-buy-aligning-real-estate-technology-with-your-companys-culture/">Before You Buy: Aligning Real Estate Technology with Your Company’s Culture</a> appeared first on <a href="https://propmodo.com">Propmodo</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph">The real estate industry tends to operate under a common assumption: because companies own and manage similar types of properties, they must operate in relatively similar ways. After all, properties have many of the same fundamental requirements. Revenue must be collected, maintenance requests addressed, tenants and residents communicated with, employees managed, and financial performance monitored. This apparent similarity can be misleading and can lead to inappropriate technology choices, overlooked requirements, and poor choices. The underlying problem is that companies often evaluate technology based on what they have in common or on what they aspire to rather than understanding what makes their own business different.</p>
+
+
+
+<h2 id="h-similar-properties-different-businesses" class="wp-block-heading">Similar properties, different businesses</h2>
+
+
+
+<p class="wp-block-paragraph">Two real estate companies may own portfolios with nearly identical characteristics yet operate fundamentally different businesses. Beneath the surface of their property portfolios are differences in investment objectives, ownership structures, investor expectations, holding periods, and debt obligations. These financial and ownership considerations influence how decisions are made, how much risk a company is willing to assume, and where management directs its attention and resources.</p>
+
+
+
+<p class="wp-block-paragraph">Consider two companies of similar portfolio size- One company is owned by an institutional investor with a long-term investment horizon, a centralized management structure, and an emphasis on standardized processes and operational efficiency. Its leadership prioritizes consistency across properties, detailed reporting, and economies of scale. The second company operates a portfolio assembled through multiple acquisitions, with different ownership partners, financing arrangements, and investment horizons. Its management philosophy emphasizes individual property performance, local decision-making, and flexibility in responding to market conditions. Both companies have leasing teams, maintenance personnel, accounting departments, and residents. Both need property management systems, leasing technology, maintenance platforms, and financial reporting tools.</p>
+
+
+
+<p class="wp-block-paragraph">Should they purchase the same technology? Not necessarily. The first company may benefit from solutions that centralize workflows, automate reporting, and enforce consistency across its portfolio. The second may need technologies that accommodate different ownership requirements, integrate with existing systems, and allow individual properties greater operational flexibility. Neither approach is inherently better. They simply reflect different business models and management priorities.</p>
+
+
+
+<p class="wp-block-paragraph">The danger arises when companies assume that because a solution works for another operator, it will work equally well for them. In doing so, they may overlook differences in reporting requirements, approval processes, integration needs, employee responsibilities, and other operational considerations that determine whether a solution meets their needs. The same technology can be transformative for one company and an expensive distraction for another.</p>
+
+
+
+<h2 id="h-organizational-culture-determines-technology" class="wp-block-heading">Organizational culture determines technology</h2>
+
+
+
+<p class="wp-block-paragraph">Beyond ownership and investment strategy, organizational culture plays a significant role in determining whether technology succeeds. Some companies operate through highly centralized leadership, where decisions are made at the corporate level and communicated throughout the organization. Others encourage autonomy, empowering regional managers and property teams to determine how best to accomplish operational objectives. Some organizations embrace curiosity and possess the resilience to recognize that not every solution will work out and that additional action will be required. Others are more conservative, prioritizing established systems, predictable performance, and minimizing operational disruption or perhaps penalize employees for trying something new. These philosophies influence more than purchasing decisions. They shape employee expectations, communication patterns, accountability, and the willingness to change established processes.</p>
+
+
+
+<p class="wp-block-paragraph">For example, introducing an automated leasing platform into a company that encourages experimentation and continuous improvement may generate enthusiasm. Introducing the same platform into an organization where employees feel disconnected from corporate decisions, inadequately trained, or concerned about job security may produce resistance. The difference is not necessarily the technology. It is the environment into which the technology is being introduced.</p>
+
+
+
+<p class="wp-block-paragraph">Here is where leadership&#8217;s emotional intelligence becomes particularly important. Technology adoption is often treated as a systems challenge, when in reality it is equally a people challenge. Employees are not simply learning a new interface or workflow. They may be questioning their competence, responsibilities, job security, and ability to keep pace with changing expectations.</p>
+
+
+
+<p class="wp-block-paragraph">Five components of emotional intelligence are particularly relevant:</p>
+
+
+
+<ul class="wp-block-list">
+<li><strong>Self-awareness:</strong> Leaders must recognize their own attitudes toward technology and change. A leader who is overly enthusiastic about a new solution may unintentionally overlook the concerns of the people responsible for implementing it.</li>
+
+
+
+<li><strong>Self-regulation:</strong> Technology implementations rarely proceed exactly as planned. Leaders who manage frustration, communicate calmly, and acknowledge uncertainty create greater organizational stability than those who react impulsively or overpromise results.</li>
+
+
+
+<li><strong>Motivation:</strong> Employees need to understand why a technology investment matters. Explaining how a solution improves the resident experience, reduces administrative burdens, or allows employees to focus on higher-value responsibilities creates a stronger connection than simply promoting efficiency or cost savings.</li>
+
+
+
+<li><strong>Empathy:</strong> Resistance should not automatically be interpreted as a lack of competence or willingness to change. Listening to employees, understanding their existing workflows, and acknowledging their concerns can reveal implementation challenges that leadership might otherwise miss.</li>
+
+
+
+<li><strong>Social skills:</strong> Successful adoption requires collaboration across departments and levels of management. Leaders must create alignment between ownership, executives, regional managers, property teams, and technology partners while establishing clear expectations and accountability.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">These capabilities are not peripheral to technology strategy. They directly influence whether a company can translate a technology investment into operational results.</p>
+
+
+
+<h2 id="h-prioritize-operational-priorities" class="wp-block-heading">Prioritize operational priorities</h2>
+
+
+
+<p class="wp-block-paragraph">Ownership objectives and organizational culture ultimately translate into operational processes. Those processes should become the starting point for evaluating technology. Before considering a new solution, companies should examine how work currently gets done. Where are the inefficiencies? Which processes are inconsistent? Where do employees spend disproportionate amounts of time on administrative tasks? Which activities create the greatest financial, operational, or resident risk?</p>
+
+
+
+<p class="wp-block-paragraph">A company focused on improving collections may prioritize payment automation, delinquency management, and resident communications. Another focused on improving employee productivity may prioritize workflow automation, mobile tools, and reducing duplicate data entry. A third may be focused on protecting asset value and reducing operating expenses, making preventative maintenance, utility management, and expense analytics more relevant.</p>
+
+
+
+<p class="wp-block-paragraph">Even when two companies identify the same operational problem, their requirements may differ. One may need a solution that integrates with an existing property management system and accommodates a centralized accounting function. Another may prioritize ease of use for onsite employees or the ability to support multiple property management platforms.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">This distinction is particularly important when evaluating solutions that claim to address an entire workflow. A company may purchase a platform to improve leasing, for example, only to discover that it does not adequately support its reporting requirements, approval processes, customer experience expectations, or integration needs. Solving one part of a workflow does not necessarily mean solving the business problem.</p>
+
+
+
+<p class="wp-block-paragraph">A more disciplined approach to technology selection follows a logical sequence. The first step is understanding the business itself. That means identifying ownership objectives, investment horizons, financial obligations and the characteristics of the portfolio. These factors determine what the technology needs to accomplish and how much value it can realistically deliver.</p>
+
+
+
+<p class="wp-block-paragraph">Next, you have to understand the organization. This includes its leadership philosophy, who holds decision-making authority, how the company is structured, what its employees are capable of and how much appetite it has for change. A tool that fits the business on paper can still fail if the people expected to use it aren’t ready for it.</p>
+
+
+
+<p class="wp-block-paragraph">Once that context is clear, you need to understand the workflows. This means documenting how operational responsibilities are carried out today and pinpointing the specific problems technology is expected to solve. Without that baseline, it’s hard to know whether a new system is actually improving anything.</p>
+
+
+
+<p class="wp-block-paragraph">From there, you can define the requirements. The findings from the earlier steps shape the functional, technical, financial and organizational criteria any solution has to meet, which gives the selection process a clear standard to measure against.</p>
+
+
+
+<p class="wp-block-paragraph">Only then does it make sense to evaluate the technology. At this stage, owners can compare vendors, capabilities, integration needs, implementation demands and the value each option is expected to deliver, knowing exactly what they’re looking for.</p>
+
+
+
+<p class="wp-block-paragraph">Reversing the order can lead companies to purchase impressive technology that solves the wrong problem, introduces unnecessary complexity, or requires organizational changes they are not prepared to make.</p>
+
+
+
+<h2 id="h-technology-that-fits" class="wp-block-heading">Technology that fits</h2>
+
+
+
+<p class="wp-block-paragraph">The real estate technology marketplace is crowded. New solutions promise artificial intelligence, automation, predictive analytics, improved tenant and resident experiences, and greater operational efficiency. The pressure to modernize is real, and the consequences of falling behind can be significant.</p>
+
+
+
+<p class="wp-block-paragraph">Adopting technology simply because it is innovative, widely used, or promoted by industry peers is not a strategy. Technology should complement an organization&#8217;s business objectives, strengthen its operational model, and support the people responsible for delivering results. Sometimes that means adopting a sophisticated new platform. Other times, it means improving an existing system, consolidating overlapping solutions, or deciding that a particular technology is not appropriate for the organization at this time.</p>
+
+
+
+<p class="wp-block-paragraph">Curiosity and openness to experimentation are important; they must be balanced with operational discipline. Companies should create environments where employees can ask questions, test new approaches, and learn without feeling that their existing expertise is being dismissed. Transparent communication, consistent expectations, and a willingness to listen are essential ingredients.</p>
+
+
+
+<p class="wp-block-paragraph">Ultimately, there is no universal technology roadmap for real estate. Each company brings a different combination of ownership objectives, financial considerations, leadership philosophies, organizational cultures, and operational priorities. The most important technology question is not whether a solution is good. It is whether it is right for your organization.</p>
+
+
+
+<p class="wp-block-paragraph">Before scheduling the next vendor demonstration, take a closer look at your own company. Understanding how your business operates, how your people work, and what you are ultimately trying to accomplish is not a preliminary exercise. It is the foundation of a smarter technology investment.</p>
+<p>The post <a href="https://propmodo.com/before-you-buy-aligning-real-estate-technology-with-your-companys-culture/">Before You Buy: Aligning Real Estate Technology with Your Company’s Culture</a> appeared first on <a href="https://propmodo.com">Propmodo</a>.</p>
+]]></content:encoded>
+					
+		
+		
+		<media:thumbnail url="https://propmodo.com/wp-content/uploads/2025/11/office-team.jpg" />	</item>
+		<item>
+		<title>Second-Home Surcharge Fight Gives Luxury Owners a Federal Ally and Cities a Warning</title>
+		<link>https://propmodo.com/second-home-surcharge-fight-gives-luxury-owners-a-federal-ally-and-cities-a-warning/</link>
+		
+		<dc:creator><![CDATA[Propmodo Team]]></dc:creator>
+		<pubDate>Thu, 03 Dec 2026 23:28:25 +0000</pubDate>
+				<category><![CDATA[Fast Take]]></category>
+		<guid isPermaLink="false">https://propmodo.com/?p=182323</guid>
+
+					<description><![CDATA[<p>The Justice Department sided with luxury second-home owners suing over New York City's new pied-à-terre tax, arguing the surcharge on $5 million-plus properties is unconstitutional. A state judge has yet to rule.</p>
+<p>The post <a href="https://propmodo.com/second-home-surcharge-fight-gives-luxury-owners-a-federal-ally-and-cities-a-warning/">Second-Home Surcharge Fight Gives Luxury Owners a Federal Ally and Cities a Warning</a> appeared first on <a href="https://propmodo.com">Propmodo</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph">The Trump administration on Wednesday backed legal challenges to New York City&#8217;s new pied-à-terre tax. The Justice Department said in a state court filing that the levy violates the U.S. Constitution. The tax applies to second homes valued at $5 million or more. Federal lawyers argue it discriminates because out-of-towners who own city property are more likely to be hit than New Yorkers. They wrote that the state appears to be targeting nonresidents who lack political representation, to insulate itself from the repercussions of tax hikes.</p>
+
+
+
+<p class="wp-block-paragraph">Two lawsuits against New York state, filed in September, are driving the case. Plaintiffs include former Commerce Secretary Wilbur Ross, casino magnate Steve Wynn and several other Florida residents. Their lawyers point to statements by Gov. Kathy Hochul and Mayor Zohran Mamdani describing the tax as focused on nonresidents. Attorney Brianna Walsh told a hearing Tuesday that her clients can&#8217;t vote against the legislation and are an easy target for the state. City and state lawyers counter that more than 600 New Yorkers will likely owe the tax because they own more than one home in the city. They also argue it will help affordability by pushing owners of luxury second homes to rent them to primary residents.</p>
+
+
+
+<p class="wp-block-paragraph">Lawmakers approved the surcharge earlier this year at Mamdani&#8217;s urging. City officials expect it to raise more than $500 million a year and say about 8,000 homes could be subject to it. A Hochul spokesman said the state would see the Justice Department in court. He pointed to the tax bill on Ross&#8217;s Manhattan second home as the object of federal attention. The state judge hasn&#8217;t said when he will rule. The city has already won one round: a judge ordered it to redo the rollout after homeowners objected to having to prove residency, but an appellate court reversed that decision and allowed implementation to proceed.</p>
+
+
+<div class="external-article-link" style="margin-top: 32px; margin-bottom: 20px;"><div style="font-family: Verdana, Arial, sans-serif; font-size: 10px; color: #000; display: flex; align-items: center;"><img decoding="async" src="https://www.google.com/s2/favicons?domain=www.wsj.com&#038;sz=32" alt="Favicon" style="width: 16px; height: 16px; margin-right: 5px;">Wall Street Journal</div><div style="font-family: Verdana, Arial, sans-serif; font-size: 18px; color: #4271b8; font-weight: bold; margin-top: 5px;"><a href="https://www.wsj.com/us-news/law/justice-department-weighs-in-on-new-york-city-pied-a-terre-tax-case-85d67ac7" target="_blank" rel="noopener noreferrer" style="text-decoration: none; color: #4271b8; font-weight: bold;">Justice Department Weighs In on New York City Pied-a-Terre Tax Case</a></div></div>
+<p>The post <a href="https://propmodo.com/second-home-surcharge-fight-gives-luxury-owners-a-federal-ally-and-cities-a-warning/">Second-Home Surcharge Fight Gives Luxury Owners a Federal Ally and Cities a Warning</a> appeared first on <a href="https://propmodo.com">Propmodo</a>.</p>
+]]></content:encoded>
+					
+		
+		
+		<media:thumbnail url="https://propmodo.com/wp-content/uploads/2026/03/fast-take-policy-regulation.jpg" />	</item>
+		<item>
 		<title>Legacy Co-ops Face Pricing Reset as New Luxury Towers Win Buyers</title>
 		<link>https://propmodo.com/legacy-co-ops-face-pricing-reset-as-new-luxury-towers-win-buyers/</link>
 		
@@ -162,7 +348,7 @@
 					<description><![CDATA[<p>Last time it was puffery. This time it was a $300 million forecast.</p>
 <p>The post <a href="https://propmodo.com/what-history-says-about-the-new-lawsuit-against-arbor-realty-trust/">What History Says About the New Lawsuit Against Arbor Realty Trust</a> appeared first on <a href="https://propmodo.com">Propmodo</a>.</p>
 ]]></description>
-										<content:encoded><![CDATA[<div class="live-card-outer wp-block-foxiz-elements-live"><div class="live-datetime meta-text"><span class="live-datetime-dot"></span><strong class="live-hdate meta-bold" data-timestamp= 1796262573>18 hr 25 min ago</strong><span class="live-fdate">Dec. 2, 2026 5:49 pm</span></div><div class="live-card gb-wrap rb-text yes-shadow" style="--border-width: 0 0 0 0;--desktop-padding: 30px 30px 30px 30px ;--tablet-padding: 25px 25px 25px 25px ;--mobile-padding: 20px 20px 20px 20px ;">
+										<content:encoded><![CDATA[<div class="live-card-outer wp-block-foxiz-elements-live"><div class="live-datetime meta-text"><span class="live-datetime-dot"></span><strong class="live-hdate meta-bold" data-timestamp= 1796262573>22 hr 46 min ago</strong><span class="live-fdate">Dec. 2, 2026 5:49 pm</span></div><div class="live-card gb-wrap rb-text yes-shadow" style="--border-width: 0 0 0 0;--desktop-padding: 30px 30px 30px 30px ;--tablet-padding: 25px 25px 25px 25px ;--mobile-padding: 20px 20px 20px 20px ;">
 
 <hr class="wp-block-separator has-alpha-channel-opacity"/>
 
@@ -379,793 +565,5 @@
 		
 		
 		<media:thumbnail url="https://propmodo.com/wp-content/uploads/2026/03/fast-take-construction-development.jpg" />	</item>
-		<item>
-		<title>Dubai’s Office Boom Defies Growing Geopolitical Risks</title>
-		<link>https://propmodo.com/dubais-office-boom-defies-growing-geopolitical-risks/</link>
-		
-		<dc:creator><![CDATA[Propmodo Team]]></dc:creator>
-		<pubDate>Tue, 01 Dec 2026 23:21:54 +0000</pubDate>
-				<category><![CDATA[Fast Take]]></category>
-		<guid isPermaLink="false">https://propmodo.com/?p=182286</guid>
-
-					<description><![CDATA[<p>Dubai developers are shifting from cooling housing to office towers, reviving the strata model as vacancy sits at 5.9% and prime rents climb double digits.</p>
-<p>The post <a href="https://propmodo.com/dubais-office-boom-defies-growing-geopolitical-risks/">Dubai’s Office Boom Defies Growing Geopolitical Risks</a> appeared first on <a href="https://propmodo.com">Propmodo</a>.</p>
-]]></description>
-										<content:encoded><![CDATA[
-<p class="wp-block-paragraph">LMD, a Dubai developer, announced an 87-floor office tower called the Christian A. Rockefeller tower. It is a branding partnership with a descendant of the New York business family and will include more than 1,100 parking spaces. About 15% of the space was bought before formal sales began, according to Managing Partner Hamad Al Abbar. The project is expected to cost about 1 billion dirhams ($272.3 million) and finish in 2031. Its sellable space should generate about $1 billion, and LMD will keep 15% of the offices for its rental portfolio.</p>
-
-
-
-<p class="wp-block-paragraph">Housing is cooling while offices tighten. Residential prices have fallen about 5% during the war, though rents and demand have held up reasonably well. Dubai&#8217;s citywide office vacancy rate is 5.9%, against 21.5% in the US, according to JLL. Prime rents rose 17.8% and Grade A rents climbed 14.1% in the third quarter from a year earlier. JLL estimates developers are launching projects that will add 1.2 million square meters of leaseable space, more than double the amount launched a year earlier.</p>
-
-
-
-<p class="wp-block-paragraph">The Rockefeller tower uses the strata model, in which a developer sells an office building floor by floor to multiple owners. Margins are wider, and small investors get access to the office market. The model was badly hit in the 2009 crisis, when developers were left with soaring vacancies. For years afterward, more than a third of Dubai offices sat empty, and strata all but disappeared. Al Abbar cut prices in the new tower by about 30% after the Iranian attacks, to an average of 4,200 dirhams per square foot. He said lower construction costs and timelines, in some cases about a fifth lower, keep commercial projects lucrative.</p>
-
-
-
-<p class="wp-block-paragraph">Other developers are moving the same way. Emaar Properties PJSC unveiled a 12 billion dirham business district in Dubai Creek Harbour in November. Ellington Properties plans a 2.8 billion dirham commercial project in Business Bay. Omniyat&#8217;s founder says over 90% of its office inventory is sold, and ICD Brookfield Place, the city&#8217;s largest office tower, still has long waiting lists. JLL&#8217;s Taimur Khan said much of the demand comes from existing tenants and large corporate occupiers still hiring and moving staff. Geopolitical risk remains: Iran fired missiles and drones at the United Arab Emirates earlier this year, and the Houthis recently struck towers and the financial district in Saudi Arabia.</p>
-
-
-<div class="external-article-link" style="margin-top: 32px; margin-bottom: 20px;"><div style="font-family: Verdana, Arial, sans-serif; font-size: 10px; color: #000; display: flex; align-items: center;"><img decoding="async" src="https://www.google.com/s2/favicons?domain=www.bloomberg.com&#038;sz=32" alt="Favicon" style="width: 16px; height: 16px; margin-right: 5px;">Bloomberg</div><div style="font-family: Verdana, Arial, sans-serif; font-size: 18px; color: #4271b8; font-weight: bold; margin-top: 5px;"><a href="https://www.bloomberg.com/news/articles/2026-12-01/dubai-developers-chase-office-boom-as-housing-market-cools" target="_blank" rel="noopener noreferrer" style="text-decoration: none; color: #4271b8; font-weight: bold;">Dubai Developers Chase Office Boom as Housing Market Cools</a></div></div>
-<p>The post <a href="https://propmodo.com/dubais-office-boom-defies-growing-geopolitical-risks/">Dubai’s Office Boom Defies Growing Geopolitical Risks</a> appeared first on <a href="https://propmodo.com">Propmodo</a>.</p>
-]]></content:encoded>
-					
-		
-		
-		<media:thumbnail url="https://propmodo.com/wp-content/uploads/2026/03/fast-take-construction-development.jpg" />	</item>
-		<item>
-		<title>Access Control Upgrades Are Making Student Housing an Easier Investment</title>
-		<link>https://propmodo.com/access-control-upgrades-are-making-student-housing-an-easier-investment/</link>
-		
-		<dc:creator><![CDATA[Propmodo Studio]]></dc:creator>
-		<pubDate>Tue, 01 Dec 2026 17:10:46 +0000</pubDate>
-				<category><![CDATA[Partner Content]]></category>
-		<category><![CDATA[Technology]]></category>
-		<category><![CDATA[Access Control]]></category>
-		<category><![CDATA[allegion]]></category>
-		<category><![CDATA[Security]]></category>
-		<category><![CDATA[sponsored]]></category>
-		<category><![CDATA[Student Housing]]></category>
-		<guid isPermaLink="false">https://propmodo.com/?p=182275</guid>
-
-					<description><![CDATA[<p>Student housing has held occupancy above 94 percent through recent disruptions, and access control upgrades are becoming a clear path to better returns.</p>
-<p>The post <a href="https://propmodo.com/access-control-upgrades-are-making-student-housing-an-easier-investment/">Access Control Upgrades Are Making Student Housing an Easier Investment</a> appeared first on <a href="https://propmodo.com">Propmodo</a>.</p>
-]]></description>
-										<content:encoded><![CDATA[
-<p class="wp-block-paragraph">Student housing was supposed to be in trouble. Campuses emptied in 2020, demographic forecasts pointed toward fewer eighteen-year-olds, and the sector carried a reputation for operational headaches that kept most institutional capital away. Occupancy has instead stayed above 94 percent through pandemic closures, regional bank failures, and two Fed tightening cycles, with purpose-built student housing at 95.8 percent for the 2025-2026 academic year.</p>
-
-
-
-<p class="wp-block-paragraph">Property ownership groups have taken note. Scion partnered with Ares on two 2026 transactions covering 16 assets for more than $1.3 billion, Blackstone Real Estate Income Trust acquired roughly $780 million of purpose-built housing from American Campus Communities off-market, and Core Spaces closed an oversubscribed $1.64 billion fund.</p>
-
-
-<div class="plf-slot" data-plf-slot data-mode="primary" data-context="shortcode"><template data-plf-candidate data-form-id="182277" data-expires="1811746799"><section class="plf-box plf-box--card plf-scheme--light" style="--plf-accent:#4372b8;--plf-on-accent:#ffffff;" data-plf-box data-form-id="182277" aria-labelledby="plf-182277-1-title">
-							<div class="plf-box__bar" aria-hidden="true"></div>
-						<div class="plf-box__main">
-						<header class="plf-box__head">
-			<div class="plf-box__eyebrow">
-				<span class="plf-box__kicker">Partner offer</span>
-				<span class="plf-box__pill">Free guide</span>
-			</div>
-					<div class="plf-box__sponsor">
-			<span class="plf-box__presented">Presented by</span>
-			<img loading="lazy" width="480" height="92" src="https://propmodo.com/wp-content/uploads/2026/06/Allegion_logo_color.png" class="plf-logo" alt="Allegion" loading="lazy" decoding="async" sizes="auto, 140px" srcset="https://propmodo.com/wp-content/uploads/2026/06/Allegion_logo_color.png 600w, https://propmodo.com/wp-content/uploads/2026/06/Allegion_logo_color-300x58.png 300w" />		</div>
-				</header>
-				<div class="plf-card">
-			<div class="plf-card__content">
-				<div class="plf-card__lead">
-							<div class="plf-cover plf-cover--auto plf-cover--card plf-cover--medium" aria-hidden="true">
-			<span class="plf-cover__kicker">Free guide</span>
-			<span class="plf-cover__rule"></span>
-			<span class="plf-cover__title">Campus-to-Community Student Living Design Guide</span>
-							<span class="plf-cover__brand">
-					<img loading="lazy" width="480" height="92" src="https://propmodo.com/wp-content/uploads/2026/06/Allegion_logo_color.png" class="plf-cover__logo" alt="" loading="lazy" decoding="async" sizes="auto, 100px" srcset="https://propmodo.com/wp-content/uploads/2026/06/Allegion_logo_color.png 600w, https://propmodo.com/wp-content/uploads/2026/06/Allegion_logo_color-300x58.png 300w" />				</span>
-					</div>
-		<p class="plf-box__title" id="plf-182277-1-title" role="heading" aria-level="2">Campus-to-Community Student Living Design Guide</p>				</div>
-				<p class="plf-box__desc">Download the guide that shows how a single, mobile first ecosystem can eliminate fragmentation, simplify chaotic turnover, and create a seamless experience from gate to unit. Built for student housing operators who want a proven path to modernization with predictable outcomes.</p>							</div>
-			<form class="plf-form" data-plf-form data-mode="standard" novalidate>
-				<p class="plf-form__heading">Boost NOI, Cut Labor Burden &amp; Elevate Student Living</p>
-				<div class="plf-fields">		<div class="plf-field plf-field--first-name">
-			<label for="plf-182277-1-first_name">First name</label>
-			<input id="plf-182277-1-first_name" name="first_name" type="text" autocomplete="given-name" maxlength="100" required>
-		</div>
-				<div class="plf-field plf-field--last-name">
-			<label for="plf-182277-1-last_name">Last name</label>
-			<input id="plf-182277-1-last_name" name="last_name" type="text" autocomplete="family-name" maxlength="100" required>
-		</div>
-				<div class="plf-field plf-field--email plf-field--wide">
-			<label for="plf-182277-1-email">Work email</label>
-			<input id="plf-182277-1-email" name="email" type="email" autocomplete="email" maxlength="254" required placeholder="you@company.com" inputmode="email" spellcheck="false">
-		</div>
-				<div class="plf-field plf-field--job-title plf-field--wide">
-			<label for="plf-182277-1-job_title">Job title</label>
-			<input id="plf-182277-1-job_title" name="job_title" type="text" autocomplete="organization-title" maxlength="150" required>
-		</div>
-				<div class="plf-field plf-field--company plf-field--wide">
-			<label for="plf-182277-1-company">Company</label>
-			<input id="plf-182277-1-company" name="company" type="text" autocomplete="organization" maxlength="150" required>
-		</div>
-		<div class="plf-actions">		<button type="submit" class="plf-btn"><span class="plf-btn__label">Access the Guide</span><svg class="plf-btn__icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></button>
-		</div></div>		<div class="plf-hp" aria-hidden="true">
-			<label for="plf-182277-1-website">Leave this field empty</label>
-			<input id="plf-182277-1-website" name="plf_website" type="text" tabindex="-1" autocomplete="off">
-		</div>
-								<p class="plf-consent">
-			By requesting this guide, you agree that Propmodo may share your information with Allegion to fulfill your request. Allegion may contact you, and you can opt out at any time.							<a href="https://propmodo.com/privacy-policy/" target="_blank" rel="noopener">Privacy policy</a>
-					</p>
-						<p class="plf-error" role="alert" hidden></p>
-			</form>
-		</div>
-					</div>
-					<div class="plf-success" data-plf-success hidden tabindex="-1" aria-live="polite">
-					<div class="plf-cover plf-cover--auto plf-cover--success plf-cover--medium" aria-hidden="true">
-			<span class="plf-cover__kicker">Free guide</span>
-			<span class="plf-cover__rule"></span>
-			<span class="plf-cover__title">Campus-to-Community Student Living Design Guide</span>
-							<span class="plf-cover__brand">
-					<img loading="lazy" width="480" height="92" src="https://propmodo.com/wp-content/uploads/2026/06/Allegion_logo_color.png" class="plf-cover__logo" alt="" loading="lazy" decoding="async" sizes="auto, 100px" srcset="https://propmodo.com/wp-content/uploads/2026/06/Allegion_logo_color.png 600w, https://propmodo.com/wp-content/uploads/2026/06/Allegion_logo_color-300x58.png 300w" />				</span>
-					</div>
-					<div class="plf-success__body">
-				<p class="plf-success__status">
-					<svg width="24" height="24" viewBox="0 0 28 28" aria-hidden="true" focusable="false"><circle cx="14" cy="14" r="14" fill="currentColor"/><path d="M8.5 14.3l3.6 3.6L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-					<span data-plf-greeting>You&#039;re all set</span>
-				</p>
-				<p class="plf-success__title" id="plf-182277-1-done">
-					Your guide is ready				</p>
-				<p class="plf-success__headline">Campus-to-Community Student Living Design Guide</p>
-				<a class="plf-btn" data-plf-download href="#" target="_blank" rel="noopener">
-					<span class="plf-btn__label">
-						Open the guide					</span>
-					<svg class="plf-btn__icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg>
-				</a>
-				<p class="plf-success__note">
-					Next time you see one of our partner offers, your details will already be filled in on this device.					<button type="button" class="plf-link" data-plf-forget>Not you? Clear my details</button>
-				</p>
-			</div>
-		</div>
-				</section></template><template data-plf-candidate data-form-id="182021" data-expires="0"><section class="plf-box plf-box--card plf-scheme--light" style="--plf-accent:#4372b8;--plf-on-accent:#ffffff;" data-plf-box data-form-id="182021" aria-labelledby="plf-182021-2-title">
-							<div class="plf-box__bar" aria-hidden="true"></div>
-						<div class="plf-box__main">
-						<header class="plf-box__head">
-			<div class="plf-box__eyebrow">
-				<span class="plf-box__kicker">Partner offer</span>
-				<span class="plf-box__pill">Free guide</span>
-			</div>
-					<div class="plf-box__sponsor">
-			<span class="plf-box__presented">Presented by</span>
-			<img loading="lazy" width="268" height="120" src="https://propmodo.com/wp-content/uploads/2024/08/JLL_logo_color.webp" class="plf-logo" alt="JLL" loading="lazy" decoding="async" sizes="auto, 140px" srcset="https://propmodo.com/wp-content/uploads/2024/08/JLL_logo_color.webp 400w, https://propmodo.com/wp-content/uploads/2024/08/JLL_logo_color-300x134.webp 300w" />		</div>
-				</header>
-				<div class="plf-card">
-			<div class="plf-card__content">
-				<div class="plf-card__lead">
-					<img loading="lazy" width="212" height="300" src="https://propmodo.com/wp-content/uploads/2026/11/Data-Platforms-Demystified-JLL-pdf-212x300.jpg" class="plf-cover plf-cover--card" alt="" loading="lazy" decoding="async" sizes="auto, 160px" /><p class="plf-box__title" id="plf-182021-2-title" role="heading" aria-level="2">Is your real estate data AI-ready?</p>				</div>
-				<p class="plf-box__desc">Get the roadmap for consolidating systems, improving data governance and transforming fragmented real estate data into actionable insights.</p>							</div>
-			<form class="plf-form" data-plf-form data-mode="standard" novalidate>
-				<p class="plf-form__heading">Turn scattered data into business intelligence</p>
-				<div class="plf-fields">		<div class="plf-field plf-field--first-name">
-			<label for="plf-182021-2-first_name">First name</label>
-			<input id="plf-182021-2-first_name" name="first_name" type="text" autocomplete="given-name" maxlength="100" required>
-		</div>
-				<div class="plf-field plf-field--last-name">
-			<label for="plf-182021-2-last_name">Last name</label>
-			<input id="plf-182021-2-last_name" name="last_name" type="text" autocomplete="family-name" maxlength="100" required>
-		</div>
-				<div class="plf-field plf-field--email plf-field--wide">
-			<label for="plf-182021-2-email">Work email</label>
-			<input id="plf-182021-2-email" name="email" type="email" autocomplete="email" maxlength="254" required placeholder="you@company.com" inputmode="email" spellcheck="false">
-		</div>
-				<div class="plf-field plf-field--job-title plf-field--wide">
-			<label for="plf-182021-2-job_title">Job title</label>
-			<input id="plf-182021-2-job_title" name="job_title" type="text" autocomplete="organization-title" maxlength="150" required>
-		</div>
-				<div class="plf-field plf-field--company plf-field--wide">
-			<label for="plf-182021-2-company">Company</label>
-			<input id="plf-182021-2-company" name="company" type="text" autocomplete="organization" maxlength="150" required>
-		</div>
-		<div class="plf-actions">		<button type="submit" class="plf-btn"><span class="plf-btn__label">Download the Guide</span><svg class="plf-btn__icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></button>
-		</div></div>		<div class="plf-hp" aria-hidden="true">
-			<label for="plf-182021-2-website">Leave this field empty</label>
-			<input id="plf-182021-2-website" name="plf_website" type="text" tabindex="-1" autocomplete="off">
-		</div>
-								<p class="plf-consent">
-			By requesting this guide, you agree that Propmodo may share your information with JLL to fulfill your request. JLL may contact you, and you can opt out at any time.							<a href="https://propmodo.com/privacy-policy/" target="_blank" rel="noopener">Privacy policy</a>
-					</p>
-						<p class="plf-error" role="alert" hidden></p>
-			</form>
-		</div>
-					</div>
-					<div class="plf-success" data-plf-success hidden tabindex="-1" aria-live="polite">
-			<img loading="lazy" width="212" height="300" src="https://propmodo.com/wp-content/uploads/2026/11/Data-Platforms-Demystified-JLL-pdf-212x300.jpg" class="plf-cover plf-cover--success" alt="" loading="lazy" decoding="async" sizes="auto, 160px" />			<div class="plf-success__body">
-				<p class="plf-success__status">
-					<svg width="24" height="24" viewBox="0 0 28 28" aria-hidden="true" focusable="false"><circle cx="14" cy="14" r="14" fill="currentColor"/><path d="M8.5 14.3l3.6 3.6L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-					<span data-plf-greeting>You&#039;re all set</span>
-				</p>
-				<p class="plf-success__title" id="plf-182021-2-done">
-					Your guide is ready				</p>
-				<p class="plf-success__headline">Is your real estate data AI-ready?</p>
-				<a class="plf-btn" data-plf-download href="#" target="_blank" rel="noopener">
-					<span class="plf-btn__label">
-						Open the guide					</span>
-					<svg class="plf-btn__icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg>
-				</a>
-				<p class="plf-success__note">
-					Next time you see one of our partner offers, your details will already be filled in on this device.					<button type="button" class="plf-link" data-plf-forget>Not you? Clear my details</button>
-				</p>
-			</div>
-		</div>
-				</section></template><template data-plf-candidate data-form-id="182010" data-expires="0"><section class="plf-box plf-box--card plf-scheme--light" style="--plf-accent:#4372b8;--plf-on-accent:#ffffff;" data-plf-box data-form-id="182010" aria-labelledby="plf-182010-3-title">
-							<div class="plf-box__bar" aria-hidden="true"></div>
-						<div class="plf-box__main">
-						<header class="plf-box__head">
-			<div class="plf-box__eyebrow">
-				<span class="plf-box__kicker">Partner offer</span>
-				<span class="plf-box__pill">Free report</span>
-			</div>
-					<div class="plf-box__sponsor">
-			<span class="plf-box__presented">Presented by</span>
-			<img loading="lazy" width="393" height="120" src="https://propmodo.com/wp-content/uploads/2026/08/cotality_logo.png" class="plf-logo" alt="" loading="lazy" decoding="async" sizes="auto, 140px" srcset="https://propmodo.com/wp-content/uploads/2026/08/cotality_logo.png 800w, https://propmodo.com/wp-content/uploads/2026/08/cotality_logo-300x92.png 300w, https://propmodo.com/wp-content/uploads/2026/08/cotality_logo-768x234.png 768w" />		</div>
-				</header>
-				<div class="plf-card">
-			<div class="plf-card__content">
-				<div class="plf-card__lead">
-							<div class="plf-cover plf-cover--auto plf-cover--card plf-cover--medium" aria-hidden="true">
-			<span class="plf-cover__kicker">Free report</span>
-			<span class="plf-cover__rule"></span>
-			<span class="plf-cover__title">Master Commercial Property Tax Automation with Cotality<img src="https://s.w.org/images/core/emoji/17.0.2/72x72/2122.png" alt="™" class="wp-smiley" style="height: 1em; max-height: 1em;" /></span>
-							<span class="plf-cover__brand">
-					<img loading="lazy" width="393" height="120" src="https://propmodo.com/wp-content/uploads/2026/08/cotality_logo.png" class="plf-cover__logo" alt="" loading="lazy" decoding="async" sizes="auto, 100px" srcset="https://propmodo.com/wp-content/uploads/2026/08/cotality_logo.png 800w, https://propmodo.com/wp-content/uploads/2026/08/cotality_logo-300x92.png 300w, https://propmodo.com/wp-content/uploads/2026/08/cotality_logo-768x234.png 768w" />				</span>
-					</div>
-		<p class="plf-box__title" id="plf-182010-3-title" role="heading" aria-level="2">Master Commercial Property Tax Automation with Cotality<img src="https://s.w.org/images/core/emoji/17.0.2/72x72/2122.png" alt="™" class="wp-smiley" style="height: 1em; max-height: 1em;" /></p>				</div>
-				<p class="plf-box__desc">See Cotality’s Commercial Tax Portal dynamic dashboard, which features near real-time refund status, automated calls to action, and streamlined user management.</p>							</div>
-			<form class="plf-form" data-plf-form data-mode="standard" novalidate>
-				<p class="plf-form__heading">Introducing the All-New Commercial Tax Portal<img src="https://s.w.org/images/core/emoji/17.0.2/72x72/2122.png" alt="™" class="wp-smiley" style="height: 1em; max-height: 1em;" /></p>
-				<div class="plf-fields">		<div class="plf-field plf-field--first-name">
-			<label for="plf-182010-3-first_name">First name</label>
-			<input id="plf-182010-3-first_name" name="first_name" type="text" autocomplete="given-name" maxlength="100" required>
-		</div>
-				<div class="plf-field plf-field--last-name">
-			<label for="plf-182010-3-last_name">Last name</label>
-			<input id="plf-182010-3-last_name" name="last_name" type="text" autocomplete="family-name" maxlength="100" required>
-		</div>
-				<div class="plf-field plf-field--email plf-field--wide">
-			<label for="plf-182010-3-email">Work email</label>
-			<input id="plf-182010-3-email" name="email" type="email" autocomplete="email" maxlength="254" required placeholder="you@company.com" inputmode="email" spellcheck="false">
-		</div>
-				<div class="plf-field plf-field--job-title plf-field--wide">
-			<label for="plf-182010-3-job_title">Job title</label>
-			<input id="plf-182010-3-job_title" name="job_title" type="text" autocomplete="organization-title" maxlength="150" required>
-		</div>
-				<div class="plf-field plf-field--company plf-field--wide">
-			<label for="plf-182010-3-company">Company</label>
-			<input id="plf-182010-3-company" name="company" type="text" autocomplete="organization" maxlength="150" required>
-		</div>
-		<div class="plf-actions">		<button type="submit" class="plf-btn"><span class="plf-btn__label">Learn More</span><svg class="plf-btn__icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></button>
-		</div></div>		<div class="plf-hp" aria-hidden="true">
-			<label for="plf-182010-3-website">Leave this field empty</label>
-			<input id="plf-182010-3-website" name="plf_website" type="text" tabindex="-1" autocomplete="off">
-		</div>
-								<p class="plf-consent">
-			By requesting this report, you agree that Propmodo may share your information with the sponsor to fulfill your request. The sponsor may contact you, and you can opt out at any time.							<a href="https://propmodo.com/privacy-policy/" target="_blank" rel="noopener">Privacy policy</a>
-					</p>
-						<p class="plf-error" role="alert" hidden></p>
-			</form>
-		</div>
-					</div>
-					<div class="plf-success" data-plf-success hidden tabindex="-1" aria-live="polite">
-					<div class="plf-cover plf-cover--auto plf-cover--success plf-cover--medium" aria-hidden="true">
-			<span class="plf-cover__kicker">Free report</span>
-			<span class="plf-cover__rule"></span>
-			<span class="plf-cover__title">Master Commercial Property Tax Automation with Cotality<img src="https://s.w.org/images/core/emoji/17.0.2/72x72/2122.png" alt="™" class="wp-smiley" style="height: 1em; max-height: 1em;" /></span>
-							<span class="plf-cover__brand">
-					<img loading="lazy" width="393" height="120" src="https://propmodo.com/wp-content/uploads/2026/08/cotality_logo.png" class="plf-cover__logo" alt="" loading="lazy" decoding="async" sizes="auto, 100px" srcset="https://propmodo.com/wp-content/uploads/2026/08/cotality_logo.png 800w, https://propmodo.com/wp-content/uploads/2026/08/cotality_logo-300x92.png 300w, https://propmodo.com/wp-content/uploads/2026/08/cotality_logo-768x234.png 768w" />				</span>
-					</div>
-					<div class="plf-success__body">
-				<p class="plf-success__status">
-					<svg width="24" height="24" viewBox="0 0 28 28" aria-hidden="true" focusable="false"><circle cx="14" cy="14" r="14" fill="currentColor"/><path d="M8.5 14.3l3.6 3.6L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-					<span data-plf-greeting>You&#039;re all set</span>
-				</p>
-				<p class="plf-success__title" id="plf-182010-3-done">
-					Your report is ready				</p>
-				<p class="plf-success__headline">Master Commercial Property Tax Automation with Cotality<img src="https://s.w.org/images/core/emoji/17.0.2/72x72/2122.png" alt="™" class="wp-smiley" style="height: 1em; max-height: 1em;" /></p>
-				<a class="plf-btn" data-plf-download href="#" target="_blank" rel="noopener">
-					<span class="plf-btn__label">
-						Open the report					</span>
-					<svg class="plf-btn__icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg>
-				</a>
-				<p class="plf-success__note">
-					Next time you see one of our partner offers, your details will already be filled in on this device.					<button type="button" class="plf-link" data-plf-forget>Not you? Clear my details</button>
-				</p>
-			</div>
-		</div>
-				</section></template><template data-plf-candidate data-form-id="181829" data-expires="0"><section class="plf-box plf-box--banner plf-scheme--dark" style="--plf-accent:#4372b8;--plf-on-accent:#ffffff;" data-plf-box data-form-id="181829" aria-labelledby="plf-181829-4-title">
-						<div class="plf-box__main">
-						<header class="plf-box__head">
-			<div class="plf-box__eyebrow">
-				<span class="plf-box__kicker">Partner offer</span>
-				<span class="plf-box__pill">Free guide</span>
-			</div>
-					<div class="plf-box__sponsor">
-			<span class="plf-box__presented">Presented by</span>
-			<img loading="lazy" width="400" height="110" src="https://propmodo.com/wp-content/uploads/2024/06/SWTCH-logo.png" class="plf-logo" alt="" loading="lazy" decoding="async" sizes="auto, 140px" srcset="https://propmodo.com/wp-content/uploads/2024/06/SWTCH-logo.png 400w, https://propmodo.com/wp-content/uploads/2024/06/SWTCH-logo-300x83.png 300w" />		</div>
-				</header>
-		<p class="plf-box__title" id="plf-181829-4-title" role="heading" aria-level="2">Grow your parking revenue with EV charging</p><p class="plf-box__desc">Learn how to use EV charging to attract new drivers, earn recurring revenue, and see a real return on your investment.</p>		<form class="plf-form" data-plf-form data-mode="two_step" novalidate>
-			<div class="plf-fields plf-fields--email plf-step" data-step="1">		<div class="plf-field plf-field--email">
-			<label for="plf-181829-4-email">Work email</label>
-			<input id="plf-181829-4-email" name="email" type="email" autocomplete="email" maxlength="254" required placeholder="you@company.com" inputmode="email" spellcheck="false">
-		</div>
-		<div class="plf-actions"><button type="button" class="plf-btn" data-plf-next>Continue</button></div></div><div class="plf-step" data-step="2" hidden>		<p class="plf-sentto">
-			Sending to <strong data-plf-email-echo></strong> · <button type="button" class="plf-link" data-plf-back>Change</button>
-		</p>
-		<div class="plf-fields">		<div class="plf-field plf-field--first-name">
-			<label for="plf-181829-4-first_name">First name</label>
-			<input id="plf-181829-4-first_name" name="first_name" type="text" autocomplete="given-name" maxlength="100" required>
-		</div>
-				<div class="plf-field plf-field--last-name">
-			<label for="plf-181829-4-last_name">Last name</label>
-			<input id="plf-181829-4-last_name" name="last_name" type="text" autocomplete="family-name" maxlength="100" required>
-		</div>
-				<div class="plf-field plf-field--job-title plf-field--wide">
-			<label for="plf-181829-4-job_title">Job title</label>
-			<input id="plf-181829-4-job_title" name="job_title" type="text" autocomplete="organization-title" maxlength="150" required>
-		</div>
-				<div class="plf-field plf-field--company plf-field--wide">
-			<label for="plf-181829-4-company">Company</label>
-			<input id="plf-181829-4-company" name="company" type="text" autocomplete="organization" maxlength="150" required>
-		</div>
-		<div class="plf-actions">		<button type="submit" class="plf-btn"><span class="plf-btn__label">Get the guide</span><svg class="plf-btn__icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></button>
-		</div></div></div>		<div class="plf-hp" aria-hidden="true">
-			<label for="plf-181829-4-website">Leave this field empty</label>
-			<input id="plf-181829-4-website" name="plf_website" type="text" tabindex="-1" autocomplete="off">
-		</div>
-							<p class="plf-consent">
-			By requesting this guide, you agree that Propmodo may share your information with the sponsor to fulfill your request. The sponsor may contact you, and you can opt out at any time.							<a href="https://propmodo.com/privacy-policy/" target="_blank" rel="noopener">Privacy policy</a>
-					</p>
-					<p class="plf-error" role="alert" hidden></p>
-		</form>
-					</div>
-					<div class="plf-success" data-plf-success hidden tabindex="-1" aria-live="polite">
-					<div class="plf-cover plf-cover--auto plf-cover--success plf-cover--medium" aria-hidden="true">
-			<span class="plf-cover__kicker">Free guide</span>
-			<span class="plf-cover__rule"></span>
-			<span class="plf-cover__title">Grow your parking revenue with EV charging</span>
-							<span class="plf-cover__brand">
-					<img loading="lazy" width="400" height="110" src="https://propmodo.com/wp-content/uploads/2024/06/SWTCH-logo-black.png" class="plf-cover__logo" alt="" loading="lazy" decoding="async" sizes="auto, 100px" srcset="https://propmodo.com/wp-content/uploads/2024/06/SWTCH-logo-black.png 400w, https://propmodo.com/wp-content/uploads/2024/06/SWTCH-logo-black-300x83.png 300w" />				</span>
-					</div>
-					<div class="plf-success__body">
-				<p class="plf-success__status">
-					<svg width="24" height="24" viewBox="0 0 28 28" aria-hidden="true" focusable="false"><circle cx="14" cy="14" r="14" fill="currentColor"/><path d="M8.5 14.3l3.6 3.6L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-					<span data-plf-greeting>You&#039;re all set</span>
-				</p>
-				<p class="plf-success__title" id="plf-181829-4-done">
-					Your guide is ready				</p>
-				<p class="plf-success__headline">Grow your parking revenue with EV charging</p>
-				<a class="plf-btn" data-plf-download href="#" target="_blank" rel="noopener">
-					<span class="plf-btn__label">
-						Open the guide					</span>
-					<svg class="plf-btn__icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg>
-				</a>
-				<p class="plf-success__note">
-					Next time you see one of our partner offers, your details will already be filled in on this device.					<button type="button" class="plf-link" data-plf-forget>Not you? Clear my details</button>
-				</p>
-			</div>
-		</div>
-				</section></template><template data-plf-candidate data-form-id="181629" data-expires="0"><section class="plf-box plf-box--card plf-scheme--light" style="--plf-accent:#4372b8;--plf-on-accent:#ffffff;" data-plf-box data-form-id="181629" aria-labelledby="plf-181629-5-title">
-							<div class="plf-box__bar" aria-hidden="true"></div>
-						<div class="plf-box__main">
-						<header class="plf-box__head">
-			<div class="plf-box__eyebrow">
-				<span class="plf-box__kicker">Partner offer</span>
-				<span class="plf-box__pill">Free guide</span>
-			</div>
-					<div class="plf-box__sponsor">
-			<span class="plf-box__presented">Presented by</span>
-			<img loading="lazy" width="369" height="120" src="https://propmodo.com/wp-content/uploads/2026/08/REL_logo_off-black.png" class="plf-logo" alt="" loading="lazy" decoding="async" sizes="auto, 140px" srcset="https://propmodo.com/wp-content/uploads/2026/08/REL_logo_off-black.png 800w, https://propmodo.com/wp-content/uploads/2026/08/REL_logo_off-black-300x98.png 300w, https://propmodo.com/wp-content/uploads/2026/08/REL_logo_off-black-768x250.png 768w" />		</div>
-				</header>
-				<div class="plf-card">
-			<div class="plf-card__content">
-				<div class="plf-card__lead">
-					<img loading="lazy" width="212" height="300" src="https://propmodo.com/wp-content/uploads/2026/09/Re-Leased_State_of_AI_in_CRE_Whitepaper_2026-pdf-212x300.jpg" class="plf-cover plf-cover--card" alt="" loading="lazy" decoding="async" sizes="auto, 160px" /><p class="plf-box__title" id="plf-181629-5-title" role="heading" aria-level="2">Level Up: The State of AI in Commercial Property Management</p>				</div>
-				<p class="plf-box__desc">A candid look at what&#039;s moving the dial, with a 12-to-18-month roadmap to move from pilot to embedded and reliable.</p>							</div>
-			<form class="plf-form" data-plf-form data-mode="standard" novalidate>
-				<p class="plf-form__heading">Get the free guide</p>
-				<div class="plf-fields">		<div class="plf-field plf-field--first-name">
-			<label for="plf-181629-5-first_name">First name</label>
-			<input id="plf-181629-5-first_name" name="first_name" type="text" autocomplete="given-name" maxlength="100" required>
-		</div>
-				<div class="plf-field plf-field--last-name">
-			<label for="plf-181629-5-last_name">Last name</label>
-			<input id="plf-181629-5-last_name" name="last_name" type="text" autocomplete="family-name" maxlength="100" required>
-		</div>
-				<div class="plf-field plf-field--email plf-field--wide">
-			<label for="plf-181629-5-email">Work email</label>
-			<input id="plf-181629-5-email" name="email" type="email" autocomplete="email" maxlength="254" required placeholder="you@company.com" inputmode="email" spellcheck="false">
-		</div>
-				<div class="plf-field plf-field--job-title plf-field--wide">
-			<label for="plf-181629-5-job_title">Job title</label>
-			<input id="plf-181629-5-job_title" name="job_title" type="text" autocomplete="organization-title" maxlength="150" required>
-		</div>
-				<div class="plf-field plf-field--company plf-field--wide">
-			<label for="plf-181629-5-company">Company</label>
-			<input id="plf-181629-5-company" name="company" type="text" autocomplete="organization" maxlength="150" required>
-		</div>
-		<div class="plf-actions">		<button type="submit" class="plf-btn"><span class="plf-btn__label">Download the guide</span><svg class="plf-btn__icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></button>
-		</div></div>		<div class="plf-hp" aria-hidden="true">
-			<label for="plf-181629-5-website">Leave this field empty</label>
-			<input id="plf-181629-5-website" name="plf_website" type="text" tabindex="-1" autocomplete="off">
-		</div>
-								<p class="plf-consent">
-			By requesting this guide, you agree that Propmodo may share your information with the sponsor to fulfill your request. The sponsor may contact you, and you can opt out at any time.							<a href="https://propmodo.com/privacy-policy/" target="_blank" rel="noopener">Privacy policy</a>
-					</p>
-						<p class="plf-error" role="alert" hidden></p>
-			</form>
-		</div>
-					</div>
-					<div class="plf-success" data-plf-success hidden tabindex="-1" aria-live="polite">
-			<img loading="lazy" width="212" height="300" src="https://propmodo.com/wp-content/uploads/2026/09/Re-Leased_State_of_AI_in_CRE_Whitepaper_2026-pdf-212x300.jpg" class="plf-cover plf-cover--success" alt="" loading="lazy" decoding="async" sizes="auto, 160px" />			<div class="plf-success__body">
-				<p class="plf-success__status">
-					<svg width="24" height="24" viewBox="0 0 28 28" aria-hidden="true" focusable="false"><circle cx="14" cy="14" r="14" fill="currentColor"/><path d="M8.5 14.3l3.6 3.6L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-					<span data-plf-greeting>You&#039;re all set</span>
-				</p>
-				<p class="plf-success__title" id="plf-181629-5-done">
-					Your guide is ready				</p>
-				<p class="plf-success__headline">Level Up: The State of AI in Commercial Property Management</p>
-				<a class="plf-btn" data-plf-download href="#" target="_blank" rel="noopener">
-					<span class="plf-btn__label">
-						Open the guide					</span>
-					<svg class="plf-btn__icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg>
-				</a>
-				<p class="plf-success__note">
-					Next time you see one of our partner offers, your details will already be filled in on this device.					<button type="button" class="plf-link" data-plf-forget>Not you? Clear my details</button>
-				</p>
-			</div>
-		</div>
-				</section></template><template data-plf-candidate data-form-id="181624" data-expires="0"><section class="plf-box plf-box--card plf-scheme--light" style="--plf-accent:#4372b8;--plf-on-accent:#ffffff;" data-plf-box data-form-id="181624" aria-labelledby="plf-181624-6-title">
-							<div class="plf-box__bar" aria-hidden="true"></div>
-						<div class="plf-box__main">
-						<header class="plf-box__head">
-			<div class="plf-box__eyebrow">
-				<span class="plf-box__kicker">Partner offer</span>
-				<span class="plf-box__pill">Free guide</span>
-			</div>
-					<div class="plf-box__sponsor">
-			<span class="plf-box__presented">Presented by</span>
-			<img loading="lazy" width="369" height="120" src="https://propmodo.com/wp-content/uploads/2026/08/REL_logo_off-black.png" class="plf-logo" alt="" loading="lazy" decoding="async" sizes="auto, 140px" srcset="https://propmodo.com/wp-content/uploads/2026/08/REL_logo_off-black.png 800w, https://propmodo.com/wp-content/uploads/2026/08/REL_logo_off-black-300x98.png 300w, https://propmodo.com/wp-content/uploads/2026/08/REL_logo_off-black-768x250.png 768w" />		</div>
-				</header>
-				<div class="plf-card">
-			<div class="plf-card__content">
-				<div class="plf-card__lead">
-					<img loading="lazy" width="212" height="300" src="https://propmodo.com/wp-content/uploads/2026/09/Re-Leased_State_of_AI_in_CRE_Whitepaper_2026-pdf-212x300.jpg" class="plf-cover plf-cover--card" alt="" loading="lazy" decoding="async" sizes="auto, 160px" /><p class="plf-box__title" id="plf-181624-6-title" role="heading" aria-level="2">Level Up: The State of AI in Commercial Property Management</p>				</div>
-				<p class="plf-box__desc">A candid look at what&#039;s moving the dial, with a 12-to-18-month roadmap to move from pilot to embedded and reliable.</p>							</div>
-			<form class="plf-form" data-plf-form data-mode="standard" novalidate>
-				<p class="plf-form__heading">Get the free guide</p>
-				<div class="plf-fields">		<div class="plf-field plf-field--first-name">
-			<label for="plf-181624-6-first_name">First name</label>
-			<input id="plf-181624-6-first_name" name="first_name" type="text" autocomplete="given-name" maxlength="100" required>
-		</div>
-				<div class="plf-field plf-field--last-name">
-			<label for="plf-181624-6-last_name">Last name</label>
-			<input id="plf-181624-6-last_name" name="last_name" type="text" autocomplete="family-name" maxlength="100" required>
-		</div>
-				<div class="plf-field plf-field--email plf-field--wide">
-			<label for="plf-181624-6-email">Work email</label>
-			<input id="plf-181624-6-email" name="email" type="email" autocomplete="email" maxlength="254" required placeholder="you@company.com" inputmode="email" spellcheck="false">
-		</div>
-				<div class="plf-field plf-field--job-title plf-field--wide">
-			<label for="plf-181624-6-job_title">Job title</label>
-			<input id="plf-181624-6-job_title" name="job_title" type="text" autocomplete="organization-title" maxlength="150" required>
-		</div>
-				<div class="plf-field plf-field--company plf-field--wide">
-			<label for="plf-181624-6-company">Company</label>
-			<input id="plf-181624-6-company" name="company" type="text" autocomplete="organization" maxlength="150" required>
-		</div>
-		<div class="plf-actions">		<button type="submit" class="plf-btn"><span class="plf-btn__label">Download the guide</span><svg class="plf-btn__icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></button>
-		</div></div>		<div class="plf-hp" aria-hidden="true">
-			<label for="plf-181624-6-website">Leave this field empty</label>
-			<input id="plf-181624-6-website" name="plf_website" type="text" tabindex="-1" autocomplete="off">
-		</div>
-								<p class="plf-consent">
-			By requesting this guide, you agree that Propmodo may share your information with the sponsor to fulfill your request. The sponsor may contact you, and you can opt out at any time.							<a href="https://propmodo.com/privacy-policy/" target="_blank" rel="noopener">Privacy policy</a>
-					</p>
-						<p class="plf-error" role="alert" hidden></p>
-			</form>
-		</div>
-					</div>
-					<div class="plf-success" data-plf-success hidden tabindex="-1" aria-live="polite">
-			<img loading="lazy" width="212" height="300" src="https://propmodo.com/wp-content/uploads/2026/09/Re-Leased_State_of_AI_in_CRE_Whitepaper_2026-pdf-212x300.jpg" class="plf-cover plf-cover--success" alt="" loading="lazy" decoding="async" sizes="auto, 160px" />			<div class="plf-success__body">
-				<p class="plf-success__status">
-					<svg width="24" height="24" viewBox="0 0 28 28" aria-hidden="true" focusable="false"><circle cx="14" cy="14" r="14" fill="currentColor"/><path d="M8.5 14.3l3.6 3.6L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-					<span data-plf-greeting>You&#039;re all set</span>
-				</p>
-				<p class="plf-success__title" id="plf-181624-6-done">
-					Your guide is ready				</p>
-				<p class="plf-success__headline">Level Up: The State of AI in Commercial Property Management</p>
-				<a class="plf-btn" data-plf-download href="#" target="_blank" rel="noopener">
-					<span class="plf-btn__label">
-						Open the guide					</span>
-					<svg class="plf-btn__icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg>
-				</a>
-				<p class="plf-success__note">
-					Next time you see one of our partner offers, your details will already be filled in on this device.					<button type="button" class="plf-link" data-plf-forget>Not you? Clear my details</button>
-				</p>
-			</div>
-		</div>
-				</section></template><template data-plf-candidate data-form-id="181557" data-expires="0"><section class="plf-box plf-box--card plf-scheme--light" style="--plf-accent:#4372b8;--plf-on-accent:#ffffff;" data-plf-box data-form-id="181557" aria-labelledby="plf-181557-7-title">
-							<div class="plf-box__bar" aria-hidden="true"></div>
-						<div class="plf-box__main">
-						<header class="plf-box__head">
-			<div class="plf-box__eyebrow">
-				<span class="plf-box__kicker">Partner offer</span>
-				<span class="plf-box__pill">Free use case</span>
-			</div>
-					<div class="plf-box__sponsor">
-			<span class="plf-box__presented">Presented by</span>
-			<img loading="lazy" width="327" height="85" src="https://propmodo.com/wp-content/uploads/2026/09/0_green.street.logo_PRIMARY-Color.svg" class="plf-logo" alt="" loading="lazy" decoding="async" sizes="auto, 140px" />		</div>
-				</header>
-				<div class="plf-card">
-			<div class="plf-card__content">
-				<div class="plf-card__lead">
-					<img loading="lazy" width="232" height="300" src="https://propmodo.com/wp-content/uploads/2026/09/Green-Street-MCP-Server-AVM-Use-Case-pdf-232x300.jpg" class="plf-cover plf-cover--card" alt="" loading="lazy" decoding="async" sizes="auto, 160px" /><p class="plf-box__title" id="plf-181557-7-title" role="heading" aria-level="2">Value Beyond the Comps, Backed by Real Research</p>				</div>
-				<p class="plf-box__desc">Download the use case to see how AI pairs AVM data with 150K+ articles and 25K+ research reports for a valuation that holds up.</p>							</div>
-			<form class="plf-form" data-plf-form data-mode="standard" novalidate>
-				<p class="plf-form__heading">No Exports, No Analyst Hours, No Delay</p>
-				<div class="plf-fields">		<div class="plf-field plf-field--first-name">
-			<label for="plf-181557-7-first_name">First name</label>
-			<input id="plf-181557-7-first_name" name="first_name" type="text" autocomplete="given-name" maxlength="100" required>
-		</div>
-				<div class="plf-field plf-field--last-name">
-			<label for="plf-181557-7-last_name">Last name</label>
-			<input id="plf-181557-7-last_name" name="last_name" type="text" autocomplete="family-name" maxlength="100" required>
-		</div>
-				<div class="plf-field plf-field--email plf-field--wide">
-			<label for="plf-181557-7-email">Work email</label>
-			<input id="plf-181557-7-email" name="email" type="email" autocomplete="email" maxlength="254" required placeholder="you@company.com" inputmode="email" spellcheck="false">
-		</div>
-				<div class="plf-field plf-field--job-title plf-field--wide">
-			<label for="plf-181557-7-job_title">Job title</label>
-			<input id="plf-181557-7-job_title" name="job_title" type="text" autocomplete="organization-title" maxlength="150" required>
-		</div>
-				<div class="plf-field plf-field--company plf-field--wide">
-			<label for="plf-181557-7-company">Company</label>
-			<input id="plf-181557-7-company" name="company" type="text" autocomplete="organization" maxlength="150" required>
-		</div>
-		<div class="plf-actions">		<button type="submit" class="plf-btn"><span class="plf-btn__label">Get Use Case</span><svg class="plf-btn__icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></button>
-		</div></div>		<div class="plf-hp" aria-hidden="true">
-			<label for="plf-181557-7-website">Leave this field empty</label>
-			<input id="plf-181557-7-website" name="plf_website" type="text" tabindex="-1" autocomplete="off">
-		</div>
-								<p class="plf-consent">
-			By requesting this use case, you agree that Propmodo may share your information with the sponsor to fulfill your request. The sponsor may contact you, and you can opt out at any time.							<a href="https://propmodo.com/privacy-policy/" target="_blank" rel="noopener">Privacy policy</a>
-					</p>
-						<p class="plf-error" role="alert" hidden></p>
-			</form>
-		</div>
-					</div>
-					<div class="plf-success" data-plf-success hidden tabindex="-1" aria-live="polite">
-			<img loading="lazy" width="232" height="300" src="https://propmodo.com/wp-content/uploads/2026/09/Green-Street-MCP-Server-AVM-Use-Case-pdf-232x300.jpg" class="plf-cover plf-cover--success" alt="" loading="lazy" decoding="async" sizes="auto, 160px" />			<div class="plf-success__body">
-				<p class="plf-success__status">
-					<svg width="24" height="24" viewBox="0 0 28 28" aria-hidden="true" focusable="false"><circle cx="14" cy="14" r="14" fill="currentColor"/><path d="M8.5 14.3l3.6 3.6L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-					<span data-plf-greeting>You&#039;re all set</span>
-				</p>
-				<p class="plf-success__title" id="plf-181557-7-done">
-					Your use case is ready				</p>
-				<p class="plf-success__headline">Value Beyond the Comps, Backed by Real Research</p>
-				<a class="plf-btn" data-plf-download href="#" target="_blank" rel="noopener">
-					<span class="plf-btn__label">
-						Open the use case					</span>
-					<svg class="plf-btn__icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg>
-				</a>
-				<p class="plf-success__note">
-					Next time you see one of our partner offers, your details will already be filled in on this device.					<button type="button" class="plf-link" data-plf-forget>Not you? Clear my details</button>
-				</p>
-			</div>
-		</div>
-				</section></template><template data-plf-candidate data-form-id="181089" data-expires="0"><section class="plf-box plf-box--card plf-scheme--light" style="--plf-accent:#4372b8;--plf-on-accent:#ffffff;" data-plf-box data-form-id="181089" aria-labelledby="plf-181089-8-title">
-							<div class="plf-box__bar" aria-hidden="true"></div>
-						<div class="plf-box__main">
-						<header class="plf-box__head">
-			<div class="plf-box__eyebrow">
-				<span class="plf-box__kicker">Partner offer</span>
-				<span class="plf-box__pill">Free report</span>
-			</div>
-					<div class="plf-box__sponsor">
-			<span class="plf-box__presented">Presented by</span>
-			<img loading="lazy" width="393" height="120" src="https://propmodo.com/wp-content/uploads/2026/08/cotality_logo.png" class="plf-logo" alt="" loading="lazy" decoding="async" sizes="auto, 140px" srcset="https://propmodo.com/wp-content/uploads/2026/08/cotality_logo.png 800w, https://propmodo.com/wp-content/uploads/2026/08/cotality_logo-300x92.png 300w, https://propmodo.com/wp-content/uploads/2026/08/cotality_logo-768x234.png 768w" />		</div>
-				</header>
-				<div class="plf-card">
-			<div class="plf-card__content">
-				<div class="plf-card__lead">
-							<div class="plf-cover plf-cover--auto plf-cover--card plf-cover--medium" aria-hidden="true">
-			<span class="plf-cover__kicker">Free report</span>
-			<span class="plf-cover__rule"></span>
-			<span class="plf-cover__title">Master Commercial Property Tax Automation with Cotality</span>
-							<span class="plf-cover__brand">
-					<img loading="lazy" width="393" height="120" src="https://propmodo.com/wp-content/uploads/2026/08/cotality_logo.png" class="plf-cover__logo" alt="" loading="lazy" decoding="async" sizes="auto, 100px" srcset="https://propmodo.com/wp-content/uploads/2026/08/cotality_logo.png 800w, https://propmodo.com/wp-content/uploads/2026/08/cotality_logo-300x92.png 300w, https://propmodo.com/wp-content/uploads/2026/08/cotality_logo-768x234.png 768w" />				</span>
-					</div>
-		<p class="plf-box__title" id="plf-181089-8-title" role="heading" aria-level="2">Master Commercial Property Tax Automation with Cotality</p>				</div>
-				<p class="plf-box__desc">See Cotality’s Commercial Tax Portal dynamic dashboard, which features near real-time refund status, automated calls to action, and streamlined user management.</p>							</div>
-			<form class="plf-form" data-plf-form data-mode="standard" novalidate>
-				<p class="plf-form__heading">Introducing the All-New Commercial Tax Portal</p>
-				<div class="plf-fields">		<div class="plf-field plf-field--first-name">
-			<label for="plf-181089-8-first_name">First name</label>
-			<input id="plf-181089-8-first_name" name="first_name" type="text" autocomplete="given-name" maxlength="100" required>
-		</div>
-				<div class="plf-field plf-field--last-name">
-			<label for="plf-181089-8-last_name">Last name</label>
-			<input id="plf-181089-8-last_name" name="last_name" type="text" autocomplete="family-name" maxlength="100" required>
-		</div>
-				<div class="plf-field plf-field--email plf-field--wide">
-			<label for="plf-181089-8-email">Work email</label>
-			<input id="plf-181089-8-email" name="email" type="email" autocomplete="email" maxlength="254" required placeholder="you@company.com" inputmode="email" spellcheck="false">
-		</div>
-				<div class="plf-field plf-field--job-title plf-field--wide">
-			<label for="plf-181089-8-job_title">Job title</label>
-			<input id="plf-181089-8-job_title" name="job_title" type="text" autocomplete="organization-title" maxlength="150" required>
-		</div>
-				<div class="plf-field plf-field--company plf-field--wide">
-			<label for="plf-181089-8-company">Company</label>
-			<input id="plf-181089-8-company" name="company" type="text" autocomplete="organization" maxlength="150" required>
-		</div>
-		<div class="plf-actions">		<button type="submit" class="plf-btn"><span class="plf-btn__label">Watch Now</span><svg class="plf-btn__icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></button>
-		</div></div>		<div class="plf-hp" aria-hidden="true">
-			<label for="plf-181089-8-website">Leave this field empty</label>
-			<input id="plf-181089-8-website" name="plf_website" type="text" tabindex="-1" autocomplete="off">
-		</div>
-								<p class="plf-consent">
-			By requesting this report, you agree that Propmodo may share your information with the sponsor to fulfill your request. The sponsor may contact you, and you can opt out at any time.							<a href="https://propmodo.com/privacy-policy/" target="_blank" rel="noopener">Privacy policy</a>
-					</p>
-						<p class="plf-error" role="alert" hidden></p>
-			</form>
-		</div>
-					</div>
-					<div class="plf-success" data-plf-success hidden tabindex="-1" aria-live="polite">
-					<div class="plf-cover plf-cover--auto plf-cover--success plf-cover--medium" aria-hidden="true">
-			<span class="plf-cover__kicker">Free report</span>
-			<span class="plf-cover__rule"></span>
-			<span class="plf-cover__title">Master Commercial Property Tax Automation with Cotality</span>
-							<span class="plf-cover__brand">
-					<img loading="lazy" width="393" height="120" src="https://propmodo.com/wp-content/uploads/2026/08/cotality_logo.png" class="plf-cover__logo" alt="" loading="lazy" decoding="async" sizes="auto, 100px" srcset="https://propmodo.com/wp-content/uploads/2026/08/cotality_logo.png 800w, https://propmodo.com/wp-content/uploads/2026/08/cotality_logo-300x92.png 300w, https://propmodo.com/wp-content/uploads/2026/08/cotality_logo-768x234.png 768w" />				</span>
-					</div>
-					<div class="plf-success__body">
-				<p class="plf-success__status">
-					<svg width="24" height="24" viewBox="0 0 28 28" aria-hidden="true" focusable="false"><circle cx="14" cy="14" r="14" fill="currentColor"/><path d="M8.5 14.3l3.6 3.6L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-					<span data-plf-greeting>You&#039;re all set</span>
-				</p>
-				<p class="plf-success__title" id="plf-181089-8-done">
-					Your report is ready				</p>
-				<p class="plf-success__headline">Master Commercial Property Tax Automation with Cotality</p>
-				<a class="plf-btn" data-plf-download href="#" target="_blank" rel="noopener">
-					<span class="plf-btn__label">
-						Open the report					</span>
-					<svg class="plf-btn__icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg>
-				</a>
-				<p class="plf-success__note">
-					Next time you see one of our partner offers, your details will already be filled in on this device.					<button type="button" class="plf-link" data-plf-forget>Not you? Clear my details</button>
-				</p>
-			</div>
-		</div>
-				</section></template><template data-plf-candidate data-form-id="179925" data-expires="0"><section class="plf-box plf-box--card plf-scheme--light" style="--plf-accent:#4372b8;--plf-on-accent:#ffffff;" data-plf-box data-form-id="179925" aria-labelledby="plf-179925-9-title">
-							<div class="plf-box__bar" aria-hidden="true"></div>
-						<div class="plf-box__main">
-						<header class="plf-box__head">
-			<div class="plf-box__eyebrow">
-				<span class="plf-box__kicker">Partner offer</span>
-				<span class="plf-box__pill">Free guide</span>
-			</div>
-					<div class="plf-box__sponsor">
-			<span class="plf-box__presented">Presented by</span>
-			<img loading="lazy" width="417" height="120" src="https://propmodo.com/wp-content/uploads/2024/06/partner-esi-logo.png" class="plf-logo" alt="" loading="lazy" decoding="async" sizes="auto, 140px" srcset="https://propmodo.com/wp-content/uploads/2024/06/partner-esi-logo.png 500w, https://propmodo.com/wp-content/uploads/2024/06/partner-esi-logo-300x86.png 300w" />		</div>
-				</header>
-				<div class="plf-card">
-			<div class="plf-card__content">
-				<div class="plf-card__lead">
-							<div class="plf-cover plf-cover--auto plf-cover--card plf-cover--short" aria-hidden="true">
-			<span class="plf-cover__kicker">Free guide</span>
-			<span class="plf-cover__rule"></span>
-			<span class="plf-cover__title">Tenant Retention &amp; Indoor Air Quality</span>
-							<span class="plf-cover__brand">
-					<img loading="lazy" width="417" height="120" src="https://propmodo.com/wp-content/uploads/2024/06/partner-esi-logo.png" class="plf-cover__logo" alt="" loading="lazy" decoding="async" sizes="auto, 100px" srcset="https://propmodo.com/wp-content/uploads/2024/06/partner-esi-logo.png 500w, https://propmodo.com/wp-content/uploads/2024/06/partner-esi-logo-300x86.png 300w" />				</span>
-					</div>
-		<p class="plf-box__title" id="plf-179925-9-title" role="heading" aria-level="2">Tenant Retention &amp; Indoor Air Quality</p>				</div>
-				<p class="plf-box__desc">The Tenant Retention Guide to Indoor Air Quality provides action steps to improve IAQ, reduce tenant complaints, and share your results with current and prospective tenants.</p>							</div>
-			<form class="plf-form" data-plf-form data-mode="standard" novalidate>
-				<p class="plf-form__heading">Download the guide now</p>
-				<div class="plf-fields">		<div class="plf-field plf-field--first-name">
-			<label for="plf-179925-9-first_name">First name</label>
-			<input id="plf-179925-9-first_name" name="first_name" type="text" autocomplete="given-name" maxlength="100" required>
-		</div>
-				<div class="plf-field plf-field--last-name">
-			<label for="plf-179925-9-last_name">Last name</label>
-			<input id="plf-179925-9-last_name" name="last_name" type="text" autocomplete="family-name" maxlength="100" required>
-		</div>
-				<div class="plf-field plf-field--email plf-field--wide">
-			<label for="plf-179925-9-email">Work email</label>
-			<input id="plf-179925-9-email" name="email" type="email" autocomplete="email" maxlength="254" required placeholder="you@company.com" inputmode="email" spellcheck="false">
-		</div>
-				<div class="plf-field plf-field--job-title plf-field--wide">
-			<label for="plf-179925-9-job_title">Job title</label>
-			<input id="plf-179925-9-job_title" name="job_title" type="text" autocomplete="organization-title" maxlength="150" required>
-		</div>
-				<div class="plf-field plf-field--company plf-field--wide">
-			<label for="plf-179925-9-company">Company</label>
-			<input id="plf-179925-9-company" name="company" type="text" autocomplete="organization" maxlength="150" required>
-		</div>
-		<div class="plf-actions">		<button type="submit" class="plf-btn"><span class="plf-btn__label">DOWNLOAD</span><svg class="plf-btn__icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></button>
-		</div></div>		<div class="plf-hp" aria-hidden="true">
-			<label for="plf-179925-9-website">Leave this field empty</label>
-			<input id="plf-179925-9-website" name="plf_website" type="text" tabindex="-1" autocomplete="off">
-		</div>
-								<p class="plf-consent">
-			By requesting this guide, you agree that Propmodo may share your information with the sponsor to fulfill your request. The sponsor may contact you, and you can opt out at any time.							<a href="https://propmodo.com/privacy-policy/" target="_blank" rel="noopener">Privacy policy</a>
-					</p>
-						<p class="plf-error" role="alert" hidden></p>
-			</form>
-		</div>
-					</div>
-					<div class="plf-success" data-plf-success hidden tabindex="-1" aria-live="polite">
-					<div class="plf-cover plf-cover--auto plf-cover--success plf-cover--short" aria-hidden="true">
-			<span class="plf-cover__kicker">Free guide</span>
-			<span class="plf-cover__rule"></span>
-			<span class="plf-cover__title">Tenant Retention &amp; Indoor Air Quality</span>
-							<span class="plf-cover__brand">
-					<img loading="lazy" width="417" height="120" src="https://propmodo.com/wp-content/uploads/2024/06/partner-esi-logo.png" class="plf-cover__logo" alt="" loading="lazy" decoding="async" sizes="auto, 100px" srcset="https://propmodo.com/wp-content/uploads/2024/06/partner-esi-logo.png 500w, https://propmodo.com/wp-content/uploads/2024/06/partner-esi-logo-300x86.png 300w" />				</span>
-					</div>
-					<div class="plf-success__body">
-				<p class="plf-success__status">
-					<svg width="24" height="24" viewBox="0 0 28 28" aria-hidden="true" focusable="false"><circle cx="14" cy="14" r="14" fill="currentColor"/><path d="M8.5 14.3l3.6 3.6L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-					<span data-plf-greeting>You&#039;re all set</span>
-				</p>
-				<p class="plf-success__title" id="plf-179925-9-done">
-					Your guide is ready				</p>
-				<p class="plf-success__headline">Tenant Retention &amp; Indoor Air Quality</p>
-				<a class="plf-btn" data-plf-download href="#" target="_blank" rel="noopener">
-					<span class="plf-btn__label">
-						Open the guide					</span>
-					<svg class="plf-btn__icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg>
-				</a>
-				<p class="plf-success__note">
-					Next time you see one of our partner offers, your details will already be filled in on this device.					<button type="button" class="plf-link" data-plf-forget>Not you? Clear my details</button>
-				</p>
-			</div>
-		</div>
-				</section></template></div>
-
-
-
-<p class="wp-block-paragraph">The national numbers obscure how unevenly that performance is distributed, which has become the central question in any site-level decision. Tyler Webb, Mobile Ambassador at <a href="https://lp.allegion.com/student-housing.html" target="_blank" rel="noreferrer noopener">Allegion</a>, has watched the spread between institutions widen. “With the new educational landscape and the growth of NIL money there are clear winners and losers when it comes to universities,” he said. Name, image, and likeness rules now let college athletes earn money from endorsements and collective deals, and schools that can fund competitive rosters get the television exposure and application surges that follow. South Carolina took in more than 69,000 applications this cycle, up 16 percent in a year. Institutions without that machinery are competing for a shrinking pool of in-region students, and a few have closed outright.</p>
-
-
-
-<p class="wp-block-paragraph">Operations are where student housing diverges most from conventional multifamily and where the upside tends to sit for a buyer willing to invest. Turnover happens almost entirely at once, residents are often living away from home for the first time, and management is hands-on by necessity. Webb points to the recurring costs that rarely get underwritten carefully because each one looks small. “Student housing is a space where upgrades can really make a difference,” he said. “Even reducing something like after-hours lockouts and maintenance calls are often very costly and reducing them can provide immediate cost savings.” A property fielding lockout calls every weekend is paying someone to drive across town at two in the morning.</p>
-
-
-
-<p class="wp-block-paragraph">Several of those costs respond to hardware. <a href="https://commercial.schlage.com/en/campaigns/xe360-series-with-realsync.html" target="_blank" rel="noreferrer noopener">Electronic locks</a> remove the rekeying cycle that otherwise requires temporary labor every August, smart thermostats limit the damage a resident can do by leaving windows open with the heat running, and water sensors catch leaks before they reach the unit below. Specification matters because the equipment has to survive a resident population that has never maintained a home before. “The right hardware is built to be robust and can last even with heavy use associated with student housing,” Webb said.</p>
-
-
-
-<p class="wp-block-paragraph">Access control also affects who signs the lease, since parents are frequently the guarantors and often the decision makers. “Parents are really interested in the security of a building, they are much more comfortable with renting for their kids if they know that they don’t have to worry about safety,” Webb said. A building that can demonstrate controlled entry and credential management is answering the question a parent is actually asking on a tour.</p>
-
-
-
-<p class="wp-block-paragraph">Mobile credentials have moved from differentiator toward expectation as campuses have built out their own apps, and students who already use their phones for dining, transit, and their student ID find a fob dated by comparison. Webb still sees pricing power in it. “The mobile experience is still considered a premium experience and can help push up the price points of the properties that lean into it,” he said.</p>
-
-
-
-<p class="wp-block-paragraph">Leasing runs on an unusual schedule in this sector, which is where remotely issued credentials matter. Self-guided tours require access that can be granted and revoked without anyone on site. “Students have different schedules and often want to tour during off hours,” Webb said. “They also act very quickly when it comes to making housing decisions so reducing the friction of leasing is really important.”</p>
-
-
-
-<p class="wp-block-paragraph">Then there is the part of student housing operations owners tend to discuss privately, which is that some residents cause problems and attributing damage has historically been guesswork. “Access control can help manage issues on the property,” Webb said. “If things start getting broken or there are disruptive events, you can audit who exactly was at the property at what time to try to understand who might be causing the problem.”</p>
-
-
-
-<p class="wp-block-paragraph">Conventional multifamily has softened enough that owners who previously had no interest in student housing are starting to run the numbers. National apartment vacancy has climbed, rent growth has flattened, and concessions have become common across oversupplied Sun Belt markets. A sector holding 95 percent occupancy reads differently against that backdrop than it did three years ago, and more of what made it daunting is now addressable with equipment rather than staffing.</p>
-<p>The post <a href="https://propmodo.com/access-control-upgrades-are-making-student-housing-an-easier-investment/">Access Control Upgrades Are Making Student Housing an Easier Investment</a> appeared first on <a href="https://propmodo.com">Propmodo</a>.</p>
-]]></content:encoded>
-					
-		
-		
-		<media:thumbnail url="https://propmodo.com/wp-content/uploads/2026/12/student-housing-apartment.jpg" />	</item>
 	</channel>
 </rss>
