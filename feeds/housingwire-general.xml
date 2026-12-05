@@ -12,7 +12,7 @@
 	<atom:link href="https://www.housingwire.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.housingwire.com/</link>
 	<description>HousingWire is the nation&#039;s most influential source of news and information on housing and mortgage lending.</description>
-	<lastBuildDate>Thu, 03 Dec 2026 21:51:46 +0000</lastBuildDate>
+	<lastBuildDate>Fri, 04 Dec 2026 21:10:07 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,230 +28,226 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">165477913</site>	<item>
-		<title>Why the mortgage trust gap is widening</title>
-		<link>https://www.housingwire.com/articles/mortgage-trust-gap-ai/</link>
-					<comments>https://www.housingwire.com/articles/mortgage-trust-gap-ai/#respond</comments>
+		<title>AOC reboots a $300B bill to fund a federal public housing authority</title>
+		<link>https://www.housingwire.com/articles/homes-act-hud-authority/</link>
+					<comments>https://www.housingwire.com/articles/homes-act-hud-authority/#respond</comments>
 		
-		<dc:creator><![CDATA[John Seroka]]></dc:creator>
-		<pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
-				<category><![CDATA[Contributors]]></category>
-		<category><![CDATA[Mortgage]]></category>
-		<category><![CDATA[Opinion]]></category>
-		<category><![CDATA[HWmember]]></category>
-		<category><![CDATA[Mortgage Coach]]></category>
-		<category><![CDATA[Mortgage Servicing]]></category>
-		<category><![CDATA[Technology]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=612936</guid>
-
-					<description><![CDATA[<p>Most borrowers still choose a lender by referral; more of them are checking that lender’s advice before they commit</p>]]></description>
-		
-					<wfw:commentRss>https://www.housingwire.com/articles/mortgage-trust-gap-ai/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">612936</post-id>	</item>
-		<item>
-		<title>Immigration slowdown hits housing labor and buyer demand</title>
-		<link>https://www.housingwire.com/articles/immigration-housing-triple-threat/</link>
-					<comments>https://www.housingwire.com/articles/immigration-housing-triple-threat/#respond</comments>
-		
-		<dc:creator><![CDATA[John McManus]]></dc:creator>
-		<pubDate>Thu, 03 Dec 2026 21:51:44 +0000</pubDate>
-				<category><![CDATA[Housing Market]]></category>
-		<category><![CDATA[Policy]]></category>
+		<dc:creator><![CDATA[Tyler Williams]]></dc:creator>
+		<pubDate>Fri, 04 Dec 2026 21:10:02 +0000</pubDate>
+				<category><![CDATA[Policy]]></category>
 		<category><![CDATA[The Builder's Daily]]></category>
-		<category><![CDATA[homebuilder]]></category>
-		<category><![CDATA[Housing Policy]]></category>
+		<category><![CDATA[Affordable Housing]]></category>
+		<category><![CDATA[HUD]]></category>
 		<category><![CDATA[HWmember]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=613257</guid>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=613373</guid>
 
-					<description><![CDATA[<p>Brookings and AEI project 2025 net migration turning negative by 340,000 to 890,000, risking the 1st population decline since 1790</p>]]></description>
+					<description><![CDATA[<p>The Homes Act would authorizes $30 billion annually for FY 2027–2037 to build, acquire and preserve affordable housing </p>]]></description>
 		
-					<wfw:commentRss>https://www.housingwire.com/articles/immigration-housing-triple-threat/feed/</wfw:commentRss>
+					<wfw:commentRss>https://www.housingwire.com/articles/homes-act-hud-authority/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
-		<post-id xmlns="com-wordpress:feed-additions:1">613257</post-id>	</item>
+		<post-id xmlns="com-wordpress:feed-additions:1">613373</post-id>	</item>
 		<item>
-		<title>Each state now gets graded on wildfire readiness and risk</title>
-		<link>https://www.housingwire.com/articles/wildfire-readiness-winners/</link>
-					<comments>https://www.housingwire.com/articles/wildfire-readiness-winners/#respond</comments>
+		<title>Toll Brothers preview flags cautious 2027 guidance and buybacks</title>
+		<link>https://www.housingwire.com/articles/toll-brothers-2027-outlook-preview/</link>
+					<comments>https://www.housingwire.com/articles/toll-brothers-2027-outlook-preview/#respond</comments>
 		
-		<dc:creator><![CDATA[Richard Lawson]]></dc:creator>
-		<pubDate>Thu, 03 Dec 2026 21:15:21 +0000</pubDate>
-				<category><![CDATA[Architecture]]></category>
-		<category><![CDATA[Policy]]></category>
-		<category><![CDATA[Real Estate]]></category>
-		<category><![CDATA[The Builder's Daily]]></category>
-		<category><![CDATA[HWmember]]></category>
-		<category><![CDATA[Insurance]]></category>
-		<category><![CDATA[Wildfire]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=613213</guid>
-
-					<description><![CDATA[<p>A national scorecard weighs codes, training, and licensing, and credits funding to retrofit and reduce fuels for wildfires</p>]]></description>
-		
-					<wfw:commentRss>https://www.housingwire.com/articles/wildfire-readiness-winners/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">613213</post-id>	</item>
-		<item>
-		<title>AI will fail without clean homebuilding data, here is the fix</title>
-		<link>https://www.housingwire.com/articles/homebuilding-data-not-software/</link>
-					<comments>https://www.housingwire.com/articles/homebuilding-data-not-software/#respond</comments>
-		
-		<dc:creator><![CDATA[Scott Finfer]]></dc:creator>
-		<pubDate>Thu, 03 Dec 2026 20:49:24 +0000</pubDate>
+		<dc:creator><![CDATA[Dan Oppenheim]]></dc:creator>
+		<pubDate>Fri, 04 Dec 2026 20:54:53 +0000</pubDate>
 				<category><![CDATA[Housing Market]]></category>
 		<category><![CDATA[Leadership]]></category>
 		<category><![CDATA[The Builder's Daily]]></category>
-		<category><![CDATA[Data & Analytics]]></category>
+		<category><![CDATA[Earnings]]></category>
 		<category><![CDATA[homebuilder]]></category>
 		<category><![CDATA[HWmember]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=613223</guid>
+		<category><![CDATA[Toll Brothers]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=613357</guid>
 
-					<description><![CDATA[<p>Legacy systems can stay, but a normalized data layer is required before AI and analytics scale</p>]]></description>
+					<description><![CDATA[<p>Backlog near 4,400 homes could support visibility even if deliveries trend toward 10,000 in 2027</p>]]></description>
 		
-					<wfw:commentRss>https://www.housingwire.com/articles/homebuilding-data-not-software/feed/</wfw:commentRss>
+					<wfw:commentRss>https://www.housingwire.com/articles/toll-brothers-2027-outlook-preview/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
-		<post-id xmlns="com-wordpress:feed-additions:1">613223</post-id>	</item>
+		<post-id xmlns="com-wordpress:feed-additions:1">613357</post-id>	</item>
 		<item>
-		<title>Gen Z drives VA purchase growth as younger veterans enter costly markets</title>
-		<link>https://www.housingwire.com/articles/gen-z-buyers-drive-va-purchase-growth-fy26/</link>
-					<comments>https://www.housingwire.com/articles/gen-z-buyers-drive-va-purchase-growth-fy26/#respond</comments>
+		<title>New federal housing agreement cheered, but trade groups want GSEs at the table</title>
+		<link>https://www.housingwire.com/articles/hud-usda-va-mou-trade-groups-gse-coordination/</link>
+					<comments>https://www.housingwire.com/articles/hud-usda-va-mou-trade-groups-gse-coordination/#respond</comments>
 		
-		<dc:creator><![CDATA[HousingWire Automation]]></dc:creator>
-		<pubDate>Thu, 03 Dec 2026 20:12:20 +0000</pubDate>
+		<dc:creator><![CDATA[Flávia Furlan Nunes]]></dc:creator>
+		<pubDate>Fri, 04 Dec 2026 20:51:50 +0000</pubDate>
 				<category><![CDATA[Mortgage]]></category>
-		<category><![CDATA[Origination]]></category>
-		<category><![CDATA[Gen Z]]></category>
+		<category><![CDATA[Regulatory]]></category>
+		<category><![CDATA[Community Home Lenders of America]]></category>
+		<category><![CDATA[Department of Veterans Affairs]]></category>
+		<category><![CDATA[HUD]]></category>
 		<category><![CDATA[HWmember]]></category>
-		<category><![CDATA[VA Loan]]></category>
-		<category><![CDATA[Veterans]]></category>
-		<category><![CDATA[Veterans United Home Loans]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=613208</guid>
+		<category><![CDATA[Mortgage Bankers Association]]></category>
+		<category><![CDATA[USDA]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=613394</guid>
 
-					<description><![CDATA[<p>VA purchase loans among this group climbed 30% in fiscal year 2026</p>]]></description>
+					<description><![CDATA[<p>MOU signed earlier this week targets improved housing affordability across FHA, VA and USDA lending programs</p>]]></description>
 		
-					<wfw:commentRss>https://www.housingwire.com/articles/gen-z-buyers-drive-va-purchase-growth-fy26/feed/</wfw:commentRss>
+					<wfw:commentRss>https://www.housingwire.com/articles/hud-usda-va-mou-trade-groups-gse-coordination/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
-		<post-id xmlns="com-wordpress:feed-additions:1">613208</post-id>	</item>
+		<post-id xmlns="com-wordpress:feed-additions:1">613394</post-id>	</item>
 		<item>
-		<title>HighTechLending targets financial advisers with launch of new EquitySelect HELOC option</title>
-		<link>https://www.housingwire.com/articles/hightechlending-equityselect-for-advisors-heloc-launch/</link>
-					<comments>https://www.housingwire.com/articles/hightechlending-equityselect-for-advisors-heloc-launch/#respond</comments>
+		<title>Negative jobs report won&#8217;t stop the Fed from hiking rates</title>
+		<link>https://www.housingwire.com/articles/november-jobs-report-fed/</link>
+					<comments>https://www.housingwire.com/articles/november-jobs-report-fed/#respond</comments>
 		
-		<dc:creator><![CDATA[Neil Pierson]]></dc:creator>
-		<pubDate>Thu, 03 Dec 2026 18:01:49 +0000</pubDate>
-				<category><![CDATA[Mortgage]]></category>
-		<category><![CDATA[Reverse]]></category>
-		<category><![CDATA[Financial Adviser]]></category>
-		<category><![CDATA[HighTechLending]]></category>
-		<category><![CDATA[Home Equity]]></category>
+		<dc:creator><![CDATA[Logan Mohtashami]]></dc:creator>
+		<pubDate>Fri, 04 Dec 2026 17:48:16 +0000</pubDate>
+				<category><![CDATA[Housing Market]]></category>
+		<category><![CDATA[Mortgage Rates]]></category>
+		<category><![CDATA[Federal Reserve]]></category>
 		<category><![CDATA[HWmember]]></category>
-		<category><![CDATA[Retirement]]></category>
-		<category><![CDATA[Reverse Mortgage Daily]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=613173</guid>
+		<category><![CDATA[Jobs Report]]></category>
+		<category><![CDATA[Unemployment]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=613339</guid>
 
-					<description><![CDATA[<p>Move reflects growing integration of home equity planning into retirement strategies as homeowners sit on trillions in housing wealth</p>]]></description>
+					<description><![CDATA[<p>The labor data that matters is still trending in a way that supports a hike next week</p>]]></description>
 		
-					<wfw:commentRss>https://www.housingwire.com/articles/hightechlending-equityselect-for-advisors-heloc-launch/feed/</wfw:commentRss>
+					<wfw:commentRss>https://www.housingwire.com/articles/november-jobs-report-fed/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
-		<post-id xmlns="com-wordpress:feed-additions:1">613173</post-id>	</item>
+		<post-id xmlns="com-wordpress:feed-additions:1">613339</post-id>	</item>
 		<item>
-		<title>Optimal Blue names Erin Wester CEO effective Jan. 1</title>
-		<link>https://www.housingwire.com/articles/optimal-blue-wester-ceo-2027/</link>
-					<comments>https://www.housingwire.com/articles/optimal-blue-wester-ceo-2027/#respond</comments>
-		
-		<dc:creator><![CDATA[Sarah Wolak]]></dc:creator>
-		<pubDate>Thu, 03 Dec 2026 18:01:00 +0000</pubDate>
-				<category><![CDATA[Mortgage]]></category>
-		<category><![CDATA[People Movers]]></category>
-		<category><![CDATA[HWmember]]></category>
-		<category><![CDATA[Optimal Blue]]></category>
-		<category><![CDATA[Team Leaders]]></category>
-		<category><![CDATA[Technology]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=613144</guid>
-
-					<description><![CDATA[<p>Current CEO Joe Tyrrell will lead Orion Software Group and continue as Optimal Blue chairman and strategic adviser</p>]]></description>
-		
-					<wfw:commentRss>https://www.housingwire.com/articles/optimal-blue-wester-ceo-2027/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">613144</post-id>	</item>
-		<item>
-		<title>Real estate’s independent contractor model gets a boost from Congress</title>
-		<link>https://www.housingwire.com/articles/house-bill-agent-contractors/</link>
-					<comments>https://www.housingwire.com/articles/house-bill-agent-contractors/#respond</comments>
+		<title>Why Compass wants nine MLS cases tossed or moved out of New York</title>
+		<link>https://www.housingwire.com/articles/compass-dismiss-transfer-mls-lawsuits/</link>
+					<comments>https://www.housingwire.com/articles/compass-dismiss-transfer-mls-lawsuits/#respond</comments>
 		
 		<dc:creator><![CDATA[Brooklee Han]]></dc:creator>
-		<pubDate>Thu, 03 Dec 2026 16:54:08 +0000</pubDate>
-				<category><![CDATA[Agent]]></category>
-		<category><![CDATA[Legislation]]></category>
+		<pubDate>Fri, 04 Dec 2026 17:34:20 +0000</pubDate>
+				<category><![CDATA[Legal]]></category>
+		<category><![CDATA[MLS/Associations]]></category>
 		<category><![CDATA[Real Estate]]></category>
-		<category><![CDATA[House of Representatives]]></category>
+		<category><![CDATA[California Regional MLS]]></category>
+		<category><![CDATA[Clear Cooperation]]></category>
+		<category><![CDATA[Compass International Holdings]]></category>
 		<category><![CDATA[HWmember]]></category>
-		<category><![CDATA[National Association of Realtors]]></category>
-		<category><![CDATA[Real Estate Agents]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=613179</guid>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=613340</guid>
 
-					<description><![CDATA[<p>H.R. 3495 targets Fair Labor Standards Act classification as NAR cites 89% of members as independent contractors</p>]]></description>
+					<description><![CDATA[<p>Firm argues the suits are anticipatory declaratory judgment actions and seeks a pause on discovery pending a ruling</p>]]></description>
 		
-					<wfw:commentRss>https://www.housingwire.com/articles/house-bill-agent-contractors/feed/</wfw:commentRss>
+					<wfw:commentRss>https://www.housingwire.com/articles/compass-dismiss-transfer-mls-lawsuits/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
-		<post-id xmlns="com-wordpress:feed-additions:1">613179</post-id>	</item>
+		<post-id xmlns="com-wordpress:feed-additions:1">613340</post-id>	</item>
 		<item>
-		<title>Why real estate agents struggle to turn advice into consistent action</title>
-		<link>https://www.housingwire.com/articles/real-estate-agents-action-problem/</link>
-					<comments>https://www.housingwire.com/articles/real-estate-agents-action-problem/#respond</comments>
+		<title>BTIG: Mortgage lenders to face rate pressure but solid credit in 2027</title>
+		<link>https://www.housingwire.com/articles/btig-2027-mortgage-outlook-rates-credit-servicing/</link>
+					<comments>https://www.housingwire.com/articles/btig-2027-mortgage-outlook-rates-credit-servicing/#respond</comments>
 		
-		<dc:creator><![CDATA[Gino Caropreso]]></dc:creator>
-		<pubDate>Thu, 03 Dec 2026 16:50:23 +0000</pubDate>
+		<dc:creator><![CDATA[Flávia Furlan Nunes]]></dc:creator>
+		<pubDate>Fri, 04 Dec 2026 17:03:13 +0000</pubDate>
+				<category><![CDATA[Mortgage]]></category>
+		<category><![CDATA[Origination]]></category>
+		<category><![CDATA[Banking]]></category>
+		<category><![CDATA[Credit]]></category>
+		<category><![CDATA[HWmember]]></category>
+		<category><![CDATA[Mortgage Insurance]]></category>
+		<category><![CDATA[Mortgage Rates]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=613319</guid>
+
+					<description><![CDATA[<p>Analysts expect $1.9T in 2027 originations, stable credit and servicing-driven earnings</p>]]></description>
+		
+					<wfw:commentRss>https://www.housingwire.com/articles/btig-2027-mortgage-outlook-rates-credit-servicing/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">613319</post-id>	</item>
+		<item>
+		<title>Real estate agents, stop scattering your marketing</title>
+		<link>https://www.housingwire.com/articles/real-estate-marketing-focus/</link>
+					<comments>https://www.housingwire.com/articles/real-estate-marketing-focus/#respond</comments>
+		
+		<dc:creator><![CDATA[Darryl Davis]]></dc:creator>
+		<pubDate>Fri, 04 Dec 2026 16:52:56 +0000</pubDate>
 				<category><![CDATA[Agent]]></category>
+		<category><![CDATA[Brokerage]]></category>
 		<category><![CDATA[Contributors]]></category>
 		<category><![CDATA[Real Estate]]></category>
 		<category><![CDATA[HWmember]]></category>
-		<category><![CDATA[Lead Generation]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=613176</guid>
+		<category><![CDATA[Real Estate Marketing]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=612170</guid>
 
-					<description><![CDATA[<p>Agent coaching feedback highlights small daily outreach habits that drove referrals and new opportunities</p>]]></description>
+					<description><![CDATA[<p>The article argues results improve when leaders cut clutter and coach deeper execution in the top 1–2 channels</p>]]></description>
 		
-					<wfw:commentRss>https://www.housingwire.com/articles/real-estate-agents-action-problem/feed/</wfw:commentRss>
+					<wfw:commentRss>https://www.housingwire.com/articles/real-estate-marketing-focus/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
-		<post-id xmlns="com-wordpress:feed-additions:1">613176</post-id>	</item>
+		<post-id xmlns="com-wordpress:feed-additions:1">612170</post-id>	</item>
 		<item>
-		<title>Texas is bluer now, will homebuyers start moving out?</title>
-		<link>https://www.housingwire.com/articles/texas-market-migration-cools/</link>
-					<comments>https://www.housingwire.com/articles/texas-market-migration-cools/#respond</comments>
+		<title>Realcomp adds a pre-market listing network for subscriber agents</title>
+		<link>https://www.housingwire.com/articles/realcomp-pre-market-listing-network/</link>
+					<comments>https://www.housingwire.com/articles/realcomp-pre-market-listing-network/#respond</comments>
+		
+		<dc:creator><![CDATA[HousingWire Automation]]></dc:creator>
+		<pubDate>Fri, 04 Dec 2026 16:17:10 +0000</pubDate>
+				<category><![CDATA[MLS/Associations]]></category>
+		<category><![CDATA[Real Estate]]></category>
+		<category><![CDATA[HWmember]]></category>
+		<category><![CDATA[Michigan]]></category>
+		<category><![CDATA[MLS]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=613320</guid>
+
+					<description><![CDATA[<p>The MLS-only category lets agents test demand without days on market or public listing history</p>]]></description>
+		
+					<wfw:commentRss>https://www.housingwire.com/articles/realcomp-pre-market-listing-network/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">613320</post-id>	</item>
+		<item>
+		<title>November payrolls dipped, what it means for the Fed next week</title>
+		<link>https://www.housingwire.com/articles/november-payrolls-fall-6000/</link>
+					<comments>https://www.housingwire.com/articles/november-payrolls-fall-6000/#respond</comments>
 		
 		<dc:creator><![CDATA[Brooklee Han]]></dc:creator>
-		<pubDate>Thu, 03 Dec 2026 16:29:00 +0000</pubDate>
-				<category><![CDATA[Agent]]></category>
-		<category><![CDATA[Housing Market]]></category>
-		<category><![CDATA[Real Estate]]></category>
-		<category><![CDATA[Covid-19]]></category>
-		<category><![CDATA[Democratic Party]]></category>
+		<pubDate>Fri, 04 Dec 2026 15:48:25 +0000</pubDate>
+				<category><![CDATA[Housing Market]]></category>
+		<category><![CDATA[Federal Reserve]]></category>
 		<category><![CDATA[HWmember]]></category>
-		<category><![CDATA[Texas]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=613147</guid>
+		<category><![CDATA[Inflation]]></category>
+		<category><![CDATA[Jobs Report]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=613311</guid>
 
-					<description><![CDATA[<p>Net inflow cooled from about 600,000 in 2023 and 2024 to 391,000 in 2025, while DOM rose to 98 days</p>]]></description>
+					<description><![CDATA[<p>Construction added 8,000 jobs, but residential construction lost 3,700 positions in November</p>]]></description>
 		
-					<wfw:commentRss>https://www.housingwire.com/articles/texas-market-migration-cools/feed/</wfw:commentRss>
+					<wfw:commentRss>https://www.housingwire.com/articles/november-payrolls-fall-6000/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
-		<post-id xmlns="com-wordpress:feed-additions:1">613147</post-id>	</item>
+		<post-id xmlns="com-wordpress:feed-additions:1">613311</post-id>	</item>
+		<item>
+		<title>Here&#8217;s Congressman Harder&#8217;s vision for a ROAD 2.0 housing bill</title>
+		<link>https://www.housingwire.com/articles/rep-josh-harder-discusses-housing-proposals/</link>
+					<comments>https://www.housingwire.com/articles/rep-josh-harder-discusses-housing-proposals/#respond</comments>
+		
+		<dc:creator><![CDATA[Tyler Williams]]></dc:creator>
+		<pubDate>Fri, 04 Dec 2026 14:45:16 +0000</pubDate>
+				<category><![CDATA[Housing Market]]></category>
+		<category><![CDATA[Policy]]></category>
+		<category><![CDATA[The Builder's Daily]]></category>
+		<category><![CDATA[House of Representatives]]></category>
+		<category><![CDATA[Housing Policy]]></category>
+		<category><![CDATA[HWmember]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=613253</guid>
+
+					<description><![CDATA[<p>In an interview, Rep. Josh Harder (D-CA) maps out a raft of new bipartisan policy targets on building costs, financing and supply</p>]]></description>
+		
+					<wfw:commentRss>https://www.housingwire.com/articles/rep-josh-harder-discusses-housing-proposals/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">613253</post-id>	</item>
 	</channel>
 </rss>
