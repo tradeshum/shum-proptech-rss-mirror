@@ -12,7 +12,7 @@
 	<atom:link href="https://www.housingwire.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.housingwire.com/</link>
 	<description>HousingWire is the nation&#039;s most influential source of news and information on housing and mortgage lending.</description>
-	<lastBuildDate>Fri, 04 Dec 2026 21:10:07 +0000</lastBuildDate>
+	<lastBuildDate>Sat, 05 Dec 2026 21:55:57 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,29 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">165477913</site>	<item>
+		<title>Could Nvidia&#8217;s drama help the housing market?</title>
+		<link>https://www.housingwire.com/articles/nvidia-drama-housing-market/</link>
+					<comments>https://www.housingwire.com/articles/nvidia-drama-housing-market/#respond</comments>
+		
+		<dc:creator><![CDATA[Logan Mohtashami]]></dc:creator>
+		<pubDate>Sat, 05 Dec 2026 21:55:53 +0000</pubDate>
+				<category><![CDATA[Housing Market]]></category>
+		<category><![CDATA[Mortgage Rates]]></category>
+		<category><![CDATA[Federal Reserve]]></category>
+		<category><![CDATA[Home Sales]]></category>
+		<category><![CDATA[Housing Inventory]]></category>
+		<category><![CDATA[HWmember]]></category>
+		<category><![CDATA[Purchase Applications]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=613415</guid>
+
+					<description><![CDATA[<p>Bond yields have recently been moving in tandem with AI stocks</p>]]></description>
+		
+					<wfw:commentRss>https://www.housingwire.com/articles/nvidia-drama-housing-market/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">613415</post-id>	</item>
+		<item>
 		<title>AOC reboots a $300B bill to fund a federal public housing authority</title>
 		<link>https://www.housingwire.com/articles/homes-act-hud-authority/</link>
 					<comments>https://www.housingwire.com/articles/homes-act-hud-authority/#respond</comments>
@@ -227,27 +250,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">613311</post-id>	</item>
-		<item>
-		<title>Here&#8217;s Congressman Harder&#8217;s vision for a ROAD 2.0 housing bill</title>
-		<link>https://www.housingwire.com/articles/rep-josh-harder-discusses-housing-proposals/</link>
-					<comments>https://www.housingwire.com/articles/rep-josh-harder-discusses-housing-proposals/#respond</comments>
-		
-		<dc:creator><![CDATA[Tyler Williams]]></dc:creator>
-		<pubDate>Fri, 04 Dec 2026 14:45:16 +0000</pubDate>
-				<category><![CDATA[Housing Market]]></category>
-		<category><![CDATA[Policy]]></category>
-		<category><![CDATA[The Builder's Daily]]></category>
-		<category><![CDATA[House of Representatives]]></category>
-		<category><![CDATA[Housing Policy]]></category>
-		<category><![CDATA[HWmember]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=613253</guid>
-
-					<description><![CDATA[<p>In an interview, Rep. Josh Harder (D-CA) maps out a raft of new bipartisan policy targets on building costs, financing and supply</p>]]></description>
-		
-					<wfw:commentRss>https://www.housingwire.com/articles/rep-josh-harder-discusses-housing-proposals/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">613253</post-id>	</item>
 	</channel>
 </rss>
