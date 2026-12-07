@@ -43,6 +43,10 @@ Match by SUBJECT (brand + project, person, place, event), not by article headlin
 2026-12-03 | sent | Palm Beach, $100M Regency mansion, Marion Sims Wyeth
 2026-12-03 | sent | Palm Desert, Coachella Valley, $62M mansion record
 2026-12-03 | sent | NYC, The Surrey, $1M-a-month rental record
+2026-12-07 | sent | NYC, 432 Park Avenue penthouse relisted at $80M from $169M (Fawaz Alhokair)
+2026-12-07 | sent | NYC, The Dakota, record listings, generational turnover
+2026-12-07 | sent | Queen of Versailles, $100M Orlando mansion completion
+2026-12-07 | sent | South Florida $100M+ mansions market (14 listings)
 
 ## Marked skip by the owner
 2026-11-18 | skip | Waldorf Astoria Residences (the UAE projects in Ras Al Khaimah and Abu Dhabi are sold out, nothing to offer or link to for now; revisit only if resales or a new UAE launch appear)
