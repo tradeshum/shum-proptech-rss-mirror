@@ -13,13 +13,13 @@
 	<atom:link href="https://propmodo.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://propmodo.com/</link>
 	<description>Decoding Real Estate</description>
-	<lastBuildDate>Tue, 08 Dec 2026 00:43:28 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 09 Dec 2026 05:11:38 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
 	<sy:updateFrequency>
 	1	</sy:updateFrequency>
-	<generator>https://wordpress.org/?v=7.1.5</generator>
+	<generator>https://wordpress.org/?v=7.2</generator>
 
 <image>
 	<url>https://propmodo.com/wp-content/uploads/2024/12/cropped-propmodo-icon-512-32x32.png</url>
@@ -29,6 +29,133 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Buildings Still Need More Facilities Managers Than AI Can Replace</title>
+		<link>https://propmodo.com/buildings-still-need-more-facilities-managers-than-ai-can-replace/</link>
+		
+		<dc:creator><![CDATA[Franco Faraudo]]></dc:creator>
+		<pubDate>Wed, 09 Dec 2026 05:11:37 +0000</pubDate>
+				<category><![CDATA[Operations]]></category>
+		<category><![CDATA[Property & Facilities Management]]></category>
+		<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[Facilities management]]></category>
+		<category><![CDATA[JLL]]></category>
+		<category><![CDATA[Labor]]></category>
+		<guid isPermaLink="false">https://propmodo.com/?p=182361</guid>
+
+					<description><![CDATA[<p>Facilities management faces a talent crisis as retirements, skilled trades shortages, AI, and rising workplace demands reshape the industry.</p>
+<p>The post <a href="https://propmodo.com/buildings-still-need-more-facilities-managers-than-ai-can-replace/">Buildings Still Need More Facilities Managers Than AI Can Replace</a> appeared first on <a href="https://propmodo.com">Propmodo</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph">Almost nobody graduates from college planning to manage buildings. The profession has always filled itself from adjacent places, pulling in people who started in the trades and moved up, military veterans with logistics or engineering backgrounds, construction managers who wanted to stop traveling, and property administrators who learned the mechanical side on the job. No undergraduate pipeline feeds the field the way one feeds accounting or nursing, and for most of the profession&#8217;s history that worked well enough because the job was learnable through experience and the people doing it tended to stay for decades. Those people are retiring now, and the generation behind them was steered toward four-year degrees and away from the vocational training that produced the trades talent buildings run on.</p>
+
+
+
+<p class="wp-block-paragraph">Job descriptions have moved considerably upmarket in the meantime. &#8220;We have gone to a place where it is often more of a white-collar job than a blue collar one. Our industry has shifted from being building managers to experience managers,&#8221; said Chris Fernandez, Lead for Workplace Management in the Americas at JLL. Fernandez took over the Americas business in June, overseeing facilities management, engineering, technical building services, sustainability, and occupancy across client accounts, after two decades at the firm and an earlier career as a construction engineer and an Air Force officer running construction projects. Keeping equipment running is now a fraction of the role, which also covers vendor contracts, energy procurement, sustainability reporting, space utilization data, and the question of whether anyone wants to come into the building at all.</p>
+
+
+
+<p class="wp-block-paragraph">JLL&#8217;s Global State of Facilities Management Report, published in October and built on responses from 1,321 organizations across 15 countries, found workforce insufficiency to be the risk that disrupted facilities operations most over the past year. Close to 70 percent of organizations reported disruption from skilled trades shortages and from shortfalls in AI and technical skills, while fewer than 45 percent said they were prepared to manage those risks over the next three to five years, the widest distance in the survey between how much a risk disrupts operations and how ready anyone is for it. An aging workforce and decades of low vocational school enrollment drive most of it, compounded by building systems and management tools that now demand digital skills on top of mechanical ones. JLL has elsewhere projected 2.1 million unfilled skilled trades positions by 2030.</p>
+
+
+
+<p class="wp-block-paragraph">All of this is happening while the function gains importance rather than loses it. Half of occupiers in the survey rated facilities management as a high-impact driver of competitive advantage today, a figure they expect to reach 82 percent by 2030, and among those who see it strategically, 64 percent plan to increase facilities budgets while 58 percent plan to add headcount. Firms are committing to hire into a labor market that does not have the people.</p>
+
+
+
+<p class="wp-block-paragraph">Recruiting at the front end, before people have chosen something else, is the only route to changing that. &#8220;We need to get in front of younger folks to show them that this is a much different job than they might think from the outside. I have been encouraged that there are some colleges that are starting to offer degrees in facilities management,&#8221; Fernandez said. Those programs exist and report strong outcomes, with the IFMA Foundation accrediting roughly 31 degree and certificate programs worldwide and accredited programs regularly citing placement rates at or near 100 percent. Thirty-one programs is a small number against a shortage measured in millions, and awareness is the harder problem, since a high school senior choosing a major has usually never heard the phrase facilities management and has no mental picture of the job beyond a maintenance uniform.</p>
+
+
+
+<p class="wp-block-paragraph">Recruiting is also complicated by the fact that facilities management is no longer one job. &#8220;There are broadly two different roles, the management and the technician. Managers don&#8217;t need to have certifications but they do need to have a lot of knowledge about them,&#8221; Fernandez said. Trade credentials, licenses, and hands-on equipment experience define the technician path, and that side is where the retirement wave hits hardest. The management path requires enough technical fluency to evaluate work, scope a project, and know when a contractor&#8217;s recommendation does not add up, without necessarily holding the certifications involved. Those are different people with different training, and recruiting for them as though they are interchangeable is part of why the hiring has been so hard.</p>
+
+
+
+<p class="wp-block-paragraph">Managers in particular are being asked for a skill set the profession did not historically select for. &#8220;Hospitality is a huge focus and that requires some big-picture thinking. Hotels do this well and that&#8217;s why we are seeing companies bring in hospitality industry professionals for facilities teams,&#8221; Fernandez said. An employer trying to justify an office is competing against a kitchen table, and the things that tip that decision look closer to what a hotel general manager thinks about than what a chief engineer does. Service recovery, anticipating what someone needs before they ask, and running a consistent experience across a portfolio are hospitality competencies, and firms have started hiring directly out of that industry rather than waiting for facilities veterans to develop them.</p>
+
+
+
+<p class="wp-block-paragraph">Adoption of AI and robotics in facilities operations is moving quickly, with 45 percent of occupiers scaling or optimizing AI today and that figure projected to hit 86 percent by 2030, while robotics moves from 37 percent to 71 percent over the same period. Judgment has shifted position rather than disappeared. &#8220;AI can be extremely helpful but it can also give the wrong answer. We had a team that was using AI but then later found that the AI was making some assumptions that led them to bring on the wrong vendor for a job. You need to have enough experience to be able to be critical about what the AI is doing,&#8221; Fernandez said. A recommendation that looks reasonable and is wrong costs more than no recommendation, and catching it requires someone who knows how the system actually works. Data readiness came out as the weakest foundation under all of this, with only 32 percent of occupiers reporting readiness on four or more of six operational fundamentals before deploying AI.</p>
+
+
+
+<p class="wp-block-paragraph">Buildings are getting more complicated, the expectations placed on them are rising, and the tools meant to help require experienced people to supervise them. None of that is going to be automated away, and the firms treating recruiting and training as a core operating function rather than an HR line item are the ones that will have staff to run their portfolios in ten years. Everyone else is bidding for the same shrinking pool</p>
+<p>The post <a href="https://propmodo.com/buildings-still-need-more-facilities-managers-than-ai-can-replace/">Buildings Still Need More Facilities Managers Than AI Can Replace</a> appeared first on <a href="https://propmodo.com">Propmodo</a>.</p>
+]]></content:encoded>
+					
+		
+		
+		<media:thumbnail url="https://propmodo.com/wp-content/uploads/2026/12/facilities-manager-engineer.jpg" />	</item>
+		<item>
+		<title>Transit Ridership Sits at 83% of 2019 as Bus-Heavy Metros Pull Ahead</title>
+		<link>https://propmodo.com/transit-ridership-sits-at-83-of-2019-as-bus-heavy-metros-pull-ahead/</link>
+		
+		<dc:creator><![CDATA[Propmodo Team]]></dc:creator>
+		<pubDate>Wed, 09 Dec 2026 00:25:34 +0000</pubDate>
+				<category><![CDATA[Fast Take]]></category>
+		<guid isPermaLink="false">https://propmodo.com/?p=182365</guid>
+
+					<description><![CDATA[<p>Transit ridership is stuck at 83% of 2019 levels, yet Raleigh sits at 112%. See which systems are growing, which are stalling, and why.</p>
+<p>The post <a href="https://propmodo.com/transit-ridership-sits-at-83-of-2019-as-bus-heavy-metros-pull-ahead/">Transit Ridership Sits at 83% of 2019 as Bus-Heavy Metros Pull Ahead</a> appeared first on <a href="https://propmodo.com">Propmodo</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph">Public transit ridership through September stood at 83% of 2019 levels, according to a Business Journals analysis of federal data. Of the roughly 475 systems tracked, 371 are still below their pre-Covid marks for the same nine months. About 100 systems have passed their 2019 totals. Large systems lag the most: New York&#8217;s MTA is under 90%, Boston&#8217;s MBTA is at 82%, Philadelphia&#8217;s SEPTA is at 74%, and the Metropolitan Atlanta Rapid Transit Authority in Atlanta, Georgia, is at about 70%. Phoenix has held at roughly 60% for three years, and San Francisco&#8217;s BART logged 53 million rides through September against 96 million in 2019.</p>
+
+
+
+<p class="wp-block-paragraph">Raleigh, North Carolina, is the outlier. Its three major systems recorded 7.9 million rides through September, or 112% of the same period in 2019. GoRaleigh, the city&#8217;s own system, carried more than 6.2 million trips, up from about 4.4 million. The agency had restored nearly all of its lost service by January 2024 and then started expansion projects that already had approvals and funding. Transportation manager David Walker said service on the road has more than doubled since December 2023. Capital Boulevard, where buses arrive every 10 minutes, carried about 1 million riders last year, and Walker expects 1.2 million this fiscal year.</p>
+
+
+
+<p class="wp-block-paragraph">Bus-heavy systems have recovered best. Grace Truslow, a policy analyst at the Eno Center for Transportation, said bus riders are more likely to hold jobs where remote work is not an option. Nearly 70% of Raleigh riders earn less than $25,000 a year, and newcomers from the Northeast are used to frequent service. Free fares have helped elsewhere. The Southeastern Regional Transit Authority in New Bedford, Massachusetts, reported 3.5 million rides, up from about 2 million in 2019. The Greater Richmond Transit Company in Richmond, Virginia, is at 122% of 2019 levels. The streetcar in Kansas City, Missouri, more than doubled its 2019 ridership to 3.9 million rides, helped by World Cup crowds.</p>
+
+
+
+<p class="wp-block-paragraph">GoTriangle, the region&#8217;s other main system, is close to its 2019 ridership at 1.23 million rides against 1.27 million. It recently launched a 15-minute route linking Durham, North Carolina, and Chapel Hill, North Carolina, which connects major universities and medical campuses. Another high-frequency route ties downtown Raleigh to N.C. State University and Research Triangle Park. Interim CEO Katharine Eggleston said every agency in the Triangle has been able to expand service as the population grows. The pattern points to frequency and local demand, not a return to the office, as what brings riders back. Rail systems built around large downtown job centers remain well short of their 2019 totals.</p>
+
+
+<div class="external-article-link" style="margin-top: 32px; margin-bottom: 20px;"><div style="font-family: Verdana, Arial, sans-serif; font-size: 10px; color: #000; display: flex; align-items: center;"><img decoding="async" src="https://www.google.com/s2/favicons?domain=www.bizjournals.com&#038;sz=32" alt="Favicon" style="width: 16px; height: 16px; margin-right: 5px;">The Business Journals</div><div style="font-family: Verdana, Arial, sans-serif; font-size: 18px; color: #4271b8; font-weight: bold; margin-top: 5px;"><a href="https://www.bizjournals.com/bizjournals/news/2026/12/06/public-transit-rebound-raleigh-us-rider-decline.html" target="_blank" rel="noopener noreferrer" style="text-decoration: none; color: #4271b8; font-weight: bold;">Covid Crushed Public Transit Systems. Most Cities Are Still Reeling.</a></div></div>
+<p>The post <a href="https://propmodo.com/transit-ridership-sits-at-83-of-2019-as-bus-heavy-metros-pull-ahead/">Transit Ridership Sits at 83% of 2019 as Bus-Heavy Metros Pull Ahead</a> appeared first on <a href="https://propmodo.com">Propmodo</a>.</p>
+]]></content:encoded>
+					
+		
+		
+		<media:thumbnail url="https://propmodo.com/wp-content/uploads/2026/03/fast-take-markets-economy.jpg" />	</item>
+		<item>
+		<title>Sun Belt Apartment Boom Leaves Mortgage REITs Holding the Bag</title>
+		<link>https://propmodo.com/sun-belt-apartment-boom-leaves-mortgage-reits-holding-the-bag/</link>
+		
+		<dc:creator><![CDATA[Propmodo Team]]></dc:creator>
+		<pubDate>Wed, 09 Dec 2026 00:17:37 +0000</pubDate>
+				<category><![CDATA[Fast Take]]></category>
+		<guid isPermaLink="false">https://propmodo.com/?p=182363</guid>
+
+					<description><![CDATA[<p>Arbor Realty's stock has fallen 90% as Sun Belt apartment loans sour, exposing the risks of floating-rate bridge lending and the CRE CLO machine behind it.</p>
+<p>The post <a href="https://propmodo.com/sun-belt-apartment-boom-leaves-mortgage-reits-holding-the-bag/">Sun Belt Apartment Boom Leaves Mortgage REITs Holding the Bag</a> appeared first on <a href="https://propmodo.com">Propmodo</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph">Arbor Realty Trust shares closed Monday at $0.87, down 90% in the past year. Roughly 10% of the mortgage REIT&#8217;s portfolio is in nonperforming loans or foreclosed properties it now owns. Management scrapped the dividend as cash ran low and its own debts came due. Short sellers are targeting its bonds, and its $500 million of notes due in 2030 trade around 68 cents on the dollar. Fitch Ratings cut its credit grade two levels to B+, citing &#8220;heightened refinancing risk.&#8221;</p>
+
+
+
+<p class="wp-block-paragraph">Arbor was the face of the Sun Belt lending rush. In 2021 it more than doubled its loan book to over $12 billion, funding apartment deals at about $1 billion a month through the CRE CLO market. It kept much of the first-loss risk on the loans it securitized. Its Texas exposure more than quadrupled and its Florida book grew more than fivefold, together making up almost a third of the portfolio by year-end. Many borrowers bought existing complexes at near-record prices and bet on rent growth after modest renovations. They ended up competing with a glut of new units while interest payments on their floating-rate loans doubled within two years. Green Street estimates apartment values in Austin, Phoenix, Nashville and Las Vegas, Nevada have fallen more than 40% since the end of 2021, with Orlando, Florida down 39% and Charlotte down 33%.</p>
+
+
+
+<p class="wp-block-paragraph">Nonperforming loans reached almost $650 million at the end of September. Arbor also holds nearly $500 million of real estate taken back from borrowers. It faces a $275 million maturity in March and another $250 million in October. It had about $440 million of cash at the end of the third quarter. All its outstanding CLOs passed their coverage tests in October, so it keeps collecting payouts from the riskiest slices it retained. An $825 million CLO offering in August freed up about $50 million in cash. CEO Ivan Kaufman said the priority is to &#8220;preserve and create the appropriate level of liquidity&#8221; to repay short-term debt.</p>
+
+
+
+<p class="wp-block-paragraph">Other lenders show similar strain. Ready Capital reported that more than a quarter of its $4 billion loan book is non-accruing. Claros Mortgage Trust holds $566 million in loss reserves, more than 18% of its portfolio, and has taken back $701 million of real estate. Economist Jay Parsons said the short-term, higher-risk loans behind Arbor&#8217;s growth do not represent the broader multifamily mortgage market. Typical agency and bank loans carry much lower leverage, he said, so a 20% drop in values does not necessarily push properties below their loan balances. Hoya Capital&#8217;s Alex Pettee described two layers of borrowing, owners from Arbor and Arbor from its own creditors, with rates elevated, rent growth near zero and values stuck.</p>
+
+
+<div class="external-article-link" style="margin-top: 32px; margin-bottom: 20px;"><div style="font-family: Verdana, Arial, sans-serif; font-size: 10px; color: #000; display: flex; align-items: center;"><img decoding="async" src="https://www.google.com/s2/favicons?domain=www.bloomberg.com&#038;sz=32" alt="Favicon" style="width: 16px; height: 16px; margin-right: 5px;">Bloomberg</div><div style="font-family: Verdana, Arial, sans-serif; font-size: 18px; color: #4271b8; font-weight: bold; margin-top: 5px;"><a href="https://www.bloomberg.com/news/articles/2026-12-08/real-estate-clo-pioneer-sinks-into-crisis-after-90-stock-crash" target="_blank" rel="noopener noreferrer" style="text-decoration: none; color: #4271b8; font-weight: bold;">Real Estate CLO Pioneer Sinks Into Crisis After 90% Stock Crash</a></div></div>
+<p>The post <a href="https://propmodo.com/sun-belt-apartment-boom-leaves-mortgage-reits-holding-the-bag/">Sun Belt Apartment Boom Leaves Mortgage REITs Holding the Bag</a> appeared first on <a href="https://propmodo.com">Propmodo</a>.</p>
+]]></content:encoded>
+					
+		
+		
+		<media:thumbnail url="https://propmodo.com/wp-content/uploads/2026/03/fast-take-debt-distress.jpg" />	</item>
+		<item>
 		<title>Can Boston Benefit From New York&#8217;s Office Squeeze?</title>
 		<link>https://propmodo.com/can-boston-benefit-from-new-yorks-office-squeeze/</link>
 		
@@ -44,7 +171,7 @@
 					<description><![CDATA[<p>Record Manhattan rents are moving jobs, not prices</p>
 <p>The post <a href="https://propmodo.com/can-boston-benefit-from-new-yorks-office-squeeze/">Can Boston Benefit From New York&#8217;s Office Squeeze?</a> appeared first on <a href="https://propmodo.com">Propmodo</a>.</p>
 ]]></description>
-										<content:encoded><![CDATA[<div class="live-card-outer wp-block-foxiz-elements-live"><div class="live-datetime meta-text"><span class="live-datetime-dot"></span><strong class="live-hdate meta-bold" data-timestamp= 1796262573>5 days 23 hr ago</strong><span class="live-fdate">Dec. 2, 2026 5:49 pm</span></div><div class="live-card gb-wrap rb-text yes-shadow" style="--border-width: 0 0 0 0;--desktop-padding: 30px 30px 30px 30px ;--tablet-padding: 25px 25px 25px 25px ;--mobile-padding: 20px 20px 20px 20px ;">
+										<content:encoded><![CDATA[<div class="live-card-outer wp-block-foxiz-elements-live"><div class="live-datetime meta-text"><span class="live-datetime-dot"></span><strong class="live-hdate meta-bold" data-timestamp= 1796262573>6 days 3 hr ago</strong><span class="live-fdate">Dec. 2, 2026 5:49 pm</span></div><div class="live-card gb-wrap rb-text yes-shadow" style="--border-width: 0 0 0 0;--desktop-padding: 30px 30px 30px 30px ;--tablet-padding: 25px 25px 25px 25px ;--mobile-padding: 20px 20px 20px 20px ;">
 
 <hr class="wp-block-separator has-alpha-channel-opacity"/>
 
@@ -1025,226 +1152,5 @@
 		
 		
 		<media:thumbnail url="https://propmodo.com/wp-content/uploads/2026/03/fast-take-construction-development.jpg" />	</item>
-		<item>
-		<title>Before You Buy: Aligning Real Estate Technology with Your Company’s Culture</title>
-		<link>https://propmodo.com/before-you-buy-aligning-real-estate-technology-with-your-companys-culture/</link>
-		
-		<dc:creator><![CDATA[Robin Barone]]></dc:creator>
-		<pubDate>Thu, 03 Dec 2026 23:35:13 +0000</pubDate>
-				<category><![CDATA[Perspectives]]></category>
-		<category><![CDATA[PropTech]]></category>
-		<guid isPermaLink="false">https://propmodo.com/?p=182250</guid>
-
-					<description><![CDATA[<p>Similar portfolios don’t mean similar businesses, and real estate technology works best when it reflects a company’s ownership goals, culture and workflows.</p>
-<p>The post <a href="https://propmodo.com/before-you-buy-aligning-real-estate-technology-with-your-companys-culture/">Before You Buy: Aligning Real Estate Technology with Your Company’s Culture</a> appeared first on <a href="https://propmodo.com">Propmodo</a>.</p>
-]]></description>
-										<content:encoded><![CDATA[
-<p class="wp-block-paragraph">The real estate industry tends to operate under a common assumption: because companies own and manage similar types of properties, they must operate in relatively similar ways. After all, properties have many of the same fundamental requirements. Revenue must be collected, maintenance requests addressed, tenants and residents communicated with, employees managed, and financial performance monitored. This apparent similarity can be misleading and can lead to inappropriate technology choices, overlooked requirements, and poor choices. The underlying problem is that companies often evaluate technology based on what they have in common or on what they aspire to rather than understanding what makes their own business different.</p>
-
-
-
-<h2 id="h-similar-properties-different-businesses" class="wp-block-heading">Similar properties, different businesses</h2>
-
-
-
-<p class="wp-block-paragraph">Two real estate companies may own portfolios with nearly identical characteristics yet operate fundamentally different businesses. Beneath the surface of their property portfolios are differences in investment objectives, ownership structures, investor expectations, holding periods, and debt obligations. These financial and ownership considerations influence how decisions are made, how much risk a company is willing to assume, and where management directs its attention and resources.</p>
-
-
-
-<p class="wp-block-paragraph">Consider two companies of similar portfolio size- One company is owned by an institutional investor with a long-term investment horizon, a centralized management structure, and an emphasis on standardized processes and operational efficiency. Its leadership prioritizes consistency across properties, detailed reporting, and economies of scale. The second company operates a portfolio assembled through multiple acquisitions, with different ownership partners, financing arrangements, and investment horizons. Its management philosophy emphasizes individual property performance, local decision-making, and flexibility in responding to market conditions. Both companies have leasing teams, maintenance personnel, accounting departments, and residents. Both need property management systems, leasing technology, maintenance platforms, and financial reporting tools.</p>
-
-
-
-<p class="wp-block-paragraph">Should they purchase the same technology? Not necessarily. The first company may benefit from solutions that centralize workflows, automate reporting, and enforce consistency across its portfolio. The second may need technologies that accommodate different ownership requirements, integrate with existing systems, and allow individual properties greater operational flexibility. Neither approach is inherently better. They simply reflect different business models and management priorities.</p>
-
-
-
-<p class="wp-block-paragraph">The danger arises when companies assume that because a solution works for another operator, it will work equally well for them. In doing so, they may overlook differences in reporting requirements, approval processes, integration needs, employee responsibilities, and other operational considerations that determine whether a solution meets their needs. The same technology can be transformative for one company and an expensive distraction for another.</p>
-
-
-
-<h2 id="h-organizational-culture-determines-technology" class="wp-block-heading">Organizational culture determines technology</h2>
-
-
-
-<p class="wp-block-paragraph">Beyond ownership and investment strategy, organizational culture plays a significant role in determining whether technology succeeds. Some companies operate through highly centralized leadership, where decisions are made at the corporate level and communicated throughout the organization. Others encourage autonomy, empowering regional managers and property teams to determine how best to accomplish operational objectives. Some organizations embrace curiosity and possess the resilience to recognize that not every solution will work out and that additional action will be required. Others are more conservative, prioritizing established systems, predictable performance, and minimizing operational disruption or perhaps penalize employees for trying something new. These philosophies influence more than purchasing decisions. They shape employee expectations, communication patterns, accountability, and the willingness to change established processes.</p>
-
-
-
-<p class="wp-block-paragraph">For example, introducing an automated leasing platform into a company that encourages experimentation and continuous improvement may generate enthusiasm. Introducing the same platform into an organization where employees feel disconnected from corporate decisions, inadequately trained, or concerned about job security may produce resistance. The difference is not necessarily the technology. It is the environment into which the technology is being introduced.</p>
-
-
-
-<p class="wp-block-paragraph">Here is where leadership&#8217;s emotional intelligence becomes particularly important. Technology adoption is often treated as a systems challenge, when in reality it is equally a people challenge. Employees are not simply learning a new interface or workflow. They may be questioning their competence, responsibilities, job security, and ability to keep pace with changing expectations.</p>
-
-
-
-<p class="wp-block-paragraph">Five components of emotional intelligence are particularly relevant:</p>
-
-
-
-<ul class="wp-block-list">
-<li><strong>Self-awareness:</strong> Leaders must recognize their own attitudes toward technology and change. A leader who is overly enthusiastic about a new solution may unintentionally overlook the concerns of the people responsible for implementing it.</li>
-
-
-
-<li><strong>Self-regulation:</strong> Technology implementations rarely proceed exactly as planned. Leaders who manage frustration, communicate calmly, and acknowledge uncertainty create greater organizational stability than those who react impulsively or overpromise results.</li>
-
-
-
-<li><strong>Motivation:</strong> Employees need to understand why a technology investment matters. Explaining how a solution improves the resident experience, reduces administrative burdens, or allows employees to focus on higher-value responsibilities creates a stronger connection than simply promoting efficiency or cost savings.</li>
-
-
-
-<li><strong>Empathy:</strong> Resistance should not automatically be interpreted as a lack of competence or willingness to change. Listening to employees, understanding their existing workflows, and acknowledging their concerns can reveal implementation challenges that leadership might otherwise miss.</li>
-
-
-
-<li><strong>Social skills:</strong> Successful adoption requires collaboration across departments and levels of management. Leaders must create alignment between ownership, executives, regional managers, property teams, and technology partners while establishing clear expectations and accountability.</li>
-</ul>
-
-
-
-<p class="wp-block-paragraph">These capabilities are not peripheral to technology strategy. They directly influence whether a company can translate a technology investment into operational results.</p>
-
-
-
-<h2 id="h-prioritize-operational-priorities" class="wp-block-heading">Prioritize operational priorities</h2>
-
-
-
-<p class="wp-block-paragraph">Ownership objectives and organizational culture ultimately translate into operational processes. Those processes should become the starting point for evaluating technology. Before considering a new solution, companies should examine how work currently gets done. Where are the inefficiencies? Which processes are inconsistent? Where do employees spend disproportionate amounts of time on administrative tasks? Which activities create the greatest financial, operational, or resident risk?</p>
-
-
-
-<p class="wp-block-paragraph">A company focused on improving collections may prioritize payment automation, delinquency management, and resident communications. Another focused on improving employee productivity may prioritize workflow automation, mobile tools, and reducing duplicate data entry. A third may be focused on protecting asset value and reducing operating expenses, making preventative maintenance, utility management, and expense analytics more relevant.</p>
-
-
-
-<p class="wp-block-paragraph">Even when two companies identify the same operational problem, their requirements may differ. One may need a solution that integrates with an existing property management system and accommodates a centralized accounting function. Another may prioritize ease of use for onsite employees or the ability to support multiple property management platforms.&nbsp;</p>
-
-
-
-<p class="wp-block-paragraph">This distinction is particularly important when evaluating solutions that claim to address an entire workflow. A company may purchase a platform to improve leasing, for example, only to discover that it does not adequately support its reporting requirements, approval processes, customer experience expectations, or integration needs. Solving one part of a workflow does not necessarily mean solving the business problem.</p>
-
-
-
-<p class="wp-block-paragraph">A more disciplined approach to technology selection follows a logical sequence. The first step is understanding the business itself. That means identifying ownership objectives, investment horizons, financial obligations and the characteristics of the portfolio. These factors determine what the technology needs to accomplish and how much value it can realistically deliver.</p>
-
-
-
-<p class="wp-block-paragraph">Next, you have to understand the organization. This includes its leadership philosophy, who holds decision-making authority, how the company is structured, what its employees are capable of and how much appetite it has for change. A tool that fits the business on paper can still fail if the people expected to use it aren’t ready for it.</p>
-
-
-
-<p class="wp-block-paragraph">Once that context is clear, you need to understand the workflows. This means documenting how operational responsibilities are carried out today and pinpointing the specific problems technology is expected to solve. Without that baseline, it’s hard to know whether a new system is actually improving anything.</p>
-
-
-
-<p class="wp-block-paragraph">From there, you can define the requirements. The findings from the earlier steps shape the functional, technical, financial and organizational criteria any solution has to meet, which gives the selection process a clear standard to measure against.</p>
-
-
-
-<p class="wp-block-paragraph">Only then does it make sense to evaluate the technology. At this stage, owners can compare vendors, capabilities, integration needs, implementation demands and the value each option is expected to deliver, knowing exactly what they’re looking for.</p>
-
-
-
-<p class="wp-block-paragraph">Reversing the order can lead companies to purchase impressive technology that solves the wrong problem, introduces unnecessary complexity, or requires organizational changes they are not prepared to make.</p>
-
-
-
-<h2 id="h-technology-that-fits" class="wp-block-heading">Technology that fits</h2>
-
-
-
-<p class="wp-block-paragraph">The real estate technology marketplace is crowded. New solutions promise artificial intelligence, automation, predictive analytics, improved tenant and resident experiences, and greater operational efficiency. The pressure to modernize is real, and the consequences of falling behind can be significant.</p>
-
-
-
-<p class="wp-block-paragraph">Adopting technology simply because it is innovative, widely used, or promoted by industry peers is not a strategy. Technology should complement an organization&#8217;s business objectives, strengthen its operational model, and support the people responsible for delivering results. Sometimes that means adopting a sophisticated new platform. Other times, it means improving an existing system, consolidating overlapping solutions, or deciding that a particular technology is not appropriate for the organization at this time.</p>
-
-
-
-<p class="wp-block-paragraph">Curiosity and openness to experimentation are important; they must be balanced with operational discipline. Companies should create environments where employees can ask questions, test new approaches, and learn without feeling that their existing expertise is being dismissed. Transparent communication, consistent expectations, and a willingness to listen are essential ingredients.</p>
-
-
-
-<p class="wp-block-paragraph">Ultimately, there is no universal technology roadmap for real estate. Each company brings a different combination of ownership objectives, financial considerations, leadership philosophies, organizational cultures, and operational priorities. The most important technology question is not whether a solution is good. It is whether it is right for your organization.</p>
-
-
-
-<p class="wp-block-paragraph">Before scheduling the next vendor demonstration, take a closer look at your own company. Understanding how your business operates, how your people work, and what you are ultimately trying to accomplish is not a preliminary exercise. It is the foundation of a smarter technology investment.</p>
-<p>The post <a href="https://propmodo.com/before-you-buy-aligning-real-estate-technology-with-your-companys-culture/">Before You Buy: Aligning Real Estate Technology with Your Company’s Culture</a> appeared first on <a href="https://propmodo.com">Propmodo</a>.</p>
-]]></content:encoded>
-					
-		
-		
-		<media:thumbnail url="https://propmodo.com/wp-content/uploads/2025/11/office-team.jpg" />	</item>
-		<item>
-		<title>Second-Home Surcharge Fight Gives Luxury Owners a Federal Ally and Cities a Warning</title>
-		<link>https://propmodo.com/second-home-surcharge-fight-gives-luxury-owners-a-federal-ally-and-cities-a-warning/</link>
-		
-		<dc:creator><![CDATA[Propmodo Team]]></dc:creator>
-		<pubDate>Thu, 03 Dec 2026 23:28:25 +0000</pubDate>
-				<category><![CDATA[Fast Take]]></category>
-		<guid isPermaLink="false">https://propmodo.com/?p=182323</guid>
-
-					<description><![CDATA[<p>The Justice Department sided with luxury second-home owners suing over New York City's new pied-à-terre tax, arguing the surcharge on $5 million-plus properties is unconstitutional. A state judge has yet to rule.</p>
-<p>The post <a href="https://propmodo.com/second-home-surcharge-fight-gives-luxury-owners-a-federal-ally-and-cities-a-warning/">Second-Home Surcharge Fight Gives Luxury Owners a Federal Ally and Cities a Warning</a> appeared first on <a href="https://propmodo.com">Propmodo</a>.</p>
-]]></description>
-										<content:encoded><![CDATA[
-<p class="wp-block-paragraph">The Trump administration on Wednesday backed legal challenges to New York City&#8217;s new pied-à-terre tax. The Justice Department said in a state court filing that the levy violates the U.S. Constitution. The tax applies to second homes valued at $5 million or more. Federal lawyers argue it discriminates because out-of-towners who own city property are more likely to be hit than New Yorkers. They wrote that the state appears to be targeting nonresidents who lack political representation, to insulate itself from the repercussions of tax hikes.</p>
-
-
-
-<p class="wp-block-paragraph">Two lawsuits against New York state, filed in September, are driving the case. Plaintiffs include former Commerce Secretary Wilbur Ross, casino magnate Steve Wynn and several other Florida residents. Their lawyers point to statements by Gov. Kathy Hochul and Mayor Zohran Mamdani describing the tax as focused on nonresidents. Attorney Brianna Walsh told a hearing Tuesday that her clients can&#8217;t vote against the legislation and are an easy target for the state. City and state lawyers counter that more than 600 New Yorkers will likely owe the tax because they own more than one home in the city. They also argue it will help affordability by pushing owners of luxury second homes to rent them to primary residents.</p>
-
-
-
-<p class="wp-block-paragraph">Lawmakers approved the surcharge earlier this year at Mamdani&#8217;s urging. City officials expect it to raise more than $500 million a year and say about 8,000 homes could be subject to it. A Hochul spokesman said the state would see the Justice Department in court. He pointed to the tax bill on Ross&#8217;s Manhattan second home as the object of federal attention. The state judge hasn&#8217;t said when he will rule. The city has already won one round: a judge ordered it to redo the rollout after homeowners objected to having to prove residency, but an appellate court reversed that decision and allowed implementation to proceed.</p>
-
-
-<div class="external-article-link" style="margin-top: 32px; margin-bottom: 20px;"><div style="font-family: Verdana, Arial, sans-serif; font-size: 10px; color: #000; display: flex; align-items: center;"><img decoding="async" src="https://www.google.com/s2/favicons?domain=www.wsj.com&#038;sz=32" alt="Favicon" style="width: 16px; height: 16px; margin-right: 5px;">Wall Street Journal</div><div style="font-family: Verdana, Arial, sans-serif; font-size: 18px; color: #4271b8; font-weight: bold; margin-top: 5px;"><a href="https://www.wsj.com/us-news/law/justice-department-weighs-in-on-new-york-city-pied-a-terre-tax-case-85d67ac7" target="_blank" rel="noopener noreferrer" style="text-decoration: none; color: #4271b8; font-weight: bold;">Justice Department Weighs In on New York City Pied-a-Terre Tax Case</a></div></div>
-<p>The post <a href="https://propmodo.com/second-home-surcharge-fight-gives-luxury-owners-a-federal-ally-and-cities-a-warning/">Second-Home Surcharge Fight Gives Luxury Owners a Federal Ally and Cities a Warning</a> appeared first on <a href="https://propmodo.com">Propmodo</a>.</p>
-]]></content:encoded>
-					
-		
-		
-		<media:thumbnail url="https://propmodo.com/wp-content/uploads/2026/03/fast-take-policy-regulation.jpg" />	</item>
-		<item>
-		<title>Legacy Co-ops Face Pricing Reset as New Luxury Towers Win Buyers</title>
-		<link>https://propmodo.com/legacy-co-ops-face-pricing-reset-as-new-luxury-towers-win-buyers/</link>
-		
-		<dc:creator><![CDATA[Propmodo Team]]></dc:creator>
-		<pubDate>Thu, 03 Dec 2026 20:14:16 +0000</pubDate>
-				<category><![CDATA[Fast Take]]></category>
-		<guid isPermaLink="false">https://propmodo.com/?p=182321</guid>
-
-					<description><![CDATA[<p>Record listings and steep price cuts at New York's Dakota show how old-money prestige is losing ground to amenity-rich new luxury towers and a new class of buyers.</p>
-<p>The post <a href="https://propmodo.com/legacy-co-ops-face-pricing-reset-as-new-luxury-towers-win-buyers/">Legacy Co-ops Face Pricing Reset as New Luxury Towers Win Buyers</a> appeared first on <a href="https://propmodo.com">Propmodo</a>.</p>
-]]></description>
-										<content:encoded><![CDATA[
-<p class="wp-block-paragraph">Seven apartments at the Dakota, the co-op at 1 W. 72nd St. in New York, have gone into contract or sold so far this year. That is almost double the building&#8217;s 10-year average of four. It is also the highest annual count since the city began keeping electronic records in 2003. Two more units are listed and two others are being shopped privately, so roughly one in 10 of the building&#8217;s 93 apartments is looking for a new owner. Prices are falling below $2,000 a square foot, a level last seen on a sustained basis in the early 2000s.</p>
-
-
-
-<p class="wp-block-paragraph">Sellers are taking big cuts. Tribeca Film Festival co-founders Jane Rosenthal and Craig Hatkoff accepted an offer last month on their eighth-floor unit after 10 years on the market. The apartment most recently asked $12.5 million, down from an initial $39 million. Deutsche Bank&#8217;s David Folkerts-Landau pulled his seventh-floor apartment last week at $12.95 million, 25% below his $16.74 million ask last December. Martin and Toni Sosnoff sold their third-floor apartment for $22.5 million after asking $25 million. Stephen and Polly Rubin&#8217;s penthouse listed privately at $8 million in June and went into contract last month for a reported $7.7 million.</p>
-
-
-
-<p class="wp-block-paragraph">Appraiser Jonathan Miller said Dakota contracts are typically trimmed another 5% before closing, compared with less than 3% for other luxury apartments in NYC. The average listing runs 125 days, longer than nearby luxury units. Competition is growing, since thousands of new luxury units have opened in recent years and the NYC Department of Buildings shows more in the pipeline. Andrew Heiberger of Buttonwood Development said many buyers don&#8217;t want the maintenance costs and interior work that come with older buildings. Newer towers also compete on amenities, from salt rooms to rooftop skating rinks, while the Dakota offers a fitness room.</p>
-
-
-
-<p class="wp-block-paragraph">Buyers are changing too. Jenny Lenz of Dolly Lenz Real Estate pointed to venture capitalists and an Anthropic executive following the company&#8217;s IPO this month. Tennis player Milos Raonic paid $5.3 million this fall for a fifth-floor unit that had asked $5.5 million. Rex Reed&#8217;s eighth-floor corner apartment, offered last month at $5.99 million, is the latest test of demand. The board still requires applicants to pay for a private investigator to review their personal lives. Dolly Lenz said the building may be bending now but will keep drawing people who want to achieve and not compromise.</p>
-
-
-<div class="external-article-link" style="margin-top: 32px; margin-bottom: 20px;"><div style="font-family: Verdana, Arial, sans-serif; font-size: 10px; color: #000; display: flex; align-items: center;"><img decoding="async" src="https://www.google.com/s2/favicons?domain=nypost.com&#038;sz=32" alt="Favicon" style="width: 16px; height: 16px; margin-right: 5px;">The Real Deal</div><div style="font-family: Verdana, Arial, sans-serif; font-size: 18px; color: #4271b8; font-weight: bold; margin-top: 5px;"><a href="https://nypost.com/2026/12/03/real-estate/the-dakota-in-nyc-sees-a-record-number-of-listings/" target="_blank" rel="noopener noreferrer" style="text-decoration: none; color: #4271b8; font-weight: bold;">America’s First Luxury Apartment Building Struggles with Record Number of Listings and Hefty Price Cuts as Generations Turn Over</a></div></div>
-<p>The post <a href="https://propmodo.com/legacy-co-ops-face-pricing-reset-as-new-luxury-towers-win-buyers/">Legacy Co-ops Face Pricing Reset as New Luxury Towers Win Buyers</a> appeared first on <a href="https://propmodo.com">Propmodo</a>.</p>
-]]></content:encoded>
-					
-		
-		
-		<media:thumbnail url="https://propmodo.com/wp-content/uploads/2026/03/fast-take-housing-multifamily.jpg" />	</item>
 	</channel>
 </rss>
