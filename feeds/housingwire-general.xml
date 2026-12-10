@@ -12,7 +12,7 @@
 	<atom:link href="https://www.housingwire.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.housingwire.com/</link>
 	<description>HousingWire is the nation&#039;s most influential source of news and information on housing and mortgage lending.</description>
-	<lastBuildDate>Tue, 08 Dec 2026 22:04:38 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 09 Dec 2026 21:40:14 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,226 +28,229 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">165477913</site>	<item>
-		<title>Owens Corning pushed to consider sale or refocus on roofing</title>
-		<link>https://www.housingwire.com/articles/ancora-owens-corning-sale/</link>
-					<comments>https://www.housingwire.com/articles/ancora-owens-corning-sale/#respond</comments>
+		<title>How builders can recruit new-home sales talent before they need it</title>
+		<link>https://www.housingwire.com/articles/new-home-sales-recruiting/</link>
+					<comments>https://www.housingwire.com/articles/new-home-sales-recruiting/#respond</comments>
 		
-		<dc:creator><![CDATA[Tyler Williams]]></dc:creator>
-		<pubDate>Tue, 08 Dec 2026 21:45:23 +0000</pubDate>
-				<category><![CDATA[Housing Market]]></category>
-		<category><![CDATA[Products]]></category>
+		<dc:creator><![CDATA[New Home Star]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+				<category><![CDATA[Leadership]]></category>
+		<category><![CDATA[Sponsored]]></category>
 		<category><![CDATA[The Builder's Daily]]></category>
-		<category><![CDATA[Construction]]></category>
 		<category><![CDATA[homebuilder]]></category>
 		<category><![CDATA[HWmember]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=613679</guid>
+		<category><![CDATA[New Home Star]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=613712</guid>
 
-					<description><![CDATA[<p>An activist investor questions company leadership after $1.6B in impairments tied to its doors business 
-
-</p>]]></description>
+					<description><![CDATA[<p>New Home Star shows how homebuilder sales recruiting can anticipate staffing gaps and how new-home sales training can help hires from other industries get up to speed</p>]]></description>
 		
-					<wfw:commentRss>https://www.housingwire.com/articles/ancora-owens-corning-sale/feed/</wfw:commentRss>
+					<wfw:commentRss>https://www.housingwire.com/articles/new-home-sales-recruiting/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
-		<post-id xmlns="com-wordpress:feed-additions:1">613679</post-id>	</item>
+		<post-id xmlns="com-wordpress:feed-additions:1">613712</post-id>	</item>
 		<item>
-		<title>Toll Brothers outlook for 2027 points to choppy demand</title>
-		<link>https://www.housingwire.com/articles/toll-brothers-2027-outlook/</link>
-					<comments>https://www.housingwire.com/articles/toll-brothers-2027-outlook/#respond</comments>
+		<title>Insurance is rewriting the mortgage payment — even on a fixed-rate loan</title>
+		<link>https://www.housingwire.com/articles/homeowners-insurance-escrow-payments/</link>
+					<comments>https://www.housingwire.com/articles/homeowners-insurance-escrow-payments/#respond</comments>
 		
-		<dc:creator><![CDATA[Dan Oppenheim]]></dc:creator>
-		<pubDate>Tue, 08 Dec 2026 21:05:44 +0000</pubDate>
-				<category><![CDATA[Housing Market]]></category>
-		<category><![CDATA[Leadership]]></category>
-		<category><![CDATA[The Builder's Daily]]></category>
-		<category><![CDATA[Earnings]]></category>
-		<category><![CDATA[homebuilder]]></category>
-		<category><![CDATA[HWmember]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=613670</guid>
-
-					<description><![CDATA[<p>Luxury homebuilder guides to 8,500 to 9,500 closings, with a 4,097 home backlog covering 43% to 48% of the range</p>]]></description>
-		
-					<wfw:commentRss>https://www.housingwire.com/articles/toll-brothers-2027-outlook/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">613670</post-id>	</item>
-		<item>
-		<title>‘Where is the AI?’ Mortgage industry wrestles with new GSE standards</title>
-		<link>https://www.housingwire.com/articles/mortgage-ai-governance-fannie-freddie/</link>
-					<comments>https://www.housingwire.com/articles/mortgage-ai-governance-fannie-freddie/#respond</comments>
-		
-		<dc:creator><![CDATA[Flávia Furlan Nunes]]></dc:creator>
-		<pubDate>Tue, 08 Dec 2026 20:38:04 +0000</pubDate>
-				<category><![CDATA[LendingLife]]></category>
+		<dc:creator><![CDATA[Erik Gamblin]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+				<category><![CDATA[Contributors]]></category>
 		<category><![CDATA[Mortgage]]></category>
-		<category><![CDATA[Technology]]></category>
-		<category><![CDATA[Artificial Intelligence]]></category>
-		<category><![CDATA[Fannie Mae]]></category>
-		<category><![CDATA[Freddie Mac]]></category>
+		<category><![CDATA[Opinion]]></category>
+		<category><![CDATA[Fixed-Rate Mortgage]]></category>
 		<category><![CDATA[HWmember]]></category>
-		<category><![CDATA[Regulatory Compliance]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=613636</guid>
+		<category><![CDATA[Insurance]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=613790</guid>
 
-					<description><![CDATA[<p>Fannie and Freddie AI guidance exposes governance gaps across mortgage companies</p>]]></description>
+					<description><![CDATA[<p>Cotality projects 65% of escrow accounts short in 2026, averaging a $2,157 gap that resets monthly payments</p>]]></description>
 		
-					<wfw:commentRss>https://www.housingwire.com/articles/mortgage-ai-governance-fannie-freddie/feed/</wfw:commentRss>
+					<wfw:commentRss>https://www.housingwire.com/articles/homeowners-insurance-escrow-payments/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
-		<post-id xmlns="com-wordpress:feed-additions:1">613636</post-id>	</item>
+		<post-id xmlns="com-wordpress:feed-additions:1">613790</post-id>	</item>
 		<item>
-		<title>Senator urges Congress to declare a national housing emergency</title>
-		<link>https://www.housingwire.com/articles/slotkin-national-housing-emergency/</link>
-					<comments>https://www.housingwire.com/articles/slotkin-national-housing-emergency/#respond</comments>
+		<title>Lumber got cheaper. Your new home didn&#8217;t.</title>
+		<link>https://www.housingwire.com/articles/lumber-drop-home-prices/</link>
+					<comments>https://www.housingwire.com/articles/lumber-drop-home-prices/#respond</comments>
+		
+		<dc:creator><![CDATA[Richard Osika]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+				<category><![CDATA[Contributors]]></category>
+		<category><![CDATA[Opinion]]></category>
+		<category><![CDATA[Builder Confidence]]></category>
+		<category><![CDATA[homebuilder]]></category>
+		<category><![CDATA[HWmember]]></category>
+		<category><![CDATA[Lumber Prices]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=613828</guid>
+
+					<description><![CDATA[<p>A 10.9% lumber drop saves about $800 per home, while loan interest and delays can add $13,000 plus per home</p>]]></description>
+		
+					<wfw:commentRss>https://www.housingwire.com/articles/lumber-drop-home-prices/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">613828</post-id>	</item>
+		<item>
+		<title>Senate funding fracas could imperil ROAD single-stairway progress</title>
+		<link>https://www.housingwire.com/articles/senate-hud-single-stair/</link>
+					<comments>https://www.housingwire.com/articles/senate-hud-single-stair/#respond</comments>
 		
 		<dc:creator><![CDATA[Tyler Williams]]></dc:creator>
-		<pubDate>Tue, 08 Dec 2026 19:48:29 +0000</pubDate>
-				<category><![CDATA[Policy]]></category>
+		<pubDate>Wed, 09 Dec 2026 21:40:11 +0000</pubDate>
+				<category><![CDATA[Housing Market]]></category>
+		<category><![CDATA[Policy]]></category>
 		<category><![CDATA[The Builder's Daily]]></category>
 		<category><![CDATA[Homebuilders]]></category>
 		<category><![CDATA[Housing Policy]]></category>
+		<category><![CDATA[HUD]]></category>
 		<category><![CDATA[HWmember]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=613638</guid>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=613807</guid>
 
-					<description><![CDATA[<p>Elissa Slotkin (D-MI) pegged the nation's housing deficit at 4 million units and called for pro-supply reforms</p>]]></description>
+					<description><![CDATA[<p>The Senate's funding bill would block HUD from funding ROAD’s single staircase provisions, with a potential shutdown looming</p>]]></description>
 		
-					<wfw:commentRss>https://www.housingwire.com/articles/slotkin-national-housing-emergency/feed/</wfw:commentRss>
+					<wfw:commentRss>https://www.housingwire.com/articles/senate-hud-single-stair/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
-		<post-id xmlns="com-wordpress:feed-additions:1">613638</post-id>	</item>
+		<post-id xmlns="com-wordpress:feed-additions:1">613807</post-id>	</item>
 		<item>
-		<title>HECM brokers have a quiet September. Rates and seasonality could keep it that way</title>
-		<link>https://www.housingwire.com/articles/hecm-broker-endorsements-september-2026/</link>
-					<comments>https://www.housingwire.com/articles/hecm-broker-endorsements-september-2026/#respond</comments>
+		<title>Social housing momentum grows, California makes another run</title>
+		<link>https://www.housingwire.com/articles/social-housing-momentum-california/</link>
+					<comments>https://www.housingwire.com/articles/social-housing-momentum-california/#respond</comments>
 		
-		<dc:creator><![CDATA[Neil Pierson]]></dc:creator>
-		<pubDate>Tue, 08 Dec 2026 19:45:03 +0000</pubDate>
-				<category><![CDATA[Reverse]]></category>
-		<category><![CDATA[HECM]]></category>
+		<dc:creator><![CDATA[Richard Lawson]]></dc:creator>
+		<pubDate>Wed, 09 Dec 2026 21:12:23 +0000</pubDate>
+				<category><![CDATA[Housing Market]]></category>
+		<category><![CDATA[Policy]]></category>
+		<category><![CDATA[The Builder's Daily]]></category>
+		<category><![CDATA[Affordable Housing]]></category>
+		<category><![CDATA[Housing Policy]]></category>
 		<category><![CDATA[HWmember]]></category>
-		<category><![CDATA[Mortgage Broker]]></category>
-		<category><![CDATA[Mortgage Rates]]></category>
-		<category><![CDATA[Reverse Market Insight]]></category>
-		<category><![CDATA[Reverse Mortgage Daily]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=613626</guid>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=613812</guid>
 
-					<description><![CDATA[<p>Leading broker Atlantic Avenue Mortgage posted 52 endorsements in September, below its 12-month average of 82</p>]]></description>
+					<description><![CDATA[<p>Newsom vetoed a 2023 version over budget concerns, while a state social housing study is due by Dec. 31</p>]]></description>
 		
-					<wfw:commentRss>https://www.housingwire.com/articles/hecm-broker-endorsements-september-2026/feed/</wfw:commentRss>
+					<wfw:commentRss>https://www.housingwire.com/articles/social-housing-momentum-california/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
-		<post-id xmlns="com-wordpress:feed-additions:1">613626</post-id>	</item>
+		<post-id xmlns="com-wordpress:feed-additions:1">613812</post-id>	</item>
 		<item>
-		<title>NAR cut $25 million in expenses. Here’s where your dues are going.</title>
-		<link>https://www.housingwire.com/articles/nar-form-990-2025-finances/</link>
-					<comments>https://www.housingwire.com/articles/nar-form-990-2025-finances/#respond</comments>
+		<title>Homebuilders want fewer bets, Weslynn is one they still circled</title>
+		<link>https://www.housingwire.com/articles/austin-new-home-weslynn/</link>
+					<comments>https://www.housingwire.com/articles/austin-new-home-weslynn/#respond</comments>
 		
-		<dc:creator><![CDATA[Brooklee Han]]></dc:creator>
-		<pubDate>Tue, 08 Dec 2026 17:51:24 +0000</pubDate>
-				<category><![CDATA[MLS/Associations]]></category>
+		<dc:creator><![CDATA[John McManus]]></dc:creator>
+		<pubDate>Wed, 09 Dec 2026 20:44:36 +0000</pubDate>
+				<category><![CDATA[Housing Market]]></category>
+		<category><![CDATA[Land]]></category>
+		<category><![CDATA[The Builder's Daily]]></category>
+		<category><![CDATA[homebuilder]]></category>
+		<category><![CDATA[HWmember]]></category>
+		<category><![CDATA[Residential Real Estate]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=613836</guid>
+
+					<description><![CDATA[<p>Acres tracked 54 nearby communities and found premium slowdowns, yet RTX says it drew 18 LOIs for 25-lot positions</p>]]></description>
+		
+					<wfw:commentRss>https://www.housingwire.com/articles/austin-new-home-weslynn/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">613836</post-id>	</item>
+		<item>
+		<title>A 1% listing sounds cheap, until you see what gets cut</title>
+		<link>https://www.housingwire.com/articles/low-commission-real-costs/</link>
+					<comments>https://www.housingwire.com/articles/low-commission-real-costs/#respond</comments>
+		
+		<dc:creator><![CDATA[Darryl Davis]]></dc:creator>
+		<pubDate>Wed, 09 Dec 2026 19:54:32 +0000</pubDate>
+				<category><![CDATA[Agent]]></category>
+		<category><![CDATA[Brokerage]]></category>
+		<category><![CDATA[Contributors]]></category>
 		<category><![CDATA[Real Estate]]></category>
 		<category><![CDATA[HWmember]]></category>
-		<category><![CDATA[National Association of Realtors]]></category>
-		<category><![CDATA[Nykia Wright]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=613623</guid>
+		<category><![CDATA[Real Estate Listings]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=613808</guid>
 
-					<description><![CDATA[<p>Revenue fell to $345.166 million, expenses dropped to $324.906 million, lifting surplus to $20.260 million</p>]]></description>
+					<description><![CDATA[<p>Coaching script explains how discounts come from negotiation strength or marketing spend, not from thin air</p>]]></description>
 		
-					<wfw:commentRss>https://www.housingwire.com/articles/nar-form-990-2025-finances/feed/</wfw:commentRss>
+					<wfw:commentRss>https://www.housingwire.com/articles/low-commission-real-costs/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
-		<post-id xmlns="com-wordpress:feed-additions:1">613623</post-id>	</item>
+		<post-id xmlns="com-wordpress:feed-additions:1">613808</post-id>	</item>
 		<item>
-		<title>Mortgage rates rise ahead of Fed meeting, where 2027 projections will be unpacked</title>
-		<link>https://www.housingwire.com/articles/mortgage-rates-mid-7s-fed-hike/</link>
-					<comments>https://www.housingwire.com/articles/mortgage-rates-mid-7s-fed-hike/#respond</comments>
+		<title>Higher rates continue to hit housing, but the bleeding has stopped for now</title>
+		<link>https://www.housingwire.com/articles/mortgage-rates-existing-home-sales/</link>
+					<comments>https://www.housingwire.com/articles/mortgage-rates-existing-home-sales/#respond</comments>
 		
-		<dc:creator><![CDATA[Neil Pierson]]></dc:creator>
-		<pubDate>Tue, 08 Dec 2026 17:39:30 +0000</pubDate>
-				<category><![CDATA[Mortgage Rates]]></category>
+		<dc:creator><![CDATA[Logan Mohtashami]]></dc:creator>
+		<pubDate>Wed, 09 Dec 2026 19:50:09 +0000</pubDate>
+				<category><![CDATA[Housing Market]]></category>
+		<category><![CDATA[Mortgage Rates]]></category>
+		<category><![CDATA[Existing home sales]]></category>
+		<category><![CDATA[Housing Inventory]]></category>
+		<category><![CDATA[HWmember]]></category>
+		<category><![CDATA[National Association of Realtors]]></category>
+		<category><![CDATA[Purchase Applications]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=613788</guid>
+
+					<description><![CDATA[<p>Rates jumped, prompting existing home sales to drop fast in November</p>]]></description>
+		
+					<wfw:commentRss>https://www.housingwire.com/articles/mortgage-rates-existing-home-sales/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">613788</post-id>	</item>
+		<item>
+		<title>Fed raises rates with mortgage costs expected to stay above 7%</title>
+		<link>https://www.housingwire.com/articles/fed-rate-hike-keeps-mortgage-rates-elevated/</link>
+					<comments>https://www.housingwire.com/articles/fed-rate-hike-keeps-mortgage-rates-elevated/#respond</comments>
+		
+		<dc:creator><![CDATA[Flávia Furlan Nunes]]></dc:creator>
+		<pubDate>Wed, 09 Dec 2026 19:01:30 +0000</pubDate>
+				<category><![CDATA[LendingLife]]></category>
+		<category><![CDATA[Mortgage Rates]]></category>
+		<category><![CDATA[30-Year Fixed Mortgage]]></category>
 		<category><![CDATA[Federal Reserve]]></category>
 		<category><![CDATA[HWmember]]></category>
 		<category><![CDATA[Inflation]]></category>
 		<category><![CDATA[Jobs Report]]></category>
-		<category><![CDATA[Mortgage Rates Center]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=613565</guid>
+		<category><![CDATA[Kevin Warsh]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=613664</guid>
 
-					<description><![CDATA[<p>HousingWire Data shows 30-year conforming rates at 7.54%, as traders give 95% odds to a 25-bps Fed hike</p>]]></description>
+					<description><![CDATA[<p>Hot inflation and a softening labor market point to at least two more hikes in 2027</p>]]></description>
 		
-					<wfw:commentRss>https://www.housingwire.com/articles/mortgage-rates-mid-7s-fed-hike/feed/</wfw:commentRss>
+					<wfw:commentRss>https://www.housingwire.com/articles/fed-rate-hike-keeps-mortgage-rates-elevated/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
-		<post-id xmlns="com-wordpress:feed-additions:1">613565</post-id>	</item>
+		<post-id xmlns="com-wordpress:feed-additions:1">613664</post-id>	</item>
 		<item>
-		<title>Chrysalis Holdings names Ravi Varma COO</title>
-		<link>https://www.housingwire.com/articles/ravi-varma-chrysalis-veteran-strong/</link>
-					<comments>https://www.housingwire.com/articles/ravi-varma-chrysalis-veteran-strong/#respond</comments>
+		<title>Subordinate liens on 2023 FHA loans drop to $759M</title>
+		<link>https://www.housingwire.com/articles/subordinate-liens-on-2023-fha-loans-drop-to-759m/</link>
+					<comments>https://www.housingwire.com/articles/subordinate-liens-on-2023-fha-loans-drop-to-759m/#respond</comments>
 		
 		<dc:creator><![CDATA[HousingWire Automation]]></dc:creator>
-		<pubDate>Tue, 08 Dec 2026 16:51:48 +0000</pubDate>
+		<pubDate>Wed, 09 Dec 2026 18:46:44 +0000</pubDate>
 				<category><![CDATA[Mortgage]]></category>
-		<category><![CDATA[People Movers]]></category>
+		<category><![CDATA[Servicing]]></category>
+		<category><![CDATA[FHA loan]]></category>
+		<category><![CDATA[Home Equity]]></category>
 		<category><![CDATA[HWmember]]></category>
-		<category><![CDATA[Team Leaders]]></category>
-		<category><![CDATA[Technology]]></category>
-		<category><![CDATA[Veterans]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=613597</guid>
+		<category><![CDATA[Loss Mitigation]]></category>
+		<category><![CDATA[Mortgage Servicing]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=613774</guid>
 
-					<description><![CDATA[<p>Varma's role also includes oversight of technology strategy and digital capabilities at Veteran Strong, set to launch in January 2027</p>]]></description>
+					<description><![CDATA[<p>Benutech counts nearly 71,000 liens of $20,000 or less behind more than 432,000 active loans from the 2023 FHA vintage</p>]]></description>
 		
-					<wfw:commentRss>https://www.housingwire.com/articles/ravi-varma-chrysalis-veteran-strong/feed/</wfw:commentRss>
+					<wfw:commentRss>https://www.housingwire.com/articles/subordinate-liens-on-2023-fha-loans-drop-to-759m/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
-		<post-id xmlns="com-wordpress:feed-additions:1">613597</post-id>	</item>
-		<item>
-		<title>Warm minimalism, textured layers: Pulte’s 2027 design trends</title>
-		<link>https://www.housingwire.com/articles/pulte-design-trends-2027/</link>
-					<comments>https://www.housingwire.com/articles/pulte-design-trends-2027/#respond</comments>
-		
-		<dc:creator><![CDATA[HousingWire Automation]]></dc:creator>
-		<pubDate>Tue, 08 Dec 2026 16:28:51 +0000</pubDate>
-				<category><![CDATA[Architecture]]></category>
-		<category><![CDATA[Housing Market]]></category>
-		<category><![CDATA[The Builder's Daily]]></category>
-		<category><![CDATA[Construction]]></category>
-		<category><![CDATA[Homebuilders]]></category>
-		<category><![CDATA[HWmember]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=613559</guid>
-
-					<description><![CDATA[<p>PulteGroup said its designers see demand for “cognitive quiet” as daily life becomes more digital</p>]]></description>
-		
-					<wfw:commentRss>https://www.housingwire.com/articles/pulte-design-trends-2027/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">613559</post-id>	</item>
-		<item>
-		<title>Arch MI names Allan Voltz president and CEO effective Jan. 1</title>
-		<link>https://www.housingwire.com/articles/arch-mi-allan-voltz-ceo/</link>
-					<comments>https://www.housingwire.com/articles/arch-mi-allan-voltz-ceo/#respond</comments>
-		
-		<dc:creator><![CDATA[HousingWire Automation]]></dc:creator>
-		<pubDate>Tue, 08 Dec 2026 16:06:45 +0000</pubDate>
-				<category><![CDATA[Mortgage]]></category>
-		<category><![CDATA[People Movers]]></category>
-		<category><![CDATA[Arch MI]]></category>
-		<category><![CDATA[HWmember]]></category>
-		<category><![CDATA[Team Leaders]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=613579</guid>
-
-					<description><![CDATA[<p>Voltz succeeds Michael Schmeiser after serving as chief strategy officer at Arch Global Mortgage Group</p>]]></description>
-		
-					<wfw:commentRss>https://www.housingwire.com/articles/arch-mi-allan-voltz-ceo/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">613579</post-id>	</item>
+		<post-id xmlns="com-wordpress:feed-additions:1">613774</post-id>	</item>
 	</channel>
 </rss>
