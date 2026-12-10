@@ -47,6 +47,11 @@ Match by SUBJECT (brand + project, person, place, event), not by article headlin
 2026-12-07 | sent | NYC, The Dakota, record listings, generational turnover
 2026-12-07 | sent | Queen of Versailles, $100M Orlando mansion completion
 2026-12-07 | sent | South Florida $100M+ mansions market (14 listings)
+2026-12-10 | sent | luxury condos sold through private members' clubs instead of sales galleries (Curbed, 1122 Madison)
+2026-12-10 | sent | Prime north-west London, Kenwood, £160m of deals in six months
+2026-12-10 | sent | Joel Glazer (Buccaneers), Palm Beach $68M oceanfront home
+2026-12-10 | sent | Fendi Chateau Residences, Miami (Surfside), $13.4M residence with aquarium
+2026-12-10 | sent | Charlie Palmer Appellation branded residences, Deer Valley, Utah
 
 ## Marked skip by the owner
 2026-11-18 | skip | Waldorf Astoria Residences (the UAE projects in Ras Al Khaimah and Abu Dhabi are sold out, nothing to offer or link to for now; revisit only if resales or a new UAE launch appear)
