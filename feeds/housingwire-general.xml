@@ -12,7 +12,7 @@
 	<atom:link href="https://www.housingwire.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.housingwire.com/</link>
 	<description>HousingWire is the nation&#039;s most influential source of news and information on housing and mortgage lending.</description>
-	<lastBuildDate>Fri, 11 Dec 2026 21:09:36 +0000</lastBuildDate>
+	<lastBuildDate>Sat, 12 Dec 2026 22:49:29 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,26 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">165477913</site>	<item>
+		<title>Did a small decline in rates really push housing demand higher last week?</title>
+		<link>https://www.housingwire.com/articles/mortgage-rates-pending-sales-high/</link>
+					<comments>https://www.housingwire.com/articles/mortgage-rates-pending-sales-high/#respond</comments>
+		
+		<dc:creator><![CDATA[Logan Mohtashami]]></dc:creator>
+		<pubDate>Sat, 12 Dec 2026 22:49:27 +0000</pubDate>
+				<category><![CDATA[Mortgage Rates]]></category>
+		<category><![CDATA[Housing Market Tracker]]></category>
+		<category><![CDATA[HWmember]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=614204</guid>
+
+					<description><![CDATA[<p>Weekly pending home sales data hit a three-year high, but take that data in context
+</p>]]></description>
+		
+					<wfw:commentRss>https://www.housingwire.com/articles/mortgage-rates-pending-sales-high/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">614204</post-id>	</item>
+		<item>
 		<title>What a government shutdown could mean for HECMs</title>
 		<link>https://www.housingwire.com/articles/shutdown-fha-hecm-endorsements/</link>
 					<comments>https://www.housingwire.com/articles/shutdown-fha-hecm-endorsements/#respond</comments>
@@ -226,28 +246,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">614110</post-id>	</item>
-		<item>
-		<title>CFPB finalizes rule to streamline mortgage servicing</title>
-		<link>https://www.housingwire.com/articles/cfpb-finalizes-regulation-x-mortgage-servicing-rule/</link>
-					<comments>https://www.housingwire.com/articles/cfpb-finalizes-regulation-x-mortgage-servicing-rule/#respond</comments>
-		
-		<dc:creator><![CDATA[Flávia Furlan Nunes]]></dc:creator>
-		<pubDate>Fri, 11 Dec 2026 15:37:47 +0000</pubDate>
-				<category><![CDATA[Mortgage]]></category>
-		<category><![CDATA[Regulatory]]></category>
-		<category><![CDATA[Servicing]]></category>
-		<category><![CDATA[CFPB]]></category>
-		<category><![CDATA[HWmember]]></category>
-		<category><![CDATA[Loss Mitigation]]></category>
-		<category><![CDATA[Mortgage Servicing]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=614099</guid>
-
-					<description><![CDATA[<p>Rule lets servicers offer certain relief on incomplete applications </p>]]></description>
-		
-					<wfw:commentRss>https://www.housingwire.com/articles/cfpb-finalizes-regulation-x-mortgage-servicing-rule/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">614099</post-id>	</item>
 	</channel>
 </rss>
