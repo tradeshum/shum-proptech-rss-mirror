@@ -13,7 +13,7 @@
 	<atom:link href="https://propmodo.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://propmodo.com/</link>
 	<description>Decoding Real Estate</description>
-	<lastBuildDate>Fri, 11 Dec 2026 16:54:24 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 14 Dec 2026 05:37:21 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -29,6 +29,88 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Geospatial Companies Are Rethinking Their Entire Offering for an AI-First Industry</title>
+		<link>https://propmodo.com/geospatial-companies-are-rethinking-their-entire-offering-for-an-ai-first-industry/</link>
+		
+		<dc:creator><![CDATA[Franco Faraudo]]></dc:creator>
+		<pubDate>Mon, 14 Dec 2026 05:37:19 +0000</pubDate>
+				<category><![CDATA[Data & Analytics]]></category>
+		<category><![CDATA[Technology]]></category>
+		<category><![CDATA[Esri]]></category>
+		<category><![CDATA[GIS]]></category>
+		<guid isPermaLink="false">https://propmodo.com/?p=182410</guid>
+
+					<description><![CDATA[<p>AI in commercial real estate depends on geospatial data, as GIS tools turn maps, demographics, and site insights into trusted decisions.</p>
+<p>The post <a href="https://propmodo.com/geospatial-companies-are-rethinking-their-entire-offering-for-an-ai-first-industry/">Geospatial Companies Are Rethinking Their Entire Offering for an AI-First Industry</a> appeared first on <a href="https://propmodo.com">Propmodo</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph">Few technologies have moved through commercial real estate as quickly as AI has over the past two years. Firms that were running cautious pilots in 2024 now have tools embedded in underwriting, lease abstraction, marketing, and research, and the conversation has shifted from whether to adopt to what the tools can actually be trusted with. The ceiling on most of those applications is data. A model producing confident answers about a market, a trade area, or a site is only as good as what it has been given to reason over, and in real estate most of what matters has a location attached.</p>
+
+
+
+<p class="wp-block-paragraph">&#8220;GIS provides context that everything else is built onto. Everything in real estate eventually ends up on a map,&#8221; said Gregg Katz, Director of Business Industry Solutions at Esri, who previously held leadership roles at RetailStat and The Shopping Center Group. Rent comps, traffic counts, demographics, flood zones, parcel boundaries, competitor locations, and construction pipelines are all spatial records before they are anything else. An analyst asking whether a site works is asking a geographic question even when the question gets phrased in financial terms.</p>
+
+
+
+<p class="wp-block-paragraph">Maps are how humans have always resolved those questions, because the format does a great deal of cognitive work on the viewer&#8217;s behalf. Proximity, clustering, barriers, and relative position are all visible at a glance without anyone explaining what they mean. Language models have no such intuition. They process text, and a shapefile or a set of coordinates means nothing to them without structure describing what the geometry represents and how it relates to everything around it. &#8220;People understand maps inherently, but AI needs to be trained on them. We put a lot of energy into helping provide context to help classify everything and help AI translate business questions to geospatial answers,&#8221; Katz said. That translation layer is the actual engineering problem. A broker asking which of their tenant&#8217;s locations are being cannibalized by a new store is posing a question that has to be decomposed into geocoding, radius or drive-time calculation, demographic enrichment, and comparison, and something has to know that is what the question means.</p>
+
+
+
+<p class="wp-block-paragraph">Done well, the result changes who can use geospatial information. GIS has historically been a specialist function, with analysts who build the maps and produce the reports that everyone else requests and waits for. Those teams are small, which makes them a bottleneck at exactly the moment a deal needs an answer. &#8220;Companies need this information so it can be used by every part of the organization without having to train everyone to be a GIS expert,&#8221; Katz said. A firm with five GIS analysts and two hundred brokers has a throughput problem that no amount of hiring realistically solves, and the appeal of putting a conversational interface in front of authoritative data is that the request and the answer can happen without a ticket in between.</p>
+
+
+
+<p class="wp-block-paragraph">Katz does not read any of this as the end of geospatial expertise, and he has seen the industry make this prediction before. &#8220;When Zillow first came online everyone thought it would be the end for the real estate agent and now we are hearing similar things with AI. AI will not replace the broker or engineer, it just helps them do their job better,&#8221; he said. Someone still has to build and maintain the datasets, decide which sources are authoritative, catch the analysis that ran correctly against the wrong assumption, and handle the questions that fall outside what has been automated. The brokers using these tools still walk sites, evaluate ingress and egress, judge space quality, and know which landlord will actually do a deal.</p>
+
+
+
+<p class="wp-block-paragraph">Ripco Real Estate has been building a version of this, <a href="https://www.icsc.com/news-and-views/icsc-exchange/ai-makes-esris-location-intelligence-tools-more-accessible-to-real-estate-professionals" target="_blank" rel="noreferrer noopener">connecting Anthropic&#8217;s Claude to Esri&#8217;s mapping and analytics tools</a> through the Model Context Protocol, the open standard for linking AI applications to outside tools and data. The firm&#8217;s five-person GIS team built the integration so that the tools follow the methods its analysts already use, which lets brokers request demographic reports, void analyses, and similar work directly rather than queuing it. A broker can ask for every Trader Joe&#8217;s on Long Island with standard demographic reports for the one, three, and five-mile rings around each store, and the system pulls locations from a third-party provider, geocodes them, draws the rings, and enriches each area with Esri demographics before returning the comparison. Foundational reports were slated to be AI-enabled by the end of the year, with more complex capabilities planned for later phases and more than 200 professionals expected to use them.</p>
+
+
+
+<p class="wp-block-paragraph">What makes the protocol approach different from pointing a chatbot at the internet is where the answers come from. Esri&#8217;s implementation has models querying its own datasets rather than searching for information of unknown provenance, which matters when the output is going into a site recommendation or an investment committee memo. A model that confidently reports a population figure it found somewhere is a liability. One that pulls the same figure from a maintained demographic estimate and can say where it came from is a tool.</p>
+
+
+
+<p class="wp-block-paragraph">Every data provider in real estate is working through some version of this question right now, since the value of a dataset increasingly depends on whether a machine can consume it as readily as a person can. For geospatial companies, the work is heavier than most, because the information they hold was built to be looked at rather than read. Rebuilding it to be interpretable by systems that have never seen a map is a substantial undertaking, and the firms that get it right will find their data showing up in a lot more decisions than it used to.</p>
+<p>The post <a href="https://propmodo.com/geospatial-companies-are-rethinking-their-entire-offering-for-an-ai-first-industry/">Geospatial Companies Are Rethinking Their Entire Offering for an AI-First Industry</a> appeared first on <a href="https://propmodo.com">Propmodo</a>.</p>
+]]></content:encoded>
+					
+		
+		
+		<media:thumbnail url="https://propmodo.com/wp-content/uploads/2026/12/geospatial-data.jpg" />	</item>
+		<item>
+		<title>Prime Manhattan Rentals Show Refinancing Stress Is Not Just a Sun Belt Problem</title>
+		<link>https://propmodo.com/prime-manhattan-rentals-show-refinancing-stress-is-not-just-a-sun-belt-problem/</link>
+		
+		<dc:creator><![CDATA[Propmodo Team]]></dc:creator>
+		<pubDate>Mon, 14 Dec 2026 02:48:58 +0000</pubDate>
+				<category><![CDATA[Fast Take]]></category>
+		<guid isPermaLink="false">https://propmodo.com/?p=182408</guid>
+
+					<description><![CDATA[<p>A Milstein family firm handed two luxury Battery Park City towers to UBS Realty Investors, showing refinancing pain now reaches high-end Manhattan rentals, not just Sun Belt apartments.</p>
+<p>The post <a href="https://propmodo.com/prime-manhattan-rentals-show-refinancing-stress-is-not-just-a-sun-belt-problem/">Prime Manhattan Rentals Show Refinancing Stress Is Not Just a Sun Belt Problem</a> appeared first on <a href="https://propmodo.com">Propmodo</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph">Milstein Properties surrendered two apartment towers in Battery Park City to its lender. Deeds for 200 North End Ave. and 300 North End Ave., known as Liberty Luxe and Liberty Green, went to an affiliate of UBS Realty Investors, according to property records published Friday. The buildings were financed by a $357 million senior loan in 2011. Final maturity was originally set for earlier this year. A Milstein representative declined to comment, and UBS did not respond to a request for comment.</p>
+
+
+
+<p class="wp-block-paragraph">Both towers were completed in 2011 and together hold more than 400 units, according to city housing records. They sit near waterfront parks and a riverside promenade, and they draw affluent renters. Annual rents can run from $100,000 to $200,000 for apartments overlooking the Hudson River. The only available two-bedroom at Liberty Green is listed for more than $10,000 a month, according to StreetEasy. Even with that rent roll, the owner could not refinance at current rates.</p>
+
+
+
+<p class="wp-block-paragraph">Higher interest rates have hit commercial real estate owners across geographies and asset types. Values have fallen, and loans originated in the lower-rate environment are hard to refinance. Apartments have become an area of concern, but most of the stress has landed on lower-quality Sun Belt properties where rents surged early in the pandemic. Liberty Luxe and Liberty Green are newer, high-end and in lower Manhattan. Milstein is one of New York&#8217;s best-known real estate families, with more than 50,000 apartments, 20 million square feet of office space and 10,000 hotel rooms developed or acquired over generations, according to the firm&#8217;s website.</p>
+
+
+<div class="external-article-link" style="margin-top: 32px; margin-bottom: 20px;"><div style="font-family: Verdana, Arial, sans-serif; font-size: 10px; color: #000; display: flex; align-items: center;"><img decoding="async" src="https://www.google.com/s2/favicons?domain=www.bloomberg.com&#038;sz=32" alt="Favicon" style="width: 16px; height: 16px; margin-right: 5px;">Bloomberg</div><div style="font-family: Verdana, Arial, sans-serif; font-size: 18px; color: #4271b8; font-weight: bold; margin-top: 5px;"><a href="https://www.bloomberg.com/news/articles/2026-12-12/nyc-real-estate-dynasty-loses-luxury-towers-to-lender-as-refinancing-costs-climb" target="_blank" rel="noopener noreferrer" style="text-decoration: none; color: #4271b8; font-weight: bold;">NYC Real Estate Dynasty Loses Luxury Towers to Lender as Refinancing Costs Climb</a></div></div>
+<p>The post <a href="https://propmodo.com/prime-manhattan-rentals-show-refinancing-stress-is-not-just-a-sun-belt-problem/">Prime Manhattan Rentals Show Refinancing Stress Is Not Just a Sun Belt Problem</a> appeared first on <a href="https://propmodo.com">Propmodo</a>.</p>
+]]></content:encoded>
+					
+		
+		
+		<media:thumbnail url="https://propmodo.com/wp-content/uploads/2026/03/fast-take-debt-distress.jpg" />	</item>
+		<item>
 		<title>Federal Office Surplus Gets a Master Plan as GSA Courts Developers</title>
 		<link>https://propmodo.com/federal-office-surplus-gets-a-master-plan-as-gsa-courts-developers/</link>
 		
@@ -243,7 +325,7 @@
 					<description><![CDATA[<p>Shoplifting costs stores sales. So do the locked cases meant to stop it.</p>
 <p>The post <a href="https://propmodo.com/anti-theft-design-has-become-a-real-estate-problem/">Anti-Theft Design Has Become a Real Estate Problem</a> appeared first on <a href="https://propmodo.com">Propmodo</a>.</p>
 ]]></description>
-										<content:encoded><![CDATA[<div class="live-card-outer wp-block-foxiz-elements-live"><div class="live-datetime meta-text"><span class="live-datetime-dot"></span><strong class="live-hdate meta-bold" data-timestamp= 1796859271>3 days 17 hr ago</strong><span class="live-fdate">Dec. 9, 2026 3:34 pm</span></div><div class="live-card gb-wrap rb-text yes-shadow" style="--border-width: 0 0 0 0;--desktop-padding: 30px 30px 30px 30px ;--tablet-padding: 25px 25px 25px 25px ;--mobile-padding: 20px 20px 20px 20px ;">
+										<content:encoded><![CDATA[<div class="live-card-outer wp-block-foxiz-elements-live"><div class="live-datetime meta-text"><span class="live-datetime-dot"></span><strong class="live-hdate meta-bold" data-timestamp= 1796859271>4 days 6 hr ago</strong><span class="live-fdate">Dec. 9, 2026 3:34 pm</span></div><div class="live-card gb-wrap rb-text yes-shadow" style="--border-width: 0 0 0 0;--desktop-padding: 30px 30px 30px 30px ;--tablet-padding: 25px 25px 25px 25px ;--mobile-padding: 20px 20px 20px 20px ;">
 
 <hr class="wp-block-separator has-alpha-channel-opacity"/>
 
@@ -394,97 +476,5 @@
 		
 		
 		<media:thumbnail url="https://propmodo.com/wp-content/uploads/2026/03/fast-take-office-workplace.jpg" />	</item>
-		<item>
-		<title>Buildings Still Need More Facilities Managers Than AI Can Replace</title>
-		<link>https://propmodo.com/buildings-still-need-more-facilities-managers-than-ai-can-replace/</link>
-		
-		<dc:creator><![CDATA[Franco Faraudo]]></dc:creator>
-		<pubDate>Wed, 09 Dec 2026 05:11:37 +0000</pubDate>
-				<category><![CDATA[Operations]]></category>
-		<category><![CDATA[Property & Facilities Management]]></category>
-		<category><![CDATA[Artificial Intelligence]]></category>
-		<category><![CDATA[Facilities management]]></category>
-		<category><![CDATA[JLL]]></category>
-		<category><![CDATA[Labor]]></category>
-		<guid isPermaLink="false">https://propmodo.com/?p=182361</guid>
-
-					<description><![CDATA[<p>Facilities management faces a talent crisis as retirements, skilled trades shortages, AI, and rising workplace demands reshape the industry.</p>
-<p>The post <a href="https://propmodo.com/buildings-still-need-more-facilities-managers-than-ai-can-replace/">Buildings Still Need More Facilities Managers Than AI Can Replace</a> appeared first on <a href="https://propmodo.com">Propmodo</a>.</p>
-]]></description>
-										<content:encoded><![CDATA[
-<p class="wp-block-paragraph">Almost nobody graduates from college planning to manage buildings. The profession has always filled itself from adjacent places, pulling in people who started in the trades and moved up, military veterans with logistics or engineering backgrounds, construction managers who wanted to stop traveling, and property administrators who learned the mechanical side on the job. No undergraduate pipeline feeds the field the way one feeds accounting or nursing, and for most of the profession&#8217;s history that worked well enough because the job was learnable through experience and the people doing it tended to stay for decades. Those people are retiring now, and the generation behind them was steered toward four-year degrees and away from the vocational training that produced the trades talent buildings run on.</p>
-
-
-
-<p class="wp-block-paragraph">Job descriptions have moved considerably upmarket in the meantime. &#8220;We have gone to a place where it is often more of a white-collar job than a blue collar one. Our industry has shifted from being building managers to experience managers,&#8221; said Chris Fernandez, Lead for Workplace Management in the Americas at JLL. Fernandez took over the Americas business in June, overseeing facilities management, engineering, technical building services, sustainability, and occupancy across client accounts, after two decades at the firm and an earlier career as a construction engineer and an Air Force officer running construction projects. Keeping equipment running is now a fraction of the role, which also covers vendor contracts, energy procurement, sustainability reporting, space utilization data, and the question of whether anyone wants to come into the building at all.</p>
-
-
-
-<p class="wp-block-paragraph">JLL&#8217;s Global State of Facilities Management Report, published in October and built on responses from 1,321 organizations across 15 countries, found workforce insufficiency to be the risk that disrupted facilities operations most over the past year. Close to 70 percent of organizations reported disruption from skilled trades shortages and from shortfalls in AI and technical skills, while fewer than 45 percent said they were prepared to manage those risks over the next three to five years, the widest distance in the survey between how much a risk disrupts operations and how ready anyone is for it. An aging workforce and decades of low vocational school enrollment drive most of it, compounded by building systems and management tools that now demand digital skills on top of mechanical ones. JLL has elsewhere projected 2.1 million unfilled skilled trades positions by 2030.</p>
-
-
-
-<p class="wp-block-paragraph">All of this is happening while the function gains importance rather than loses it. Half of occupiers in the survey rated facilities management as a high-impact driver of competitive advantage today, a figure they expect to reach 82 percent by 2030, and among those who see it strategically, 64 percent plan to increase facilities budgets while 58 percent plan to add headcount. Firms are committing to hire into a labor market that does not have the people.</p>
-
-
-
-<p class="wp-block-paragraph">Recruiting at the front end, before people have chosen something else, is the only route to changing that. &#8220;We need to get in front of younger folks to show them that this is a much different job than they might think from the outside. I have been encouraged that there are some colleges that are starting to offer degrees in facilities management,&#8221; Fernandez said. Those programs exist and report strong outcomes, with the IFMA Foundation accrediting roughly 31 degree and certificate programs worldwide and accredited programs regularly citing placement rates at or near 100 percent. Thirty-one programs is a small number against a shortage measured in millions, and awareness is the harder problem, since a high school senior choosing a major has usually never heard the phrase facilities management and has no mental picture of the job beyond a maintenance uniform.</p>
-
-
-
-<p class="wp-block-paragraph">Recruiting is also complicated by the fact that facilities management is no longer one job. &#8220;There are broadly two different roles, the management and the technician. Managers don&#8217;t need to have certifications but they do need to have a lot of knowledge about them,&#8221; Fernandez said. Trade credentials, licenses, and hands-on equipment experience define the technician path, and that side is where the retirement wave hits hardest. The management path requires enough technical fluency to evaluate work, scope a project, and know when a contractor&#8217;s recommendation does not add up, without necessarily holding the certifications involved. Those are different people with different training, and recruiting for them as though they are interchangeable is part of why the hiring has been so hard.</p>
-
-
-
-<p class="wp-block-paragraph">Managers in particular are being asked for a skill set the profession did not historically select for. &#8220;Hospitality is a huge focus and that requires some big-picture thinking. Hotels do this well and that&#8217;s why we are seeing companies bring in hospitality industry professionals for facilities teams,&#8221; Fernandez said. An employer trying to justify an office is competing against a kitchen table, and the things that tip that decision look closer to what a hotel general manager thinks about than what a chief engineer does. Service recovery, anticipating what someone needs before they ask, and running a consistent experience across a portfolio are hospitality competencies, and firms have started hiring directly out of that industry rather than waiting for facilities veterans to develop them.</p>
-
-
-
-<p class="wp-block-paragraph">Adoption of AI and robotics in facilities operations is moving quickly, with 45 percent of occupiers scaling or optimizing AI today and that figure projected to hit 86 percent by 2030, while robotics moves from 37 percent to 71 percent over the same period. Judgment has shifted position rather than disappeared. &#8220;AI can be extremely helpful but it can also give the wrong answer. We had a team that was using AI but then later found that the AI was making some assumptions that led them to bring on the wrong vendor for a job. You need to have enough experience to be able to be critical about what the AI is doing,&#8221; Fernandez said. A recommendation that looks reasonable and is wrong costs more than no recommendation, and catching it requires someone who knows how the system actually works. Data readiness came out as the weakest foundation under all of this, with only 32 percent of occupiers reporting readiness on four or more of six operational fundamentals before deploying AI.</p>
-
-
-
-<p class="wp-block-paragraph">Buildings are getting more complicated, the expectations placed on them are rising, and the tools meant to help require experienced people to supervise them. None of that is going to be automated away, and the firms treating recruiting and training as a core operating function rather than an HR line item are the ones that will have staff to run their portfolios in ten years. Everyone else is bidding for the same shrinking pool</p>
-<p>The post <a href="https://propmodo.com/buildings-still-need-more-facilities-managers-than-ai-can-replace/">Buildings Still Need More Facilities Managers Than AI Can Replace</a> appeared first on <a href="https://propmodo.com">Propmodo</a>.</p>
-]]></content:encoded>
-					
-		
-		
-		<media:thumbnail url="https://propmodo.com/wp-content/uploads/2026/12/facilities-manager-engineer.jpg" />	</item>
-		<item>
-		<title>Transit Ridership Sits at 83% of 2019 as Bus-Heavy Metros Pull Ahead</title>
-		<link>https://propmodo.com/transit-ridership-sits-at-83-of-2019-as-bus-heavy-metros-pull-ahead/</link>
-		
-		<dc:creator><![CDATA[Propmodo Team]]></dc:creator>
-		<pubDate>Wed, 09 Dec 2026 00:25:34 +0000</pubDate>
-				<category><![CDATA[Fast Take]]></category>
-		<guid isPermaLink="false">https://propmodo.com/?p=182365</guid>
-
-					<description><![CDATA[<p>Transit ridership is stuck at 83% of 2019 levels, yet Raleigh sits at 112%. See which systems are growing, which are stalling, and why.</p>
-<p>The post <a href="https://propmodo.com/transit-ridership-sits-at-83-of-2019-as-bus-heavy-metros-pull-ahead/">Transit Ridership Sits at 83% of 2019 as Bus-Heavy Metros Pull Ahead</a> appeared first on <a href="https://propmodo.com">Propmodo</a>.</p>
-]]></description>
-										<content:encoded><![CDATA[
-<p class="wp-block-paragraph">Public transit ridership through September stood at 83% of 2019 levels, according to a Business Journals analysis of federal data. Of the roughly 475 systems tracked, 371 are still below their pre-Covid marks for the same nine months. About 100 systems have passed their 2019 totals. Large systems lag the most: New York&#8217;s MTA is under 90%, Boston&#8217;s MBTA is at 82%, Philadelphia&#8217;s SEPTA is at 74%, and the Metropolitan Atlanta Rapid Transit Authority in Atlanta, Georgia, is at about 70%. Phoenix has held at roughly 60% for three years, and San Francisco&#8217;s BART logged 53 million rides through September against 96 million in 2019.</p>
-
-
-
-<p class="wp-block-paragraph">Raleigh, North Carolina, is the outlier. Its three major systems recorded 7.9 million rides through September, or 112% of the same period in 2019. GoRaleigh, the city&#8217;s own system, carried more than 6.2 million trips, up from about 4.4 million. The agency had restored nearly all of its lost service by January 2024 and then started expansion projects that already had approvals and funding. Transportation manager David Walker said service on the road has more than doubled since December 2023. Capital Boulevard, where buses arrive every 10 minutes, carried about 1 million riders last year, and Walker expects 1.2 million this fiscal year.</p>
-
-
-
-<p class="wp-block-paragraph">Bus-heavy systems have recovered best. Grace Truslow, a policy analyst at the Eno Center for Transportation, said bus riders are more likely to hold jobs where remote work is not an option. Nearly 70% of Raleigh riders earn less than $25,000 a year, and newcomers from the Northeast are used to frequent service. Free fares have helped elsewhere. The Southeastern Regional Transit Authority in New Bedford, Massachusetts, reported 3.5 million rides, up from about 2 million in 2019. The Greater Richmond Transit Company in Richmond, Virginia, is at 122% of 2019 levels. The streetcar in Kansas City, Missouri, more than doubled its 2019 ridership to 3.9 million rides, helped by World Cup crowds.</p>
-
-
-
-<p class="wp-block-paragraph">GoTriangle, the region&#8217;s other main system, is close to its 2019 ridership at 1.23 million rides against 1.27 million. It recently launched a 15-minute route linking Durham, North Carolina, and Chapel Hill, North Carolina, which connects major universities and medical campuses. Another high-frequency route ties downtown Raleigh to N.C. State University and Research Triangle Park. Interim CEO Katharine Eggleston said every agency in the Triangle has been able to expand service as the population grows. The pattern points to frequency and local demand, not a return to the office, as what brings riders back. Rail systems built around large downtown job centers remain well short of their 2019 totals.</p>
-
-
-<div class="external-article-link" style="margin-top: 32px; margin-bottom: 20px;"><div style="font-family: Verdana, Arial, sans-serif; font-size: 10px; color: #000; display: flex; align-items: center;"><img decoding="async" src="https://www.google.com/s2/favicons?domain=www.bizjournals.com&#038;sz=32" alt="Favicon" style="width: 16px; height: 16px; margin-right: 5px;">The Business Journals</div><div style="font-family: Verdana, Arial, sans-serif; font-size: 18px; color: #4271b8; font-weight: bold; margin-top: 5px;"><a href="https://www.bizjournals.com/bizjournals/news/2026/12/06/public-transit-rebound-raleigh-us-rider-decline.html" target="_blank" rel="noopener noreferrer" style="text-decoration: none; color: #4271b8; font-weight: bold;">Covid Crushed Public Transit Systems. Most Cities Are Still Reeling.</a></div></div>
-<p>The post <a href="https://propmodo.com/transit-ridership-sits-at-83-of-2019-as-bus-heavy-metros-pull-ahead/">Transit Ridership Sits at 83% of 2019 as Bus-Heavy Metros Pull Ahead</a> appeared first on <a href="https://propmodo.com">Propmodo</a>.</p>
-]]></content:encoded>
-					
-		
-		
-		<media:thumbnail url="https://propmodo.com/wp-content/uploads/2026/03/fast-take-markets-economy.jpg" />	</item>
 	</channel>
 </rss>

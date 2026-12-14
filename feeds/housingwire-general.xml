@@ -12,7 +12,7 @@
 	<atom:link href="https://www.housingwire.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.housingwire.com/</link>
 	<description>HousingWire is the nation&#039;s most influential source of news and information on housing and mortgage lending.</description>
-	<lastBuildDate>Sat, 12 Dec 2026 22:49:29 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 13 Dec 2026 16:53:42 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,73 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">165477913</site>	<item>
+		<title>Why the credit score shift hits FHA harder than the market thinks</title>
+		<link>https://www.housingwire.com/articles/fha-credit-score-shift/</link>
+					<comments>https://www.housingwire.com/articles/fha-credit-score-shift/#respond</comments>
+		
+		<dc:creator><![CDATA[Clifford Rossi]]></dc:creator>
+		<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+				<category><![CDATA[Contributors]]></category>
+		<category><![CDATA[Mortgage]]></category>
+		<category><![CDATA[Opinion]]></category>
+		<category><![CDATA[Credit Score]]></category>
+		<category><![CDATA[FHA]]></category>
+		<category><![CDATA[FICO]]></category>
+		<category><![CDATA[HWmember]]></category>
+		<category><![CDATA[mortgage]]></category>
+		<category><![CDATA[VantageScore]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=613858</guid>
+
+					<description><![CDATA[<p>FHA allows Classic FICO, VantageScore 4.0 or 10T from January 1, 2027, while FHFA targets broad 10T use in September 2028</p>]]></description>
+		
+					<wfw:commentRss>https://www.housingwire.com/articles/fha-credit-score-shift/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">613858</post-id>	</item>
+		<item>
+		<title>How UWM’s BrokerX licensing prep program can help broker owners build and scale their business</title>
+		<link>https://www.housingwire.com/articles/uwm-brokerx-licensing-prep/</link>
+					<comments>https://www.housingwire.com/articles/uwm-brokerx-licensing-prep/#respond</comments>
+		
+		<dc:creator><![CDATA[UWM]]></dc:creator>
+		<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+				<category><![CDATA[Mortgage]]></category>
+		<category><![CDATA[Sponsored]]></category>
+		<category><![CDATA[HWmember]]></category>
+		<category><![CDATA[Loan Officer]]></category>
+		<category><![CDATA[mortgage]]></category>
+		<category><![CDATA[United Wholesale Mortgage]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=614072</guid>
+
+					<description><![CDATA[<p>A HousingWire Executive Conversation with Mat Ishbia, Chairman, President and CEO of United Wholesale Mortgage</p>]]></description>
+		
+					<wfw:commentRss>https://www.housingwire.com/articles/uwm-brokerx-licensing-prep/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">614072</post-id>	</item>
+		<item>
+		<title>Why your 2027 business plan needs more granular housing data</title>
+		<link>https://www.housingwire.com/articles/granular-housing-data-2027/</link>
+					<comments>https://www.housingwire.com/articles/granular-housing-data-2027/#respond</comments>
+		
+		<dc:creator><![CDATA[Rachel Bader, HW Data]]></dc:creator>
+		<pubDate>Sun, 13 Dec 2026 15:08:21 +0000</pubDate>
+				<category><![CDATA[Housing Market]]></category>
+		<category><![CDATA[Data & Analytics]]></category>
+		<category><![CDATA[Housing Inventory]]></category>
+		<category><![CDATA[HWmember]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=613909</guid>
+
+					<description><![CDATA[<p>HousingWire Data reveals how inventory, pricing and pending sales vary within a single metro and why those differences matter</p>]]></description>
+		
+					<wfw:commentRss>https://www.housingwire.com/articles/granular-housing-data-2027/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">613909</post-id>	</item>
+		<item>
 		<title>Did a small decline in rates really push housing demand higher last week?</title>
 		<link>https://www.housingwire.com/articles/mortgage-rates-pending-sales-high/</link>
 					<comments>https://www.housingwire.com/articles/mortgage-rates-pending-sales-high/#respond</comments>
@@ -179,72 +246,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">614122</post-id>	</item>
-		<item>
-		<title>NAR launches creator-led push to educate millennial and Gen Z first-time homebuyers</title>
-		<link>https://www.housingwire.com/articles/nar-influencer-campaign-first-time-homebuyers/</link>
-					<comments>https://www.housingwire.com/articles/nar-influencer-campaign-first-time-homebuyers/#respond</comments>
-		
-		<dc:creator><![CDATA[HousingWire Automation]]></dc:creator>
-		<pubDate>Fri, 11 Dec 2026 18:54:09 +0000</pubDate>
-				<category><![CDATA[Agent]]></category>
-		<category><![CDATA[Brokerage]]></category>
-		<category><![CDATA[Housing Market]]></category>
-		<category><![CDATA[Real Estate]]></category>
-		<category><![CDATA[First-Time Homebuyers]]></category>
-		<category><![CDATA[Gen Z]]></category>
-		<category><![CDATA[HWmember]]></category>
-		<category><![CDATA[Millennials]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=614119</guid>
-
-					<description><![CDATA[<p>Six content creators navigate the homebuying process for their first home</p>]]></description>
-		
-					<wfw:commentRss>https://www.housingwire.com/articles/nar-influencer-campaign-first-time-homebuyers/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">614119</post-id>	</item>
-		<item>
-		<title>Wells Fargo, NEXA, OriginPoint announce leadership and team changes</title>
-		<link>https://www.housingwire.com/articles/career-moves-wells-fargo-nexa-originpoint/</link>
-					<comments>https://www.housingwire.com/articles/career-moves-wells-fargo-nexa-originpoint/#respond</comments>
-		
-		<dc:creator><![CDATA[HousingWire Automation]]></dc:creator>
-		<pubDate>Fri, 11 Dec 2026 18:37:48 +0000</pubDate>
-				<category><![CDATA[Mortgage]]></category>
-		<category><![CDATA[People Movers]]></category>
-		<category><![CDATA[HWmember]]></category>
-		<category><![CDATA[NEXA Lending]]></category>
-		<category><![CDATA[Team Leaders]]></category>
-		<category><![CDATA[Wells Fargo]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=614104</guid>
-
-					<description><![CDATA[<p>Wells Fargo promotes Sandra Ho, NEXA adds ADAXA, and OriginPoint adds a $340M team</p>]]></description>
-		
-					<wfw:commentRss>https://www.housingwire.com/articles/career-moves-wells-fargo-nexa-originpoint/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">614104</post-id>	</item>
-		<item>
-		<title>In a slow housing market, real estate investors account for 33% of purchases</title>
-		<link>https://www.housingwire.com/articles/investors-home-purchases-q3-2026/</link>
-					<comments>https://www.housingwire.com/articles/investors-home-purchases-q3-2026/#respond</comments>
-		
-		<dc:creator><![CDATA[HousingWire Automation]]></dc:creator>
-		<pubDate>Fri, 11 Dec 2026 16:39:32 +0000</pubDate>
-				<category><![CDATA[Housing Market]]></category>
-		<category><![CDATA[HWmember]]></category>
-		<category><![CDATA[Institutional investors]]></category>
-		<category><![CDATA[Investment Properties]]></category>
-		<category><![CDATA[Real Estate Investing]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=614110</guid>
-
-					<description><![CDATA[<p>Investors bought nearly 326,000 homes, while overall sales fell about 6% quarter over quarter</p>]]></description>
-		
-					<wfw:commentRss>https://www.housingwire.com/articles/investors-home-purchases-q3-2026/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">614110</post-id>	</item>
 	</channel>
 </rss>
