@@ -12,7 +12,7 @@
 	<atom:link href="https://www.housingwire.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.housingwire.com/</link>
 	<description>HousingWire is the nation&#039;s most influential source of news and information on housing and mortgage lending.</description>
-	<lastBuildDate>Tue, 15 Dec 2026 15:48:46 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 15 Dec 2026 23:00:20 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,231 +28,221 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">165477913</site>	<item>
-		<title>Another group of agents sues Zillow over Preferred leads and loans</title>
-		<link>https://www.housingwire.com/articles/zillow-preferred-antitrust-lawsuit/</link>
-					<comments>https://www.housingwire.com/articles/zillow-preferred-antitrust-lawsuit/#respond</comments>
+		<title>Mortgage lending has two income gaps. Lenders need to know which one they&#8217;re trying to solve.</title>
+		<link>https://www.housingwire.com/articles/mortgage-income-gaps-lmi/</link>
+					<comments>https://www.housingwire.com/articles/mortgage-income-gaps-lmi/#respond</comments>
 		
-		<dc:creator><![CDATA[Brooklee Han]]></dc:creator>
-		<pubDate>Tue, 15 Dec 2026 15:48:43 +0000</pubDate>
-				<category><![CDATA[Agent]]></category>
-		<category><![CDATA[Legal]]></category>
-		<category><![CDATA[Real Estate]]></category>
-		<category><![CDATA[HWmember]]></category>
-		<category><![CDATA[Lawsuit]]></category>
-		<category><![CDATA[Real Estate Settlement Procedures Act]]></category>
-		<category><![CDATA[Zillow]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=614363</guid>
-
-					<description><![CDATA[<p>19 agents and a Maryland brokerage sued Zillow in Seattle, alleging REPSA and antitrust violations tied to Preferred leads and home loans</p>]]></description>
-		
-					<wfw:commentRss>https://www.housingwire.com/articles/zillow-preferred-antitrust-lawsuit/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">614363</post-id>	</item>
-		<item>
-		<title>Elio Mortgage acquires Texas brokerage Lendid Loans</title>
-		<link>https://www.housingwire.com/articles/elio-mortgage-lendid-loans/</link>
-					<comments>https://www.housingwire.com/articles/elio-mortgage-lendid-loans/#respond</comments>
-		
-		<dc:creator><![CDATA[Sarah Wolak]]></dc:creator>
-		<pubDate>Tue, 15 Dec 2026 15:37:17 +0000</pubDate>
-				<category><![CDATA[Mortgage]]></category>
-		<category><![CDATA[Artificial Intelligence]]></category>
-		<category><![CDATA[HWmember]]></category>
-		<category><![CDATA[Mergers and Acquisitions]]></category>
-		<category><![CDATA[Team Leaders]]></category>
-		<category><![CDATA[Texas]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=614362</guid>
-
-					<description><![CDATA[<p>Deal adds a Texas-based loan officer team as Elio builds an AI-native mortgage platform</p>]]></description>
-		
-					<wfw:commentRss>https://www.housingwire.com/articles/elio-mortgage-lendid-loans/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">614362</post-id>	</item>
-		<item>
-		<title>Real estate brokerage AI policies that limit risk and preserve brand standards</title>
-		<link>https://www.housingwire.com/articles/brokerage-ai-governance-framework/</link>
-					<comments>https://www.housingwire.com/articles/brokerage-ai-governance-framework/#respond</comments>
-		
-		<dc:creator><![CDATA[Nicolas Edward Pendland]]></dc:creator>
-		<pubDate>Tue, 15 Dec 2026 15:00:00 +0000</pubDate>
-				<category><![CDATA[Brokerage]]></category>
-		<category><![CDATA[Contributors]]></category>
-		<category><![CDATA[Real Estate]]></category>
-		<category><![CDATA[Artificial Intelligence]]></category>
-		<category><![CDATA[HWmember]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=613581</guid>
-
-					<description><![CDATA[<p>This AI framework treats transparency as a baseline for AI influenced marketing and media workflows</p>]]></description>
-		
-					<wfw:commentRss>https://www.housingwire.com/articles/brokerage-ai-governance-framework/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">613581</post-id>	</item>
-		<item>
-		<title>Redfin positions Ask Redfin as front door from home search to close</title>
-		<link>https://www.housingwire.com/articles/ask-redfin-ai-upgrade/</link>
-					<comments>https://www.housingwire.com/articles/ask-redfin-ai-upgrade/#respond</comments>
-		
-		<dc:creator><![CDATA[HousingWire Automation]]></dc:creator>
-		<pubDate>Tue, 15 Dec 2026 13:00:00 +0000</pubDate>
-				<category><![CDATA[Brokerage]]></category>
-		<category><![CDATA[Real Estate]]></category>
-		<category><![CDATA[Technology]]></category>
-		<category><![CDATA[Artificial Intelligence]]></category>
-		<category><![CDATA[HWmember]]></category>
-		<category><![CDATA[Redfin]]></category>
-		<category><![CDATA[Rocket Companies]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=614229</guid>
-
-					<description><![CDATA[<p> The tool carries chats across map, results, and listings, and saves sessions for logged-in users</p>]]></description>
-		
-					<wfw:commentRss>https://www.housingwire.com/articles/ask-redfin-ai-upgrade/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">614229</post-id>	</item>
-		<item>
-		<title>MLS leaders want a say in Open RE before it goes live</title>
-		<link>https://www.housingwire.com/articles/mls-open-re-spoe-poll/</link>
-					<comments>https://www.housingwire.com/articles/mls-open-re-spoe-poll/#respond</comments>
-		
-		<dc:creator><![CDATA[HousingWire Automation]]></dc:creator>
-		<pubDate>Tue, 15 Dec 2026 11:00:00 +0000</pubDate>
-				<category><![CDATA[MLS/Associations]]></category>
-		<category><![CDATA[Real Estate]]></category>
-		<category><![CDATA[HWmember]]></category>
-		<category><![CDATA[MLS]]></category>
-		<category><![CDATA[Open Real Estate]]></category>
-		<category><![CDATA[Real Estate Listings]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=614303</guid>
-
-					<description><![CDATA[<p>twenty-two Intelligence flash poll of 85 MLS leaders shows −14 support for Open RE approach and +43 interest in shaping it</p>]]></description>
-		
-					<wfw:commentRss>https://www.housingwire.com/articles/mls-open-re-spoe-poll/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">614303</post-id>	</item>
-		<item>
-		<title>The Contradiction Tax: Why AI alone cannot fix mortgage lending</title>
-		<link>https://www.housingwire.com/articles/contradiction-tax-ai-mortgage-costs/</link>
-					<comments>https://www.housingwire.com/articles/contradiction-tax-ai-mortgage-costs/#respond</comments>
-		
-		<dc:creator><![CDATA[Gerald Green]]></dc:creator>
-		<pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
-				<category><![CDATA[Contributors]]></category>
-		<category><![CDATA[Mortgage]]></category>
-		<category><![CDATA[Opinion]]></category>
-		<category><![CDATA[Origination]]></category>
-		<category><![CDATA[Technology]]></category>
-		<category><![CDATA[Artificial Intelligence]]></category>
-		<category><![CDATA[HWmember]]></category>
-		<category><![CDATA[mortgage]]></category>
-		<category><![CDATA[Underwriting]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=613866</guid>
-
-					<description><![CDATA[<p>Redesigning mortgage operations is necessary; establishing which financial facts can be relied upon is essential</p>]]></description>
-		
-					<wfw:commentRss>https://www.housingwire.com/articles/contradiction-tax-ai-mortgage-costs/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">613866</post-id>	</item>
-		<item>
-		<title>What investors and realtors still get wrong about DSCR qualification in 2026</title>
-		<link>https://www.housingwire.com/articles/dscr-qualification-myths-2026/</link>
-					<comments>https://www.housingwire.com/articles/dscr-qualification-myths-2026/#respond</comments>
-		
-		<dc:creator><![CDATA[Brian Quigley]]></dc:creator>
-		<pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[Laird Nossuli]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
 				<category><![CDATA[Contributors]]></category>
 		<category><![CDATA[Mortgage]]></category>
 		<category><![CDATA[Opinion]]></category>
 		<category><![CDATA[HWmember]]></category>
-		<category><![CDATA[Investors]]></category>
-		<category><![CDATA[LTV]]></category>
 		<category><![CDATA[mortgage]]></category>
-		<category><![CDATA[Non-QM]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=613885</guid>
+		<category><![CDATA[Mortgage Applications]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=614269</guid>
 
-					<description><![CDATA[<p>Rates near 7.21% and insurance and HOA hurdles can flip DSCR deals, even with strong rent comps</p>]]></description>
+					<description><![CDATA[<p>HMDA can explain pull-through and denials, but not the market-sized application gap without local opportunity estimates</p>]]></description>
 		
-					<wfw:commentRss>https://www.housingwire.com/articles/dscr-qualification-myths-2026/feed/</wfw:commentRss>
+					<wfw:commentRss>https://www.housingwire.com/articles/mortgage-income-gaps-lmi/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
-		<post-id xmlns="com-wordpress:feed-additions:1">613885</post-id>	</item>
+		<post-id xmlns="com-wordpress:feed-additions:1">614269</post-id>	</item>
 		<item>
-		<title>Why My Home Communities is expanding despite a Sun Belt slump</title>
-		<link>https://www.housingwire.com/articles/why-my-home-communities-is-expanding-despite-a-sun-belt-slump/</link>
-					<comments>https://www.housingwire.com/articles/why-my-home-communities-is-expanding-despite-a-sun-belt-slump/#respond</comments>
+		<title>Lessons learned from President&#8217;s Club</title>
+		<link>https://www.housingwire.com/articles/presidents-club-mortgage-lessons/</link>
+					<comments>https://www.housingwire.com/articles/presidents-club-mortgage-lessons/#respond</comments>
+		
+		<dc:creator><![CDATA[John Cady]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+				<category><![CDATA[Contributors]]></category>
+		<category><![CDATA[Mortgage]]></category>
+		<category><![CDATA[Opinion]]></category>
+		<category><![CDATA[Housing Inventory]]></category>
+		<category><![CDATA[HWmember]]></category>
+		<category><![CDATA[mortgage]]></category>
+		<category><![CDATA[Mortgage Coach]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=614284</guid>
+
+					<description><![CDATA[<p>Top originators emphasized database calls and partner relationships over rate forecasts and inventory headlines</p>]]></description>
+		
+					<wfw:commentRss>https://www.housingwire.com/articles/presidents-club-mortgage-lessons/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">614284</post-id>	</item>
+		<item>
+		<title>Nancy Gretz joins @properties as VP of brokerage services</title>
+		<link>https://www.housingwire.com/articles/nancy-gretz-properties-chicago/</link>
+					<comments>https://www.housingwire.com/articles/nancy-gretz-properties-chicago/#respond</comments>
+		
+		<dc:creator><![CDATA[HousingWire Automation]]></dc:creator>
+		<pubDate>Tue, 15 Dec 2026 23:00:19 +0000</pubDate>
+				<category><![CDATA[Brokerage]]></category>
+		<category><![CDATA[People Movers]]></category>
+		<category><![CDATA[Real Estate]]></category>
+		<category><![CDATA[@properties]]></category>
+		<category><![CDATA[Compass International Holdings]]></category>
+		<category><![CDATA[HWmember]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=614389</guid>
+
+					<description><![CDATA[<p>Gretz will run day-to-day operations and compliance at the firm’s Goose Island office</p>]]></description>
+		
+					<wfw:commentRss>https://www.housingwire.com/articles/nancy-gretz-properties-chicago/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">614389</post-id>	</item>
+		<item>
+		<title>Homebuilders&#8217; 2026 lessons-learned shape spring selling strategy</title>
+		<link>https://www.housingwire.com/articles/builders-2026-shapes-spring-planning/</link>
+					<comments>https://www.housingwire.com/articles/builders-2026-shapes-spring-planning/#respond</comments>
 		
 		<dc:creator><![CDATA[Tyler Williams]]></dc:creator>
-		<pubDate>Mon, 14 Dec 2026 22:05:47 +0000</pubDate>
+		<pubDate>Tue, 15 Dec 2026 21:40:49 +0000</pubDate>
 				<category><![CDATA[Housing Market]]></category>
-		<category><![CDATA[Leadership]]></category>
+		<category><![CDATA[Marketing & Sales]]></category>
 		<category><![CDATA[The Builder's Daily]]></category>
-		<category><![CDATA[Georgia]]></category>
 		<category><![CDATA[Homebuilders]]></category>
 		<category><![CDATA[HWmember]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=614320</guid>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=614463</guid>
 
-					<description><![CDATA[<p>My Home Communities CEO Jacob Prather points to land opportunities and a deeper hiring pool amid a housing downturn</p>]]></description>
+					<description><![CDATA[<p>Heading into spring 2027, tactics center on rate buydowns, targeted price moves and tighter spec inventory </p>]]></description>
 		
-					<wfw:commentRss>https://www.housingwire.com/articles/why-my-home-communities-is-expanding-despite-a-sun-belt-slump/feed/</wfw:commentRss>
+					<wfw:commentRss>https://www.housingwire.com/articles/builders-2026-shapes-spring-planning/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
-		<post-id xmlns="com-wordpress:feed-additions:1">614320</post-id>	</item>
+		<post-id xmlns="com-wordpress:feed-additions:1">614463</post-id>	</item>
 		<item>
-		<title>Geneva Financial merges with Premier Mortgage Resources, keeps brand intact</title>
-		<link>https://www.housingwire.com/articles/premier-mortgage-resources-merger-geneva-financial/</link>
-					<comments>https://www.housingwire.com/articles/premier-mortgage-resources-merger-geneva-financial/#respond</comments>
+		<title>El Niño bodes winter risk for homebuilders, from floods to delays</title>
+		<link>https://www.housingwire.com/articles/el-nino-storm-risk-builders/</link>
+					<comments>https://www.housingwire.com/articles/el-nino-storm-risk-builders/#respond</comments>
+		
+		<dc:creator><![CDATA[Richard Lawson]]></dc:creator>
+		<pubDate>Tue, 15 Dec 2026 20:39:57 +0000</pubDate>
+				<category><![CDATA[Policy]]></category>
+		<category><![CDATA[Real Estate]]></category>
+		<category><![CDATA[The Builder's Daily]]></category>
+		<category><![CDATA[HWmember]]></category>
+		<category><![CDATA[National Flood Insurance Program]]></category>
+		<category><![CDATA[Weather]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=614468</guid>
+
+					<description><![CDATA[<p>Record strength odds fell to 1 in 4 for Nov to Jan, yet NOAA still puts strong El Niño odds above 81% through March</p>]]></description>
+		
+					<wfw:commentRss>https://www.housingwire.com/articles/el-nino-storm-risk-builders/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">614468</post-id>	</item>
+		<item>
+		<title>EquityProtect white paper flags limits of deed fraud alerts</title>
+		<link>https://www.housingwire.com/articles/equityprotect-deed-fraud-prevention/</link>
+					<comments>https://www.housingwire.com/articles/equityprotect-deed-fraud-prevention/#respond</comments>
+		
+		<dc:creator><![CDATA[Sarah Wolak]]></dc:creator>
+		<pubDate>Tue, 15 Dec 2026 20:20:49 +0000</pubDate>
+				<category><![CDATA[Title]]></category>
+		<category><![CDATA[California]]></category>
+		<category><![CDATA[FBI]]></category>
+		<category><![CDATA[HWmember]]></category>
+		<category><![CDATA[Real Estate Fraud]]></category>
+		<category><![CDATA[Title insurance]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=614467</guid>
+
+					<description><![CDATA[<p>The paper cites 9,359 FBI complaints and $173.6 million in 2024 losses tied to real estate fraud</p>]]></description>
+		
+					<wfw:commentRss>https://www.housingwire.com/articles/equityprotect-deed-fraud-prevention/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">614467</post-id>	</item>
+		<item>
+		<title>HUD opens fair lending investigation into SouthState Bank’s mortgage practices</title>
+		<link>https://www.housingwire.com/articles/hud-investigation-southstate-bank/</link>
+					<comments>https://www.housingwire.com/articles/hud-investigation-southstate-bank/#respond</comments>
 		
 		<dc:creator><![CDATA[Flávia Furlan Nunes]]></dc:creator>
-		<pubDate>Mon, 14 Dec 2026 21:30:00 +0000</pubDate>
+		<pubDate>Tue, 15 Dec 2026 19:30:13 +0000</pubDate>
 				<category><![CDATA[Mortgage]]></category>
-		<category><![CDATA[Origination]]></category>
+		<category><![CDATA[Regulatory]]></category>
+		<category><![CDATA[Banking]]></category>
+		<category><![CDATA[Discrimination]]></category>
+		<category><![CDATA[Fair Lending]]></category>
+		<category><![CDATA[HUD]]></category>
 		<category><![CDATA[HWmember]]></category>
-		<category><![CDATA[Lenders]]></category>
-		<category><![CDATA[Mergers and Acquisitions]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=614295</guid>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=614444</guid>
 
-					<description><![CDATA[<p>Deal creates larger employee-owned retail mortgage platform</p>]]></description>
+					<description><![CDATA[<p>Probe centers on $1.5B ‘historically underserved’ lending pledge under bank’s community benefits agreement</p>]]></description>
 		
-					<wfw:commentRss>https://www.housingwire.com/articles/premier-mortgage-resources-merger-geneva-financial/feed/</wfw:commentRss>
+					<wfw:commentRss>https://www.housingwire.com/articles/hud-investigation-southstate-bank/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
-		<post-id xmlns="com-wordpress:feed-additions:1">614295</post-id>	</item>
+		<post-id xmlns="com-wordpress:feed-additions:1">614444</post-id>	</item>
 		<item>
-		<title>How lenders are using residual pay programs to keep LOs happy</title>
-		<link>https://www.housingwire.com/articles/mortgage-lo-residual-income-programs/</link>
-					<comments>https://www.housingwire.com/articles/mortgage-lo-residual-income-programs/#respond</comments>
+		<title>Seniors aren&#8217;t prepared for family shocks, including divorce and widowhood, that threaten retirement</title>
+		<link>https://www.housingwire.com/articles/older-adults-unprepared-family-risks-retirement-security/</link>
+					<comments>https://www.housingwire.com/articles/older-adults-unprepared-family-risks-retirement-security/#respond</comments>
 		
-		<dc:creator><![CDATA[Flávia Furlan Nunes]]></dc:creator>
-		<pubDate>Mon, 14 Dec 2026 20:53:58 +0000</pubDate>
-				<category><![CDATA[LendingLife]]></category>
-		<category><![CDATA[Mortgage]]></category>
-		<category><![CDATA[Origination]]></category>
-		<category><![CDATA[CrossCountry Mortgage]]></category>
+		<dc:creator><![CDATA[HousingWire Automation]]></dc:creator>
+		<pubDate>Tue, 15 Dec 2026 18:50:49 +0000</pubDate>
+				<category><![CDATA[Reverse]]></category>
+		<category><![CDATA[Center for Retirement Research]]></category>
+		<category><![CDATA[Financial Adviser]]></category>
 		<category><![CDATA[HWmember]]></category>
-		<category><![CDATA[Lenders]]></category>
-		<category><![CDATA[Loan Officer]]></category>
-		<category><![CDATA[NEXA Lending]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=614312</guid>
+		<category><![CDATA[Retirement]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=614434</guid>
 
-					<description><![CDATA[<p>Companies are linking LO comp to servicing income, loan performance and customer retention</p>]]></description>
+					<description><![CDATA[<p>Boston College study finds that households rarely have dedicated savings and often rely on debt or retirement withdrawals, raising long-term risks</p>]]></description>
 		
-					<wfw:commentRss>https://www.housingwire.com/articles/mortgage-lo-residual-income-programs/feed/</wfw:commentRss>
+					<wfw:commentRss>https://www.housingwire.com/articles/older-adults-unprepared-family-risks-retirement-security/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
-		<post-id xmlns="com-wordpress:feed-additions:1">614312</post-id>	</item>
+		<post-id xmlns="com-wordpress:feed-additions:1">614434</post-id>	</item>
+		<item>
+		<title>Mortgage rates slip below 7.5% as non-QM grows and banks get Basel III relief</title>
+		<link>https://www.housingwire.com/articles/mortgage-rates-non-qm-basel-iii/</link>
+					<comments>https://www.housingwire.com/articles/mortgage-rates-non-qm-basel-iii/#respond</comments>
+		
+		<dc:creator><![CDATA[Neil Pierson]]></dc:creator>
+		<pubDate>Tue, 15 Dec 2026 18:24:13 +0000</pubDate>
+				<category><![CDATA[LendingLife]]></category>
+		<category><![CDATA[Mortgage Rates]]></category>
+		<category><![CDATA[HWmember]]></category>
+		<category><![CDATA[Non-QM]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=614265</guid>
+
+					<description><![CDATA[<p>While applications stay stagnant, conforming rates eased slightly and bank regulations are set to change in 2028</p>]]></description>
+		
+					<wfw:commentRss>https://www.housingwire.com/articles/mortgage-rates-non-qm-basel-iii/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">614265</post-id>	</item>
+		<item>
+		<title>loanDepot promotes Marissa Moore to chief mortgage officer</title>
+		<link>https://www.housingwire.com/articles/loandepot-promotes-marissa-moore/</link>
+					<comments>https://www.housingwire.com/articles/loandepot-promotes-marissa-moore/#respond</comments>
+		
+		<dc:creator><![CDATA[HousingWire Automation]]></dc:creator>
+		<pubDate>Tue, 15 Dec 2026 18:03:30 +0000</pubDate>
+				<category><![CDATA[Mortgage]]></category>
+		<category><![CDATA[People Movers]]></category>
+		<category><![CDATA[HWmember]]></category>
+		<category><![CDATA[loanDepot]]></category>
+		<category><![CDATA[Team Leaders]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=614418</guid>
+
+					<description><![CDATA[<p>Founding employee will align product, strategy and operations with digital and innovation leaders</p>]]></description>
+		
+					<wfw:commentRss>https://www.housingwire.com/articles/loandepot-promotes-marissa-moore/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">614418</post-id>	</item>
 	</channel>
 </rss>

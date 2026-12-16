@@ -13,7 +13,7 @@
 	<atom:link href="https://propmodo.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://propmodo.com/</link>
 	<description>Decoding Real Estate</description>
-	<lastBuildDate>Tue, 15 Dec 2026 04:30:59 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 15 Dec 2026 23:35:18 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -29,6 +29,142 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Adopting AI Tool by Tool Is Not the Same as Becoming an AI Real Estate Company</title>
+		<link>https://propmodo.com/adopting-ai-tool-by-tool-is-not-the-same-as-becoming-an-ai-real-estate-company/</link>
+		
+		<dc:creator><![CDATA[Franco Faraudo]]></dc:creator>
+		<pubDate>Tue, 15 Dec 2026 23:35:16 +0000</pubDate>
+				<category><![CDATA[Technology]]></category>
+		<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[HqO]]></category>
+		<guid isPermaLink="false">https://propmodo.com/?p=182431</guid>
+
+					<description><![CDATA[<p>AI in commercial real estate demands more than new tools—it requires unified data, flatter teams, clear guardrails, and protected human judgment.</p>
+<p>The post <a href="https://propmodo.com/adopting-ai-tool-by-tool-is-not-the-same-as-becoming-an-ai-real-estate-company/">Adopting AI Tool by Tool Is Not the Same as Becoming an AI Real Estate Company</a> appeared first on <a href="https://propmodo.com">Propmodo</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph">Adoption numbers in commercial real estate look impressive until you ask what people are actually doing. Lease abstraction tools, document summarizers, marketing copy generators, and research assistants have all found their way into daily use, usually team by team and often without much coordination. The acquisitions group has its tools, asset management has others, and nobody has changed how the firm is put together. Buying software has never required reorganizing a company, and most firms are treating AI the same way.</p>
+
+
+
+<p class="wp-block-paragraph">Software companies have found that approach does not hold up for long. The vendors building products for real estate have been working through a harder version of the same question, since a tool that needs to reason across a whole business runs into whatever the business did to its own data twenty years ago. HqO rebuilt much of its platform around AI over the past year, and the first obstacle was not the model. It was the way the company had organized its own information.</p>
+
+
+
+<p class="wp-block-paragraph">&#8220;The way that we had built our architecture is that we would have a new repository for each new feature. That would help us isolate problems and help employees have areas of expertise,&#8221; said Chase Garbarino, co-founder of HqO. Separating code that way is conventional practice and it works well for human teams. Engineers develop deep knowledge of their own area, a bug stays contained within the service that caused it, and teams ship without waiting on each other. The arrangement assumes that no single person needs to understand everything, which is reasonable because no single person can.</p>
+
+
+
+<p class="wp-block-paragraph">That assumption breaks when the thing doing the work is a model that benefits from seeing all of it. An AI tool reasoning over a fragmented codebase has the same problem a new hire does, except it cannot walk down the hall to ask. Consolidating meant collapsing the separation that had made the system manageable, which was an uncomfortable thing to propose to a team that had spent years building it. HqO went from roughly 400 code repositories down to one, and from about 800 database tables down to 20.</p>
+
+
+
+<p class="wp-block-paragraph">Unifying everything turned out to change who in the company could do what. Engineers were no longer the only people who could safely touch the system, because the AI layer sitting on top of a single consolidated repository could handle requests from anyone who understood the business problem. &#8220;Decision making can be pushed to the edge, this creates more agency but needs to be kept in check with the right standards in place. We went from five levels of our organization to three,&#8221; Garbarino said. Management layers exist partly to route information and approve work, and both of those functions shrink when the person closest to a problem can act on it directly.</p>
+
+
+
+<p class="wp-block-paragraph">Removing those layers moves the work rather than eliminating it. The standards, guardrails, and review mechanisms that keep a distributed set of decisions from producing chaos have to be written, maintained, and adjusted as the system changes, and that becomes a substantial ongoing job rather than a one-time setup. A company that pushes authority outward without building that scaffolding has not flattened itself so much as removed its brakes.</p>
+
+
+
+<p class="wp-block-paragraph">Garbarino found that out by doing it wrong first. HqO scrapped its initial AI effort roughly 100 days in and started over. &#8220;It was magic for two weeks and then it went bonkers. We had to completely scrap months of effort and start over,&#8221; he said. Early results in this kind of work are genuinely impressive and genuinely misleading, since a system producing good output on a narrow set of cases gives very little information about what happens when it encounters the rest of them. The failure mode tends to be gradual, with small errors compounding until the output is confidently wrong in ways nobody notices for a while.</p>
+
+
+
+<p class="wp-block-paragraph">Having been through it changed how he hears his customers describe their own situation. &#8220;What we went through is very similar to what real estate organizations are going through now. They have to stop thinking about their business in smaller processes and teams and lump everything together into one large depository, which is both really hard and pretty frightening,&#8221; Garbarino said. A real estate firm&#8217;s information is scattered across property management systems, accounting platforms, broker spreadsheets, email threads, and the memories of people who have been there a long time. Pulling it into one place means deciding what is authoritative, which surfaces disagreements that the current arrangement lets everyone avoid.</p>
+
+
+
+<p class="wp-block-paragraph">Most firms do not get that far, because the step before consolidation defeats them. Writing down how the business actually works is harder in real estate than in industries where the work is already codified. &#8220;Before adopting new technology, companies benefit from taking time to review and document their existing processes and procedures. This can be especially challenging in real estate, where so much of a firm&#8217;s value lies in experience, relationships, and professional networks. These are strengths that are not always easy to capture or quantify,&#8221; said James Robert Scott, Director of Industry and Professional Programs at the MIT Center for Real Estate.</p>
+
+
+
+<p class="wp-block-paragraph">Those intangibles are not a problem to be solved so much as an asset to be protected. A broker who knows which landlord will actually close, a developer who has a working relationship with a planning department, and an asset manager who can tell when a tenant is about to leave are all holding knowledge that resists documentation by its nature. Firms that treat those capabilities as inefficiencies to be automated tend to lose them, and firms that recognize them as the part of the business a model cannot reproduce tend to organize around keeping them. Human judgment built on relationships is likely to be the most durable advantage a real estate company has over the next decade, which makes it worth naming and investing in rather than quietly devaluing.</p>
+
+
+
+<p class="wp-block-paragraph">Strategic originality is the other thing that does not arrive by default. Models are built to produce probable answers, and probable is not the same as good when a firm is trying to do something its competitors are not. &#8220;If you picture a bell curve, AI tends to offer ideas that fall within one standard deviation of the mean. The more we rely on it, the more it may lean toward the answers it expects we want to hear, which is not always the most effective approach,&#8221; Scott said. A firm running its strategy through the same tools as everyone else, trained on the same material, should expect to arrive at roughly the same conclusions.</p>
+
+
+
+<p class="wp-block-paragraph">Guarding against that requires a culture where someone is willing to say the plan is wrong, which is rarer than most organizations believe. Disagreeing with leadership carries real professional cost, and people read that cost accurately. &#8220;It is important to have the ability to question what the higher-ups are saying but it can more often than not not be in one&#8217;s best interest to do so. To combat this, the best teams will assign someone the role of the contrarian,&#8221; Scott said. Making dissent somebody&#8217;s assigned job removes the career risk from it, which is a structural fix for a problem that exhortations to speak up never solve.</p>
+
+
+
+<p class="wp-block-paragraph">What all of this adds up to is that AI is not really a procurement question. The firms getting value from it are changing where their data lives, who is allowed to make decisions, how many layers sit between a problem and a response, and what they consider worth protecting from automation. Those are org chart questions, and the firms that keep treating them as IT questions will keep wondering why their tools are not delivering what the vendors promised.</p>
+<p>The post <a href="https://propmodo.com/adopting-ai-tool-by-tool-is-not-the-same-as-becoming-an-ai-real-estate-company/">Adopting AI Tool by Tool Is Not the Same as Becoming an AI Real Estate Company</a> appeared first on <a href="https://propmodo.com">Propmodo</a>.</p>
+]]></content:encoded>
+					
+		
+		
+		<media:thumbnail url="https://propmodo.com/wp-content/uploads/2026/12/office-tower-energy.jpg" />	</item>
+		<item>
+		<title>Retail Landlords and Brokers Back a Bet on Store-Level Sales Data</title>
+		<link>https://propmodo.com/retail-landlords-and-brokers-back-a-bet-on-store-level-sales-data/</link>
+		
+		<dc:creator><![CDATA[Propmodo Team]]></dc:creator>
+		<pubDate>Tue, 15 Dec 2026 21:30:40 +0000</pubDate>
+				<category><![CDATA[Fast Take]]></category>
+		<guid isPermaLink="false">https://propmodo.com/?p=182429</guid>
+
+					<description><![CDATA[<p>CenterCheck raised $2 million from retail real estate investors and brokers to sell store-level sales data that landlords have long inferred from foot traffic.</p>
+<p>The post <a href="https://propmodo.com/retail-landlords-and-brokers-back-a-bet-on-store-level-sales-data/">Retail Landlords and Brokers Back a Bet on Store-Level Sales Data</a> appeared first on <a href="https://propmodo.com">Propmodo</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph">For years, retail landlords, brokers and lenders have leaned on foot traffic counts to guess how a store is performing, because actual sales figures mostly stay with the tenant. CenterCheck, a Los Angeles company that launched in 2025, is selling a more direct read. It draws on credit and debit card transactions from member banks and data partners and ties each purchase to the store where it happened. The company says it now covers more than 1 million stores and 2,700 brands.</p>
+
+
+
+<p class="wp-block-paragraph">On Tuesday CenterCheck announced a $2 million pre-seed round, its first outside capital, and the investor list reads a lot like its customer list. RE VC, Second Century Ventures, Drumbeat Ventures&#8217; Adam Burgoon and the National Association of Realtors&#8217; REACH program put money in alongside members of Crexi&#8217;s leadership team and Laura Millichap, who is joining the board. Sands Investment Group, Matthews and Arsenal Real Estate Advisors also invested, and all three already pay for the data. CenterCheck says it signed more than 150 customers before raising, among them Federal Realty, Acadia Realty Trust, JLL, Colliers, Cushman &amp; Wakefield and Bank of America.</p>
+
+
+
+<p class="wp-block-paragraph">The uses the company describes are the ones where a sales number changes the math: underwriting an acquisition, shaping tenant mix, pricing a lease, monitoring a loan and helping a retailer project sales at a center before it signs. CenterCheck is not writing off foot traffic, which it says still answers questions like when a restaurant is busiest, and the coverage and accuracy claims are the company&#8217;s own. The new money will go toward data science, engineering and a larger sales team. If the numbers hold up, owners who have had to take a tenant&#8217;s word on sales, or infer it from visits, get a third option, and tenants will be negotiating with landlords who can see something much closer to what they see.</p>
+
+
+<div class="external-article-link" style="margin-top: 32px; margin-bottom: 20px;"><div style="font-family: Verdana, Arial, sans-serif; font-size: 10px; color: #000; display: flex; align-items: center;"><img decoding="async" src="https://www.google.com/s2/favicons?domain=www.prnewswire.com&#038;sz=32" alt="Favicon" style="width: 16px; height: 16px; margin-right: 5px;">PR Newswire</div><div style="font-family: Verdana, Arial, sans-serif; font-size: 18px; color: #4271b8; font-weight: bold; margin-top: 5px;"><a href="https://www.prnewswire.com/news-releases/centercheck-raises-2-million-after-signing-150-customers-without-outside-funding-302967958.html" target="_blank" rel="noopener noreferrer" style="text-decoration: none; color: #4271b8; font-weight: bold;">CenterCheck Raises $2 Million After Signing 150+ Customers Without Outside Funding</a></div></div>
+<p>The post <a href="https://propmodo.com/retail-landlords-and-brokers-back-a-bet-on-store-level-sales-data/">Retail Landlords and Brokers Back a Bet on Store-Level Sales Data</a> appeared first on <a href="https://propmodo.com">Propmodo</a>.</p>
+]]></content:encoded>
+					
+		
+		
+		<media:thumbnail url="https://propmodo.com/wp-content/uploads/2026/03/fast-take-technology-data.jpg" />	</item>
+		<item>
+		<title>Borrowers Can&#8217;t Use City Hall to Shake Off Mortgage Debt, Court Rules</title>
+		<link>https://propmodo.com/borrowers-cant-use-city-hall-to-shake-off-mortgage-debt-court-rules/</link>
+		
+		<dc:creator><![CDATA[Propmodo Team]]></dc:creator>
+		<pubDate>Tue, 15 Dec 2026 20:15:25 +0000</pubDate>
+				<category><![CDATA[Fast Take]]></category>
+		<guid isPermaLink="false">https://propmodo.com/?p=182427</guid>
+
+					<description><![CDATA[<p>A New York judge blocked a town's eminent domain plan to take Eastview Mall from its lender, calling it a charade. The town says it isn't done yet.</p>
+<p>The post <a href="https://propmodo.com/borrowers-cant-use-city-hall-to-shake-off-mortgage-debt-court-rules/">Borrowers Can&#8217;t Use City Hall to Shake Off Mortgage Debt, Court Rules</a> appeared first on <a href="https://propmodo.com">Propmodo</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph">A New York Supreme Court judge blocked a plan by the town of Victor, New York, to use eminent domain to take Eastview Mall and hand it to an entity tied to the borrower. Judge Andrew Borrok granted the lender a preliminary injunction. He called the effort a &#8220;calculated brazen attempt&#8221; and a &#8220;charade.&#8221; The loan is held by Miami, Florida-based special servicer Rialto Capital Advisors. The town was not named in the order and says it is still exploring eminent domain, with a decision due around March.</p>
+
+
+
+<p class="wp-block-paragraph">Eastview Mall is an 811,000-square-foot property outside Rochester, New York. Wilmorite Management Group and the Wilmot family built it in 1971, and it reports 9.5 million visits a year. In 2011, the owner took out $210 million in refinancing when the property was valued at about $368 million, and the loan was securitized. Net operating income fell from more than $20 million in 2012 to $14.7 million in 2022, then recovered to $16.3 million in 2025. The loan&#8217;s maturity was extended to 2024 and again to 2026, and the servicer filed for foreclosure in September 2026 after the borrower failed to pay off the debt.</p>
+
+
+
+<p class="wp-block-paragraph">Borrower attorney Shawn Griffin created an LLC called Victor 2040 in August, one month before the maturity default. The Wilmot family loaned it money. The town&#8217;s agreement with the LLC said it was looking to &#8220;eliminate&#8221; the constraints of the existing lender structure. Town Supervisor Jack Marren could not say who controlled the entity, and a spokesperson for Victor 2040 denied any tie to the Wilmot family while saying Griffin owns it. Borrok found the LLC was an alter ego of the borrower. He wrote that if the scheme were allowed, borrowers could escape mortgage debts by convincing municipalities to take properties and transfer them back to borrower-affiliates &#8220;for pennies on the dollar.&#8221;</p>
+
+
+
+<p class="wp-block-paragraph">Rialto is the largest special servicer in the US by volume and has drawn criticism for its tactics. In counterclaims, the mall&#8217;s owner said Rialto collected about $10 million in modification and forbearance fees and default interest since 2022. The owner also said Rialto took months to approve leases, including for a Chick-fil-A and a hotel, and refused to release money for leasing costs, capital expenditures and tax allowances. Borrowers such as 400 Capital have sued the firm with similar claims. None of that stopped the injunction. Marren says the town&#8217;s goal is to preserve the mall&#8217;s viability and local ownership, and that proceeding costs taxpayers in Ontario County, New York, nothing.</p>
+
+
+<div class="external-article-link" style="margin-top: 32px; margin-bottom: 20px;"><div style="font-family: Verdana, Arial, sans-serif; font-size: 10px; color: #000; display: flex; align-items: center;"><img decoding="async" src="https://www.google.com/s2/favicons?domain=therealdeal.com&#038;sz=32" alt="Favicon" style="width: 16px; height: 16px; margin-right: 5px;">The Real Deal</div><div style="font-family: Verdana, Arial, sans-serif; font-size: 18px; color: #4271b8; font-weight: bold; margin-top: 5px;"><a href="https://therealdeal.com/new-york/tristate/2026/12/14/judge-blocks-victor-ny-eastview-mall-eminent-domain-plan/" target="_blank" rel="noopener noreferrer" style="text-decoration: none; color: #4271b8; font-weight: bold;">Judge Denies Eminent Domain “charade” in Eastview Mall Foreclosure</a></div></div>
+<p>The post <a href="https://propmodo.com/borrowers-cant-use-city-hall-to-shake-off-mortgage-debt-court-rules/">Borrowers Can&#8217;t Use City Hall to Shake Off Mortgage Debt, Court Rules</a> appeared first on <a href="https://propmodo.com">Propmodo</a>.</p>
+]]></content:encoded>
+					
+		
+		
+		<media:thumbnail url="https://propmodo.com/wp-content/uploads/2026/03/fast-take-debt-distress.jpg" />	</item>
+		<item>
 		<title>California Just Made Private Listings a Licensing Issue</title>
 		<link>https://propmodo.com/california-just-made-private-listings-a-licensing-issue/</link>
 		
@@ -44,7 +180,7 @@
 					<description><![CDATA[<p>Brokerage consolidation threatens the value of MLSs</p>
 <p>The post <a href="https://propmodo.com/california-just-made-private-listings-a-licensing-issue/">California Just Made Private Listings a Licensing Issue</a> appeared first on <a href="https://propmodo.com">Propmodo</a>.</p>
 ]]></description>
-										<content:encoded><![CDATA[<div class="live-card-outer wp-block-foxiz-elements-live"><div class="live-datetime meta-text"><span class="live-datetime-dot"></span><strong class="live-hdate meta-bold" data-timestamp= 1797308588>8 min ago</strong><span class="live-fdate">Dec. 14, 2026 8:23 pm</span></div><div class="live-card gb-wrap rb-text yes-shadow" style="--border-width: 0 0 0 0;--desktop-padding: 30px 30px 30px 30px ;--tablet-padding: 25px 25px 25px 25px ;--mobile-padding: 20px 20px 20px 20px ;">
+										<content:encoded><![CDATA[<div class="live-card-outer wp-block-foxiz-elements-live"><div class="live-datetime meta-text"><span class="live-datetime-dot"></span><strong class="live-hdate meta-bold" data-timestamp= 1797308588>19 hr 13 min ago</strong><span class="live-fdate">Dec. 14, 2026 8:23 pm</span></div><div class="live-card gb-wrap rb-text yes-shadow" style="--border-width: 0 0 0 0;--desktop-padding: 30px 30px 30px 30px ;--tablet-padding: 25px 25px 25px 25px ;--mobile-padding: 20px 20px 20px 20px ;">
 
 <hr class="wp-block-separator has-alpha-channel-opacity"/>
 
@@ -189,7 +325,7 @@
 			</div>
 					<div class="plf-box__sponsor">
 			<span class="plf-box__presented">Presented by</span>
-			<img loading="lazy" width="480" height="67" src="https://propmodo.com/wp-content/uploads/2026/12/Altrio_Logo_Navy_Dec2026-480x67.png" class="plf-logo" alt="Altrio" loading="lazy" decoding="async" sizes="auto, 140px" srcset="https://propmodo.com/wp-content/uploads/2026/12/Altrio_Logo_Navy_Dec2026-480x67.png 480w, https://propmodo.com/wp-content/uploads/2026/12/Altrio_Logo_Navy_Dec2026-300x42.png 300w, https://propmodo.com/wp-content/uploads/2026/12/Altrio_Logo_Navy_Dec2026.png 686w" />		</div>
+			<img width="480" height="67" src="https://propmodo.com/wp-content/uploads/2026/12/Altrio_Logo_Navy_Dec2026-480x67.png" class="plf-logo" alt="Altrio" loading="lazy" decoding="async" sizes="auto, 140px" srcset="https://propmodo.com/wp-content/uploads/2026/12/Altrio_Logo_Navy_Dec2026-480x67.png 480w, https://propmodo.com/wp-content/uploads/2026/12/Altrio_Logo_Navy_Dec2026-300x42.png 300w, https://propmodo.com/wp-content/uploads/2026/12/Altrio_Logo_Navy_Dec2026.png 686w" />		</div>
 				</header>
 				<div class="plf-card">
 			<div class="plf-card__content">
@@ -199,7 +335,7 @@
 			<span class="plf-cover__rule"></span>
 			<span class="plf-cover__title">Build with CRE AI experts, on decision-ready data.</span>
 							<span class="plf-cover__brand">
-					<img loading="lazy" width="480" height="67" src="https://propmodo.com/wp-content/uploads/2026/12/Altrio_Logo_Navy_Dec2026-480x67.png" class="plf-cover__logo" alt="" loading="lazy" decoding="async" sizes="auto, 100px" srcset="https://propmodo.com/wp-content/uploads/2026/12/Altrio_Logo_Navy_Dec2026-480x67.png 480w, https://propmodo.com/wp-content/uploads/2026/12/Altrio_Logo_Navy_Dec2026-300x42.png 300w, https://propmodo.com/wp-content/uploads/2026/12/Altrio_Logo_Navy_Dec2026.png 686w" />				</span>
+					<img width="480" height="67" src="https://propmodo.com/wp-content/uploads/2026/12/Altrio_Logo_Navy_Dec2026-480x67.png" class="plf-cover__logo" alt="" loading="lazy" decoding="async" sizes="auto, 100px" srcset="https://propmodo.com/wp-content/uploads/2026/12/Altrio_Logo_Navy_Dec2026-480x67.png 480w, https://propmodo.com/wp-content/uploads/2026/12/Altrio_Logo_Navy_Dec2026-300x42.png 300w, https://propmodo.com/wp-content/uploads/2026/12/Altrio_Logo_Navy_Dec2026.png 686w" />				</span>
 					</div>
 		<p class="plf-box__title" id="plf-182403-1-title" role="heading" aria-level="2">Build with CRE AI experts, on decision-ready data.</p>				</div>
 				<p class="plf-box__desc">Map your deal process with Altrio&#039;s team: how it runs today, and what to automate first. You leave with a ranked list.</p>							</div>
@@ -243,7 +379,7 @@
 			<span class="plf-cover__rule"></span>
 			<span class="plf-cover__title">Build with CRE AI experts, on decision-ready data.</span>
 							<span class="plf-cover__brand">
-					<img loading="lazy" width="480" height="67" src="https://propmodo.com/wp-content/uploads/2026/12/Altrio_Logo_Navy_Dec2026-480x67.png" class="plf-cover__logo" alt="" loading="lazy" decoding="async" sizes="auto, 100px" srcset="https://propmodo.com/wp-content/uploads/2026/12/Altrio_Logo_Navy_Dec2026-480x67.png 480w, https://propmodo.com/wp-content/uploads/2026/12/Altrio_Logo_Navy_Dec2026-300x42.png 300w, https://propmodo.com/wp-content/uploads/2026/12/Altrio_Logo_Navy_Dec2026.png 686w" />				</span>
+					<img width="480" height="67" src="https://propmodo.com/wp-content/uploads/2026/12/Altrio_Logo_Navy_Dec2026-480x67.png" class="plf-cover__logo" alt="" loading="lazy" decoding="async" sizes="auto, 100px" srcset="https://propmodo.com/wp-content/uploads/2026/12/Altrio_Logo_Navy_Dec2026-480x67.png 480w, https://propmodo.com/wp-content/uploads/2026/12/Altrio_Logo_Navy_Dec2026-300x42.png 300w, https://propmodo.com/wp-content/uploads/2026/12/Altrio_Logo_Navy_Dec2026.png 686w" />				</span>
 					</div>
 					<div class="plf-success__body">
 				<p class="plf-success__status">
@@ -273,7 +409,7 @@
 			</div>
 					<div class="plf-box__sponsor">
 			<span class="plf-box__presented">Presented by</span>
-			<img loading="lazy" width="385" height="120" src="https://propmodo.com/wp-content/uploads/2026/05/Calix-logo-color.png" class="plf-logo" alt="Calix" loading="lazy" decoding="async" sizes="auto, 140px" srcset="https://propmodo.com/wp-content/uploads/2026/05/Calix-logo-color.png 600w, https://propmodo.com/wp-content/uploads/2026/05/Calix-logo-color-300x94.png 300w" />		</div>
+			<img width="385" height="120" src="https://propmodo.com/wp-content/uploads/2026/05/Calix-logo-color.png" class="plf-logo" alt="Calix" loading="lazy" decoding="async" sizes="auto, 140px" srcset="https://propmodo.com/wp-content/uploads/2026/05/Calix-logo-color.png 600w, https://propmodo.com/wp-content/uploads/2026/05/Calix-logo-color-300x94.png 300w" />		</div>
 				</header>
 				<div class="plf-card">
 			<div class="plf-card__content">
@@ -283,7 +419,7 @@
 			<span class="plf-cover__rule"></span>
 			<span class="plf-cover__title">Turn Managed Wi-Fi Into a Competitive Advantage</span>
 							<span class="plf-cover__brand">
-					<img loading="lazy" width="385" height="120" src="https://propmodo.com/wp-content/uploads/2026/05/Calix-logo-color.png" class="plf-cover__logo" alt="" loading="lazy" decoding="async" sizes="auto, 100px" srcset="https://propmodo.com/wp-content/uploads/2026/05/Calix-logo-color.png 600w, https://propmodo.com/wp-content/uploads/2026/05/Calix-logo-color-300x94.png 300w" />				</span>
+					<img width="385" height="120" src="https://propmodo.com/wp-content/uploads/2026/05/Calix-logo-color.png" class="plf-cover__logo" alt="" loading="lazy" decoding="async" sizes="auto, 100px" srcset="https://propmodo.com/wp-content/uploads/2026/05/Calix-logo-color.png 600w, https://propmodo.com/wp-content/uploads/2026/05/Calix-logo-color-300x94.png 300w" />				</span>
 					</div>
 		<p class="plf-box__title" id="plf-182340-2-title" role="heading" aria-level="2">Turn Managed Wi-Fi Into a Competitive Advantage</p>				</div>
 				<p class="plf-box__desc">Discover how managed Wi-Fi can help attract and retain residents, simplify property operations, and support stronger NOI and long-term property value.</p>							</div>
@@ -327,7 +463,7 @@
 			<span class="plf-cover__rule"></span>
 			<span class="plf-cover__title">Turn Managed Wi-Fi Into a Competitive Advantage</span>
 							<span class="plf-cover__brand">
-					<img loading="lazy" width="385" height="120" src="https://propmodo.com/wp-content/uploads/2026/05/Calix-logo-color.png" class="plf-cover__logo" alt="" loading="lazy" decoding="async" sizes="auto, 100px" srcset="https://propmodo.com/wp-content/uploads/2026/05/Calix-logo-color.png 600w, https://propmodo.com/wp-content/uploads/2026/05/Calix-logo-color-300x94.png 300w" />				</span>
+					<img width="385" height="120" src="https://propmodo.com/wp-content/uploads/2026/05/Calix-logo-color.png" class="plf-cover__logo" alt="" loading="lazy" decoding="async" sizes="auto, 100px" srcset="https://propmodo.com/wp-content/uploads/2026/05/Calix-logo-color.png 600w, https://propmodo.com/wp-content/uploads/2026/05/Calix-logo-color-300x94.png 300w" />				</span>
 					</div>
 					<div class="plf-success__body">
 				<p class="plf-success__status">
@@ -357,7 +493,7 @@
 			</div>
 					<div class="plf-box__sponsor">
 			<span class="plf-box__presented">Presented by</span>
-			<img loading="lazy" width="480" height="92" src="https://propmodo.com/wp-content/uploads/2026/06/Allegion_logo_color.png" class="plf-logo" alt="Allegion" loading="lazy" decoding="async" sizes="auto, 140px" srcset="https://propmodo.com/wp-content/uploads/2026/06/Allegion_logo_color.png 600w, https://propmodo.com/wp-content/uploads/2026/06/Allegion_logo_color-300x58.png 300w" />		</div>
+			<img width="480" height="92" src="https://propmodo.com/wp-content/uploads/2026/06/Allegion_logo_color.png" class="plf-logo" alt="Allegion" loading="lazy" decoding="async" sizes="auto, 140px" srcset="https://propmodo.com/wp-content/uploads/2026/06/Allegion_logo_color.png 600w, https://propmodo.com/wp-content/uploads/2026/06/Allegion_logo_color-300x58.png 300w" />		</div>
 				</header>
 				<div class="plf-card">
 			<div class="plf-card__content">
@@ -367,7 +503,7 @@
 			<span class="plf-cover__rule"></span>
 			<span class="plf-cover__title">Campus-to-Community Student Living Design Guide</span>
 							<span class="plf-cover__brand">
-					<img loading="lazy" width="480" height="92" src="https://propmodo.com/wp-content/uploads/2026/06/Allegion_logo_color.png" class="plf-cover__logo" alt="" loading="lazy" decoding="async" sizes="auto, 100px" srcset="https://propmodo.com/wp-content/uploads/2026/06/Allegion_logo_color.png 600w, https://propmodo.com/wp-content/uploads/2026/06/Allegion_logo_color-300x58.png 300w" />				</span>
+					<img width="480" height="92" src="https://propmodo.com/wp-content/uploads/2026/06/Allegion_logo_color.png" class="plf-cover__logo" alt="" loading="lazy" decoding="async" sizes="auto, 100px" srcset="https://propmodo.com/wp-content/uploads/2026/06/Allegion_logo_color.png 600w, https://propmodo.com/wp-content/uploads/2026/06/Allegion_logo_color-300x58.png 300w" />				</span>
 					</div>
 		<p class="plf-box__title" id="plf-182277-3-title" role="heading" aria-level="2">Campus-to-Community Student Living Design Guide</p>				</div>
 				<p class="plf-box__desc">Download the guide that shows how a single, mobile first ecosystem can eliminate fragmentation, simplify chaotic turnover, and create a seamless experience from gate to unit. Built for student housing operators who want a proven path to modernization with predictable outcomes.</p>							</div>
@@ -411,7 +547,7 @@
 			<span class="plf-cover__rule"></span>
 			<span class="plf-cover__title">Campus-to-Community Student Living Design Guide</span>
 							<span class="plf-cover__brand">
-					<img loading="lazy" width="480" height="92" src="https://propmodo.com/wp-content/uploads/2026/06/Allegion_logo_color.png" class="plf-cover__logo" alt="" loading="lazy" decoding="async" sizes="auto, 100px" srcset="https://propmodo.com/wp-content/uploads/2026/06/Allegion_logo_color.png 600w, https://propmodo.com/wp-content/uploads/2026/06/Allegion_logo_color-300x58.png 300w" />				</span>
+					<img width="480" height="92" src="https://propmodo.com/wp-content/uploads/2026/06/Allegion_logo_color.png" class="plf-cover__logo" alt="" loading="lazy" decoding="async" sizes="auto, 100px" srcset="https://propmodo.com/wp-content/uploads/2026/06/Allegion_logo_color.png 600w, https://propmodo.com/wp-content/uploads/2026/06/Allegion_logo_color-300x58.png 300w" />				</span>
 					</div>
 					<div class="plf-success__body">
 				<p class="plf-success__status">
@@ -441,12 +577,12 @@
 			</div>
 					<div class="plf-box__sponsor">
 			<span class="plf-box__presented">Presented by</span>
-			<img loading="lazy" width="268" height="120" src="https://propmodo.com/wp-content/uploads/2024/08/JLL_logo_color.webp" class="plf-logo" alt="JLL" loading="lazy" decoding="async" sizes="auto, 140px" srcset="https://propmodo.com/wp-content/uploads/2024/08/JLL_logo_color.webp 400w, https://propmodo.com/wp-content/uploads/2024/08/JLL_logo_color-300x134.webp 300w" />		</div>
+			<img width="268" height="120" src="https://propmodo.com/wp-content/uploads/2024/08/JLL_logo_color.webp" class="plf-logo" alt="JLL" loading="lazy" decoding="async" sizes="auto, 140px" srcset="https://propmodo.com/wp-content/uploads/2024/08/JLL_logo_color.webp 400w, https://propmodo.com/wp-content/uploads/2024/08/JLL_logo_color-300x134.webp 300w" />		</div>
 				</header>
 				<div class="plf-card">
 			<div class="plf-card__content">
 				<div class="plf-card__lead">
-					<img loading="lazy" width="212" height="300" src="https://propmodo.com/wp-content/uploads/2026/11/Data-Platforms-Demystified-JLL-pdf-212x300.jpg" class="plf-cover plf-cover--card" alt="" loading="lazy" decoding="async" sizes="auto, 160px" /><p class="plf-box__title" id="plf-182021-4-title" role="heading" aria-level="2">Is your real estate data AI-ready?</p>				</div>
+					<img width="212" height="300" src="https://propmodo.com/wp-content/uploads/2026/11/Data-Platforms-Demystified-JLL-pdf-212x300.jpg" class="plf-cover plf-cover--card" alt="" loading="lazy" decoding="async" sizes="auto, 160px" /><p class="plf-box__title" id="plf-182021-4-title" role="heading" aria-level="2">Is your real estate data AI-ready?</p>				</div>
 				<p class="plf-box__desc">Get the roadmap for consolidating systems, improving data governance and transforming fragmented real estate data into actionable insights.</p>							</div>
 			<form class="plf-form" data-plf-form data-mode="standard" novalidate>
 				<p class="plf-form__heading">Turn scattered data into business intelligence</p>
@@ -483,7 +619,7 @@
 		</div>
 					</div>
 					<div class="plf-success" data-plf-success hidden tabindex="-1" aria-live="polite">
-			<img loading="lazy" width="212" height="300" src="https://propmodo.com/wp-content/uploads/2026/11/Data-Platforms-Demystified-JLL-pdf-212x300.jpg" class="plf-cover plf-cover--success" alt="" loading="lazy" decoding="async" sizes="auto, 160px" />			<div class="plf-success__body">
+			<img width="212" height="300" src="https://propmodo.com/wp-content/uploads/2026/11/Data-Platforms-Demystified-JLL-pdf-212x300.jpg" class="plf-cover plf-cover--success" alt="" loading="lazy" decoding="async" sizes="auto, 160px" />			<div class="plf-success__body">
 				<p class="plf-success__status">
 					<svg width="24" height="24" viewBox="0 0 28 28" aria-hidden="true" focusable="false"><circle cx="14" cy="14" r="14" fill="currentColor"/><path d="M8.5 14.3l3.6 3.6L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
 					<span data-plf-greeting>You&#039;re all set</span>
@@ -511,7 +647,7 @@
 			</div>
 					<div class="plf-box__sponsor">
 			<span class="plf-box__presented">Presented by</span>
-			<img loading="lazy" width="393" height="120" src="https://propmodo.com/wp-content/uploads/2026/08/cotality_logo.png" class="plf-logo" alt="" loading="lazy" decoding="async" sizes="auto, 140px" srcset="https://propmodo.com/wp-content/uploads/2026/08/cotality_logo.png 800w, https://propmodo.com/wp-content/uploads/2026/08/cotality_logo-300x92.png 300w, https://propmodo.com/wp-content/uploads/2026/08/cotality_logo-768x234.png 768w" />		</div>
+			<img width="393" height="120" src="https://propmodo.com/wp-content/uploads/2026/08/cotality_logo.png" class="plf-logo" alt="" loading="lazy" decoding="async" sizes="auto, 140px" srcset="https://propmodo.com/wp-content/uploads/2026/08/cotality_logo.png 800w, https://propmodo.com/wp-content/uploads/2026/08/cotality_logo-300x92.png 300w, https://propmodo.com/wp-content/uploads/2026/08/cotality_logo-768x234.png 768w" />		</div>
 				</header>
 				<div class="plf-card">
 			<div class="plf-card__content">
@@ -521,7 +657,7 @@
 			<span class="plf-cover__rule"></span>
 			<span class="plf-cover__title">Master Commercial Property Tax Automation with Cotality<img src="https://s.w.org/images/core/emoji/17.0.2/72x72/2122.png" alt="™" class="wp-smiley" style="height: 1em; max-height: 1em;" /></span>
 							<span class="plf-cover__brand">
-					<img loading="lazy" width="393" height="120" src="https://propmodo.com/wp-content/uploads/2026/08/cotality_logo.png" class="plf-cover__logo" alt="" loading="lazy" decoding="async" sizes="auto, 100px" srcset="https://propmodo.com/wp-content/uploads/2026/08/cotality_logo.png 800w, https://propmodo.com/wp-content/uploads/2026/08/cotality_logo-300x92.png 300w, https://propmodo.com/wp-content/uploads/2026/08/cotality_logo-768x234.png 768w" />				</span>
+					<img width="393" height="120" src="https://propmodo.com/wp-content/uploads/2026/08/cotality_logo.png" class="plf-cover__logo" alt="" loading="lazy" decoding="async" sizes="auto, 100px" srcset="https://propmodo.com/wp-content/uploads/2026/08/cotality_logo.png 800w, https://propmodo.com/wp-content/uploads/2026/08/cotality_logo-300x92.png 300w, https://propmodo.com/wp-content/uploads/2026/08/cotality_logo-768x234.png 768w" />				</span>
 					</div>
 		<p class="plf-box__title" id="plf-182010-5-title" role="heading" aria-level="2">Master Commercial Property Tax Automation with Cotality<img src="https://s.w.org/images/core/emoji/17.0.2/72x72/2122.png" alt="™" class="wp-smiley" style="height: 1em; max-height: 1em;" /></p>				</div>
 				<p class="plf-box__desc">See Cotality’s Commercial Tax Portal dynamic dashboard, which features near real-time refund status, automated calls to action, and streamlined user management.</p>							</div>
@@ -565,7 +701,7 @@
 			<span class="plf-cover__rule"></span>
 			<span class="plf-cover__title">Master Commercial Property Tax Automation with Cotality<img src="https://s.w.org/images/core/emoji/17.0.2/72x72/2122.png" alt="™" class="wp-smiley" style="height: 1em; max-height: 1em;" /></span>
 							<span class="plf-cover__brand">
-					<img loading="lazy" width="393" height="120" src="https://propmodo.com/wp-content/uploads/2026/08/cotality_logo.png" class="plf-cover__logo" alt="" loading="lazy" decoding="async" sizes="auto, 100px" srcset="https://propmodo.com/wp-content/uploads/2026/08/cotality_logo.png 800w, https://propmodo.com/wp-content/uploads/2026/08/cotality_logo-300x92.png 300w, https://propmodo.com/wp-content/uploads/2026/08/cotality_logo-768x234.png 768w" />				</span>
+					<img width="393" height="120" src="https://propmodo.com/wp-content/uploads/2026/08/cotality_logo.png" class="plf-cover__logo" alt="" loading="lazy" decoding="async" sizes="auto, 100px" srcset="https://propmodo.com/wp-content/uploads/2026/08/cotality_logo.png 800w, https://propmodo.com/wp-content/uploads/2026/08/cotality_logo-300x92.png 300w, https://propmodo.com/wp-content/uploads/2026/08/cotality_logo-768x234.png 768w" />				</span>
 					</div>
 					<div class="plf-success__body">
 				<p class="plf-success__status">
@@ -594,7 +730,7 @@
 			</div>
 					<div class="plf-box__sponsor">
 			<span class="plf-box__presented">Presented by</span>
-			<img loading="lazy" width="400" height="110" src="https://propmodo.com/wp-content/uploads/2024/06/SWTCH-logo.png" class="plf-logo" alt="" loading="lazy" decoding="async" sizes="auto, 140px" srcset="https://propmodo.com/wp-content/uploads/2024/06/SWTCH-logo.png 400w, https://propmodo.com/wp-content/uploads/2024/06/SWTCH-logo-300x83.png 300w" />		</div>
+			<img width="400" height="110" src="https://propmodo.com/wp-content/uploads/2024/06/SWTCH-logo.png" class="plf-logo" alt="" loading="lazy" decoding="async" sizes="auto, 140px" srcset="https://propmodo.com/wp-content/uploads/2024/06/SWTCH-logo.png 400w, https://propmodo.com/wp-content/uploads/2024/06/SWTCH-logo-300x83.png 300w" />		</div>
 				</header>
 		<p class="plf-box__title" id="plf-181829-6-title" role="heading" aria-level="2">Grow your parking revenue with EV charging</p><p class="plf-box__desc">Learn how to use EV charging to attract new drivers, earn recurring revenue, and see a real return on your investment.</p>		<form class="plf-form" data-plf-form data-mode="two_step" novalidate>
 			<div class="plf-fields plf-fields--email plf-step" data-step="1">		<div class="plf-field plf-field--email">
@@ -637,7 +773,7 @@
 			<span class="plf-cover__rule"></span>
 			<span class="plf-cover__title">Grow your parking revenue with EV charging</span>
 							<span class="plf-cover__brand">
-					<img loading="lazy" width="400" height="110" src="https://propmodo.com/wp-content/uploads/2024/06/SWTCH-logo-black.png" class="plf-cover__logo" alt="" loading="lazy" decoding="async" sizes="auto, 100px" srcset="https://propmodo.com/wp-content/uploads/2024/06/SWTCH-logo-black.png 400w, https://propmodo.com/wp-content/uploads/2024/06/SWTCH-logo-black-300x83.png 300w" />				</span>
+					<img width="400" height="110" src="https://propmodo.com/wp-content/uploads/2024/06/SWTCH-logo-black.png" class="plf-cover__logo" alt="" loading="lazy" decoding="async" sizes="auto, 100px" srcset="https://propmodo.com/wp-content/uploads/2024/06/SWTCH-logo-black.png 400w, https://propmodo.com/wp-content/uploads/2024/06/SWTCH-logo-black-300x83.png 300w" />				</span>
 					</div>
 					<div class="plf-success__body">
 				<p class="plf-success__status">
@@ -667,12 +803,12 @@
 			</div>
 					<div class="plf-box__sponsor">
 			<span class="plf-box__presented">Presented by</span>
-			<img loading="lazy" width="369" height="120" src="https://propmodo.com/wp-content/uploads/2026/08/REL_logo_off-black.png" class="plf-logo" alt="" loading="lazy" decoding="async" sizes="auto, 140px" srcset="https://propmodo.com/wp-content/uploads/2026/08/REL_logo_off-black.png 800w, https://propmodo.com/wp-content/uploads/2026/08/REL_logo_off-black-300x98.png 300w, https://propmodo.com/wp-content/uploads/2026/08/REL_logo_off-black-768x250.png 768w" />		</div>
+			<img width="369" height="120" src="https://propmodo.com/wp-content/uploads/2026/08/REL_logo_off-black.png" class="plf-logo" alt="" loading="lazy" decoding="async" sizes="auto, 140px" srcset="https://propmodo.com/wp-content/uploads/2026/08/REL_logo_off-black.png 800w, https://propmodo.com/wp-content/uploads/2026/08/REL_logo_off-black-300x98.png 300w, https://propmodo.com/wp-content/uploads/2026/08/REL_logo_off-black-768x250.png 768w" />		</div>
 				</header>
 				<div class="plf-card">
 			<div class="plf-card__content">
 				<div class="plf-card__lead">
-					<img loading="lazy" width="212" height="300" src="https://propmodo.com/wp-content/uploads/2026/09/Re-Leased_State_of_AI_in_CRE_Whitepaper_2026-pdf-212x300.jpg" class="plf-cover plf-cover--card" alt="" loading="lazy" decoding="async" sizes="auto, 160px" /><p class="plf-box__title" id="plf-181629-7-title" role="heading" aria-level="2">Level Up: The State of AI in Commercial Property Management</p>				</div>
+					<img width="212" height="300" src="https://propmodo.com/wp-content/uploads/2026/09/Re-Leased_State_of_AI_in_CRE_Whitepaper_2026-pdf-212x300.jpg" class="plf-cover plf-cover--card" alt="" loading="lazy" decoding="async" sizes="auto, 160px" /><p class="plf-box__title" id="plf-181629-7-title" role="heading" aria-level="2">Level Up: The State of AI in Commercial Property Management</p>				</div>
 				<p class="plf-box__desc">A candid look at what&#039;s moving the dial, with a 12-to-18-month roadmap to move from pilot to embedded and reliable.</p>							</div>
 			<form class="plf-form" data-plf-form data-mode="standard" novalidate>
 				<p class="plf-form__heading">Get the free guide</p>
@@ -709,7 +845,7 @@
 		</div>
 					</div>
 					<div class="plf-success" data-plf-success hidden tabindex="-1" aria-live="polite">
-			<img loading="lazy" width="212" height="300" src="https://propmodo.com/wp-content/uploads/2026/09/Re-Leased_State_of_AI_in_CRE_Whitepaper_2026-pdf-212x300.jpg" class="plf-cover plf-cover--success" alt="" loading="lazy" decoding="async" sizes="auto, 160px" />			<div class="plf-success__body">
+			<img width="212" height="300" src="https://propmodo.com/wp-content/uploads/2026/09/Re-Leased_State_of_AI_in_CRE_Whitepaper_2026-pdf-212x300.jpg" class="plf-cover plf-cover--success" alt="" loading="lazy" decoding="async" sizes="auto, 160px" />			<div class="plf-success__body">
 				<p class="plf-success__status">
 					<svg width="24" height="24" viewBox="0 0 28 28" aria-hidden="true" focusable="false"><circle cx="14" cy="14" r="14" fill="currentColor"/><path d="M8.5 14.3l3.6 3.6L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
 					<span data-plf-greeting>You&#039;re all set</span>
@@ -737,12 +873,12 @@
 			</div>
 					<div class="plf-box__sponsor">
 			<span class="plf-box__presented">Presented by</span>
-			<img loading="lazy" width="369" height="120" src="https://propmodo.com/wp-content/uploads/2026/08/REL_logo_off-black.png" class="plf-logo" alt="" loading="lazy" decoding="async" sizes="auto, 140px" srcset="https://propmodo.com/wp-content/uploads/2026/08/REL_logo_off-black.png 800w, https://propmodo.com/wp-content/uploads/2026/08/REL_logo_off-black-300x98.png 300w, https://propmodo.com/wp-content/uploads/2026/08/REL_logo_off-black-768x250.png 768w" />		</div>
+			<img width="369" height="120" src="https://propmodo.com/wp-content/uploads/2026/08/REL_logo_off-black.png" class="plf-logo" alt="" loading="lazy" decoding="async" sizes="auto, 140px" srcset="https://propmodo.com/wp-content/uploads/2026/08/REL_logo_off-black.png 800w, https://propmodo.com/wp-content/uploads/2026/08/REL_logo_off-black-300x98.png 300w, https://propmodo.com/wp-content/uploads/2026/08/REL_logo_off-black-768x250.png 768w" />		</div>
 				</header>
 				<div class="plf-card">
 			<div class="plf-card__content">
 				<div class="plf-card__lead">
-					<img loading="lazy" width="212" height="300" src="https://propmodo.com/wp-content/uploads/2026/09/Re-Leased_State_of_AI_in_CRE_Whitepaper_2026-pdf-212x300.jpg" class="plf-cover plf-cover--card" alt="" loading="lazy" decoding="async" sizes="auto, 160px" /><p class="plf-box__title" id="plf-181624-8-title" role="heading" aria-level="2">Level Up: The State of AI in Commercial Property Management</p>				</div>
+					<img width="212" height="300" src="https://propmodo.com/wp-content/uploads/2026/09/Re-Leased_State_of_AI_in_CRE_Whitepaper_2026-pdf-212x300.jpg" class="plf-cover plf-cover--card" alt="" loading="lazy" decoding="async" sizes="auto, 160px" /><p class="plf-box__title" id="plf-181624-8-title" role="heading" aria-level="2">Level Up: The State of AI in Commercial Property Management</p>				</div>
 				<p class="plf-box__desc">A candid look at what&#039;s moving the dial, with a 12-to-18-month roadmap to move from pilot to embedded and reliable.</p>							</div>
 			<form class="plf-form" data-plf-form data-mode="standard" novalidate>
 				<p class="plf-form__heading">Get the free guide</p>
@@ -779,7 +915,7 @@
 		</div>
 					</div>
 					<div class="plf-success" data-plf-success hidden tabindex="-1" aria-live="polite">
-			<img loading="lazy" width="212" height="300" src="https://propmodo.com/wp-content/uploads/2026/09/Re-Leased_State_of_AI_in_CRE_Whitepaper_2026-pdf-212x300.jpg" class="plf-cover plf-cover--success" alt="" loading="lazy" decoding="async" sizes="auto, 160px" />			<div class="plf-success__body">
+			<img width="212" height="300" src="https://propmodo.com/wp-content/uploads/2026/09/Re-Leased_State_of_AI_in_CRE_Whitepaper_2026-pdf-212x300.jpg" class="plf-cover plf-cover--success" alt="" loading="lazy" decoding="async" sizes="auto, 160px" />			<div class="plf-success__body">
 				<p class="plf-success__status">
 					<svg width="24" height="24" viewBox="0 0 28 28" aria-hidden="true" focusable="false"><circle cx="14" cy="14" r="14" fill="currentColor"/><path d="M8.5 14.3l3.6 3.6L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
 					<span data-plf-greeting>You&#039;re all set</span>
@@ -807,12 +943,12 @@
 			</div>
 					<div class="plf-box__sponsor">
 			<span class="plf-box__presented">Presented by</span>
-			<img loading="lazy" width="327" height="85" src="https://propmodo.com/wp-content/uploads/2026/09/0_green.street.logo_PRIMARY-Color.svg" class="plf-logo" alt="" loading="lazy" decoding="async" sizes="auto, 140px" />		</div>
+			<img width="327" height="85" src="https://propmodo.com/wp-content/uploads/2026/09/0_green.street.logo_PRIMARY-Color.svg" class="plf-logo" alt="" loading="lazy" decoding="async" sizes="auto, 140px" />		</div>
 				</header>
 				<div class="plf-card">
 			<div class="plf-card__content">
 				<div class="plf-card__lead">
-					<img loading="lazy" width="232" height="300" src="https://propmodo.com/wp-content/uploads/2026/09/Green-Street-MCP-Server-AVM-Use-Case-pdf-232x300.jpg" class="plf-cover plf-cover--card" alt="" loading="lazy" decoding="async" sizes="auto, 160px" /><p class="plf-box__title" id="plf-181557-9-title" role="heading" aria-level="2">Value Beyond the Comps, Backed by Real Research</p>				</div>
+					<img width="232" height="300" src="https://propmodo.com/wp-content/uploads/2026/09/Green-Street-MCP-Server-AVM-Use-Case-pdf-232x300.jpg" class="plf-cover plf-cover--card" alt="" loading="lazy" decoding="async" sizes="auto, 160px" /><p class="plf-box__title" id="plf-181557-9-title" role="heading" aria-level="2">Value Beyond the Comps, Backed by Real Research</p>				</div>
 				<p class="plf-box__desc">Download the use case to see how AI pairs AVM data with 150K+ articles and 25K+ research reports for a valuation that holds up.</p>							</div>
 			<form class="plf-form" data-plf-form data-mode="standard" novalidate>
 				<p class="plf-form__heading">No Exports, No Analyst Hours, No Delay</p>
@@ -849,7 +985,7 @@
 		</div>
 					</div>
 					<div class="plf-success" data-plf-success hidden tabindex="-1" aria-live="polite">
-			<img loading="lazy" width="232" height="300" src="https://propmodo.com/wp-content/uploads/2026/09/Green-Street-MCP-Server-AVM-Use-Case-pdf-232x300.jpg" class="plf-cover plf-cover--success" alt="" loading="lazy" decoding="async" sizes="auto, 160px" />			<div class="plf-success__body">
+			<img width="232" height="300" src="https://propmodo.com/wp-content/uploads/2026/09/Green-Street-MCP-Server-AVM-Use-Case-pdf-232x300.jpg" class="plf-cover plf-cover--success" alt="" loading="lazy" decoding="async" sizes="auto, 160px" />			<div class="plf-success__body">
 				<p class="plf-success__status">
 					<svg width="24" height="24" viewBox="0 0 28 28" aria-hidden="true" focusable="false"><circle cx="14" cy="14" r="14" fill="currentColor"/><path d="M8.5 14.3l3.6 3.6L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
 					<span data-plf-greeting>You&#039;re all set</span>
@@ -1035,172 +1171,5 @@
 		
 		
 		<media:thumbnail url="https://propmodo.com/wp-content/uploads/2026/03/fast-take-construction-development.jpg" />	</item>
-		<item>
-		<title>Access Control Should Connect Residents to Their Property, Not Separate Them</title>
-		<link>https://propmodo.com/access-control-should-connect-residents-to-their-property-not-separate-them/</link>
-		
-		<dc:creator><![CDATA[Sandy Jack]]></dc:creator>
-		<pubDate>Fri, 11 Dec 2026 01:38:33 +0000</pubDate>
-				<category><![CDATA[Perspectives]]></category>
-		<category><![CDATA[Smart Buildings]]></category>
-		<category><![CDATA[Access Control]]></category>
-		<category><![CDATA[Kastle Systems]]></category>
-		<category><![CDATA[Motorola]]></category>
-		<category><![CDATA[Openpath]]></category>
-		<guid isPermaLink="false">https://propmodo.com/?p=182388</guid>
-
-					<description><![CDATA[<p>Connected access control helps multifamily properties improve security, simplify operations and create seamless smart building experiences.</p>
-<p>The post <a href="https://propmodo.com/access-control-should-connect-residents-to-their-property-not-separate-them/">Access Control Should Connect Residents to Their Property, Not Separate Them</a> appeared first on <a href="https://propmodo.com">Propmodo</a>.</p>
-]]></description>
-										<content:encoded><![CDATA[
-<p class="wp-block-paragraph">It’s 6:17 p.m. on a Tuesday. A resident pulls into the garage, which opens automatically using their mobile credential. They take the elevator to their floor and unlock their apartment with the same phone.</p>
-
-
-
-<p class="wp-block-paragraph">Earlier that day, their dog walker had let themselves in with a separate, time-limited mobile credential. It opened only the doors the walker needed, and only during the walk.</p>
-
-
-
-<p class="wp-block-paragraph">The residents never had to think about which system controls the garage, the package room, the elevator or their apartment. One credential got them everywhere they needed to go. For them, it simply works. Visitors and service providers get the same ease with more limits: access only to the spaces they need, for only as long as they need it.</p>
-
-
-
-<p class="wp-block-paragraph">That is what a connected property should feel like: simple for the people using it, while access and permission are managed intelligently behind the scenes.</p>
-
-
-
-<p class="wp-block-paragraph">When access systems are disconnected, property teams end up with extra work. Take a move-out: rekeying locks and making sure the former resident can no longer get in takes time and resources. With digital access, the team can revoke and reissue credentials remotely in minutes.</p>
-
-
-
-<p class="wp-block-paragraph">Prospective residents benefit too. Self-guided tours let them see the property on their own schedule instead of during office leasing hours.</p>
-
-
-
-<p class="wp-block-paragraph">Every entry is also recorded, so the team can see who came in, when, and where they went. That strengthens security and gives operators useful insight.</p>
-
-
-
-<h2 id="h-centralization-should-simplify-not-complicate" class="wp-block-heading">Centralization should simplify, not complicate</h2>
-
-
-
-<p class="wp-block-paragraph">Access control shouldn’t be one more system to manage. With a centralized platform, an owner of five buildings can have one team oversee and manage access across every property remotely.</p>
-
-
-
-<p class="wp-block-paragraph">But a smart building is more than a collection of smart products. Operators should be asking: How does access control interact with connectivity? Can it work with the elevator? Can it work with energy management? Can it work with lighting or other systems?</p>
-
-
-
-<p class="wp-block-paragraph">Energy management shows why this matters. If access data shows a resident has been away for a week, an integrated system could flag the empty apartment during a flash freeze and alert the team before pipes burst.</p>
-
-
-
-<p class="wp-block-paragraph">The value comes from these systems being able to work together, rather than each operating in isolation.</p>
-
-
-
-<p class="wp-block-paragraph">Not every residential property is new, and technology moves fast enough that a building from 2015 can already feel dated.</p>
-
-
-
-<p class="wp-block-paragraph">If a prospective resident can’t easily get in because there’s no intercom, or the building lacks the technology they expect, they may lose interest before they see an apartment. That’s why retrofit-friendly access control matters.</p>
-
-
-
-<p class="wp-block-paragraph">Owners don’t have to remodel or replace hard surfaces to make a meaningful upgrade. Access control is a practical way to improve security and the resident experience at an existing property. Owners can also modernize in stages, adding new capabilities over time without having to start over.</p>
-
-
-
-<h2 id="h-from-smart-access-to-smart-buildings" class="wp-block-heading">From smart access to smart buildings</h2>
-
-
-
-<p class="wp-block-paragraph">It doesn’t make sense for a property team to manage access, energy, connectivity and other building systems separately when they all affect the same property. The more these systems work together, the less time staff spend switching between platforms and working out where an issue started.</p>
-
-
-
-<p class="wp-block-paragraph">The same applies to access records and alerts. If a door has a problem, a credential stops working or something else needs attention, the team should be able to see what happened and fix it without digging through multiple systems.</p>
-
-
-
-<p class="wp-block-paragraph">This shift has made access part of how a property runs day to day, not just another resident feature.</p>
-
-
-
-<p class="wp-block-paragraph">But access is only one part of the opportunity. A smart building isn’t defined by how much technology it has, but by how well that technology works together. For property owners, that means treating access, connectivity, energy management and other critical building technologies as one connected system rather than as separate tools.</p>
-
-
-
-<p class="wp-block-paragraph">Taking this approach means making better use of the technology in place, so buildings can run more smoothly for both residents and employees.</p>
-<p>The post <a href="https://propmodo.com/access-control-should-connect-residents-to-their-property-not-separate-them/">Access Control Should Connect Residents to Their Property, Not Separate Them</a> appeared first on <a href="https://propmodo.com">Propmodo</a>.</p>
-]]></content:encoded>
-					
-		
-		
-		<media:thumbnail url="https://propmodo.com/wp-content/uploads/2026/12/access-control.jpg" />	</item>
-		<item>
-		<title>Higher Bank Taxes Haven&#8217;t Stopped Big Finance From Betting on Canary Wharf</title>
-		<link>https://propmodo.com/higher-bank-taxes-havent-stopped-big-finance-from-betting-on-canary-wharf/</link>
-		
-		<dc:creator><![CDATA[Propmodo Team]]></dc:creator>
-		<pubDate>Fri, 11 Dec 2026 01:03:00 +0000</pubDate>
-				<category><![CDATA[Fast Take]]></category>
-		<guid isPermaLink="false">https://propmodo.com/?p=182393</guid>
-
-					<description><![CDATA[<p>JPMorgan is moving ahead with a pyramid-like glass tower in Canary Wharf, even as the UK doubles its bank surcharge. See what the filings reveal.</p>
-<p>The post <a href="https://propmodo.com/higher-bank-taxes-havent-stopped-big-finance-from-betting-on-canary-wharf/">Higher Bank Taxes Haven&#8217;t Stopped Big Finance From Betting on Canary Wharf</a> appeared first on <a href="https://propmodo.com">Propmodo</a>.</p>
-]]></description>
-										<content:encoded><![CDATA[
-<p class="wp-block-paragraph">JPMorgan Chase is planning a roughly pyramid-shaped glass tower for its new London headquarters in Canary Wharf. Pre-application submissions shared with local planning authorities and project partners show the design. Foster + Partners is the architect. Canary Wharf Group will co-develop the property. The Financial Times reported the design plans earlier.</p>
-
-
-
-<p class="wp-block-paragraph">JPMorgan unveiled the project in late 2025 and said construction would take about six years. Foster + Partners also designed the bank&#8217;s Manhattan headquarters, which opened more than a year ago. The building would hold as many as 12,000 people and serve as JPMorgan&#8217;s largest base for Europe, the Middle East and Africa. The bank expects the project to add £9.9 billion ($12.9 billion) to the local economy, including 7,800 jobs across construction and other industries.</p>
-
-
-
-<p class="wp-block-paragraph">The submissions come after the UK government raised its surcharge on banks to 6% from 3%. The increase was announced in October, starts next month and runs through March 2028. Chief Executive Officer Jamie Dimon had opposed such a levy in the months before, warning that these measures often drive jobs and capital away. At the unveiling, he called the tower a lasting commitment to London and the UK. He also said the government&#8217;s priority of economic growth was a critical factor in the decision. The filings show the bank is moving the project forward despite the tax increase.</p>
-
-
-<div class="external-article-link" style="margin-top: 32px; margin-bottom: 20px;"><div style="font-family: Verdana, Arial, sans-serif; font-size: 10px; color: #000; display: flex; align-items: center;"><img decoding="async" src="https://www.google.com/s2/favicons?domain=www.bloomberg.com&#038;sz=32" alt="Favicon" style="width: 16px; height: 16px; margin-right: 5px;">Bloomberg</div><div style="font-family: Verdana, Arial, sans-serif; font-size: 18px; color: #4271b8; font-weight: bold; margin-top: 5px;"><a href="https://www.bloomberg.com/news/articles/2026-12-10/jpmorgan-planning-pyramid-like-glass-tower-for-new-london-office" target="_blank" rel="noopener noreferrer" style="text-decoration: none; color: #4271b8; font-weight: bold;">JPMorgan Planning Pyramid-Like Glass Tower for New London Office</a></div></div>
-<p>The post <a href="https://propmodo.com/higher-bank-taxes-havent-stopped-big-finance-from-betting-on-canary-wharf/">Higher Bank Taxes Haven&#8217;t Stopped Big Finance From Betting on Canary Wharf</a> appeared first on <a href="https://propmodo.com">Propmodo</a>.</p>
-]]></content:encoded>
-					
-		
-		
-		<media:thumbnail url="https://propmodo.com/wp-content/uploads/2026/03/fast-take-office-workplace.jpg" />	</item>
-		<item>
-		<title>Buyers Want Assumable Loans, and Listing Data Is Failing to Show Them</title>
-		<link>https://propmodo.com/buyers-want-assumable-loans-and-listing-data-is-failing-to-show-them/</link>
-		
-		<dc:creator><![CDATA[Propmodo Team]]></dc:creator>
-		<pubDate>Thu, 10 Dec 2026 23:51:03 +0000</pubDate>
-				<category><![CDATA[Fast Take]]></category>
-		<guid isPermaLink="false">https://propmodo.com/?p=182390</guid>
-
-					<description><![CDATA[<p>Zillow's 2026 search data shows buyers chasing assumable loans, ADUs and owner financing as 7% rates bite, yet most assumable listings never mention the loan.</p>
-<p>The post <a href="https://propmodo.com/buyers-want-assumable-loans-and-listing-data-is-failing-to-show-them/">Buyers Want Assumable Loans, and Listing Data Is Failing to Show Them</a> appeared first on <a href="https://propmodo.com">Propmodo</a>.</p>
-]]></description>
-										<content:encoded><![CDATA[
-<p class="wp-block-paragraph">Zillow&#8217;s 2026 Zeitgeist report found that searches for &#8220;assumable&#8221; climbed from outside the top 40 national home search terms into the top five. Buyers spent the year facing climbing prices and 7% mortgage rates. Other terms rose too: &#8220;ADU&#8221; moved into the top 12, and &#8220;guesthouse&#8221; landed in the top 20. &#8220;Mother-in-law suite&#8221; and &#8220;multigenerational&#8221; also gained ground in the rankings. &#8220;When the math gets harder, Americans don&#8217;t give up on home,&#8221; said Amanda Pendleton, Zillow&#8217;s home trends expert. &#8220;They get practical, and they work together.&#8221;</p>
-
-
-
-<p class="wp-block-paragraph">An assumable mortgage lets a buyer take over a seller&#8217;s existing loan amount and rate. Search interest does not mean supply, though. Andy Taylor, founder and CEO of assumable loan software company RetroRate, said &#8220;assumable&#8221; ranked high in searches in states like Mississippi, Texas and Florida. Keyword searches only find homes where the listing agent put the detail in the description, he said, and most agents don&#8217;t know their seller&#8217;s loan is assumable. RetroRate audited key markets in peak buying season and found that 92% of assumable listings never mentioned the loan in public remarks.</p>
-
-
-
-<p class="wp-block-paragraph">RetroRate&#8217;s Assumable Atlas tracks assumable FHA and VA loans by market. Texas has the most, at about 1.1 million with an average rate of 4.82%. Florida has about 947,000 averaging 4.84%. Mississippi, where &#8220;assumable&#8221; was the second most-searched term, has just 60,000 averaging 4.87%. Those rates sit well below the 7% buyers faced on new loans. Searches for &#8220;owner financing,&#8221; &#8220;lease purchase,&#8221; &#8220;short-sale&#8221; and &#8220;fixer-upper&#8221; also grew. &#8220;That so many shoppers went looking for these deals this year says a lot about how tight affordability has gotten,&#8221; said Zillow Chief Economist Mischa Fisher.</p>
-
-
-<div class="external-article-link" style="margin-top: 32px; margin-bottom: 20px;"><div style="font-family: Verdana, Arial, sans-serif; font-size: 10px; color: #000; display: flex; align-items: center;"><img decoding="async" src="https://www.google.com/s2/favicons?domain=www.realestatenews.com&#038;sz=32" alt="Favicon" style="width: 16px; height: 16px; margin-right: 5px;">Real Estate News</div><div style="font-family: Verdana, Arial, sans-serif; font-size: 18px; color: #4271b8; font-weight: bold; margin-top: 5px;"><a href="https://www.realestatenews.com/2026/12/10/the-years-top-home-search-terms-underscore-affordability-strain" target="_blank" rel="noopener noreferrer" style="text-decoration: none; color: #4271b8; font-weight: bold;">The Year’s Top Home Search Terms Underscore Affordability Strain</a></div></div>
-<p>The post <a href="https://propmodo.com/buyers-want-assumable-loans-and-listing-data-is-failing-to-show-them/">Buyers Want Assumable Loans, and Listing Data Is Failing to Show Them</a> appeared first on <a href="https://propmodo.com">Propmodo</a>.</p>
-]]></content:encoded>
-					
-		
-		
-		<media:thumbnail url="https://propmodo.com/wp-content/uploads/2026/03/fast-take-housing-multifamily.jpg" />	</item>
 	</channel>
 </rss>
