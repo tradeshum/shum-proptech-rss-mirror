@@ -55,6 +55,11 @@ Match by SUBJECT (brand + project, person, place, event), not by article headlin
 2026-12-14 | sent | Armani branded residences, Eagle Hills, Bangkok, Thailand
 2026-12-14 | sent | Mark Wahlberg, James Bond Skyfall-inspired estate, Florida, $59.5M record sale
 2026-12-14 | sent | NYC Upper West Side, largest single-floor apartment, $85M listing
+2026-12-17 | sent | NYC luxury market FOMO five-year sales record (Curbed)
+2026-12-17 | sent | Pierre Cartier Manhattan townhouse $65M listing (Robb Report)
+2026-12-17 | sent | California Orange County cliffside mansion $135M listing
+2026-12-17 | sent | Patrice Pastor Carmel historic site redevelopment approval
+2026-12-17 | sent | Angsana Beach Residences Laguna Phuket (Luxury London)
 
 ## Marked skip by the owner
 2026-11-18 | skip | Waldorf Astoria Residences (the UAE projects in Ras Al Khaimah and Abu Dhabi are sold out, nothing to offer or link to for now; revisit only if resales or a new UAE launch appear)
