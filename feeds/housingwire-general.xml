@@ -12,7 +12,7 @@
 	<atom:link href="https://www.housingwire.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.housingwire.com/</link>
 	<description>HousingWire is the nation&#039;s most influential source of news and information on housing and mortgage lending.</description>
-	<lastBuildDate>Thu, 17 Dec 2026 21:37:31 +0000</lastBuildDate>
+	<lastBuildDate>Fri, 18 Dec 2026 21:47:00 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,223 +28,218 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">165477913</site>	<item>
-		<title>Lennar’s volume strategy hits a market it can no longer push</title>
-		<link>https://www.housingwire.com/articles/lennar-volume-strategy-2027/</link>
-					<comments>https://www.housingwire.com/articles/lennar-volume-strategy-2027/#respond</comments>
+		<title>Dream Finders Marketplace highlights builders’ 2027 demand risk</title>
+		<link>https://www.housingwire.com/articles/dream-finders-absorption-risk-2027/</link>
+					<comments>https://www.housingwire.com/articles/dream-finders-absorption-risk-2027/#respond</comments>
 		
 		<dc:creator><![CDATA[John McManus]]></dc:creator>
-		<pubDate>Thu, 17 Dec 2026 21:37:29 +0000</pubDate>
+		<pubDate>Fri, 18 Dec 2026 21:46:58 +0000</pubDate>
 				<category><![CDATA[Housing Market]]></category>
 		<category><![CDATA[Leadership]]></category>
 		<category><![CDATA[The Builder's Daily]]></category>
-		<category><![CDATA[Earnings]]></category>
+		<category><![CDATA[build-for-rent]]></category>
 		<category><![CDATA[homebuilder]]></category>
 		<category><![CDATA[HWmember]]></category>
-		<category><![CDATA[Lennar]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=614808</guid>
+		<category><![CDATA[Residential Real Estate]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=614973</guid>
 
-					<description><![CDATA[<p>Land banking commitments cover 267,000 homesites, a dynamic that gets costlier when sales slow</p>]]></description>
+					<description><![CDATA[<p>Management says it can improve turnover, lower carrying costs, and sharpen market level demand visibility</p>]]></description>
 		
-					<wfw:commentRss>https://www.housingwire.com/articles/lennar-volume-strategy-2027/feed/</wfw:commentRss>
+					<wfw:commentRss>https://www.housingwire.com/articles/dream-finders-absorption-risk-2027/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
-		<post-id xmlns="com-wordpress:feed-additions:1">614808</post-id>	</item>
+		<post-id xmlns="com-wordpress:feed-additions:1">614973</post-id>	</item>
 		<item>
-		<title>Congress passes veterans bill without VA loan fee hikes</title>
-		<link>https://www.housingwire.com/articles/congress-veterans-bill-drops-va-refi-assumption-fee-hikes/</link>
-					<comments>https://www.housingwire.com/articles/congress-veterans-bill-drops-va-refi-assumption-fee-hikes/#respond</comments>
+		<title>MLS plaintiffs urge court to keep Compass lawsuits together</title>
+		<link>https://www.housingwire.com/articles/mls-plaintiffs-compass-lawsuits-together/</link>
+					<comments>https://www.housingwire.com/articles/mls-plaintiffs-compass-lawsuits-together/#respond</comments>
 		
-		<dc:creator><![CDATA[Flávia Furlan Nunes]]></dc:creator>
-		<pubDate>Thu, 17 Dec 2026 20:32:09 +0000</pubDate>
+		<dc:creator><![CDATA[Brooklee Han]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 21:27:32 +0000</pubDate>
+				<category><![CDATA[Legal]]></category>
+		<category><![CDATA[MLS/Associations]]></category>
+		<category><![CDATA[Real Estate]]></category>
+		<category><![CDATA[California Regional MLS]]></category>
+		<category><![CDATA[CMLS]]></category>
+		<category><![CDATA[Compass International Holdings]]></category>
+		<category><![CDATA[HWmember]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=614951</guid>
+
+					<description><![CDATA[<p>Replies oppose motions to dismiss or sever as JPML consolidation hearing is set for late January</p>]]></description>
+		
+					<wfw:commentRss>https://www.housingwire.com/articles/mls-plaintiffs-compass-lawsuits-together/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">614951</post-id>	</item>
+		<item>
+		<title>Mortgage production gains reveal a mixed picture for loan officers in 2026</title>
+		<link>https://www.housingwire.com/articles/2026-loan-officer-production-mixed/</link>
+					<comments>https://www.housingwire.com/articles/2026-loan-officer-production-mixed/#respond</comments>
+		
+		<dc:creator><![CDATA[Sarah Wolak]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 21:04:03 +0000</pubDate>
 				<category><![CDATA[LendingLife]]></category>
 		<category><![CDATA[Mortgage]]></category>
 		<category><![CDATA[Origination]]></category>
-		<category><![CDATA[Department of Veterans Affairs]]></category>
+		<category><![CDATA[Griffin Funding]]></category>
 		<category><![CDATA[HWmember]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=614784</guid>
+		<category><![CDATA[Loan Officer]]></category>
+		<category><![CDATA[Purchase Market]]></category>
+		<category><![CDATA[retr]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=614940</guid>
 
-					<description><![CDATA[<p>Bill preserves current refi and assumption fees, speeds VA loan eligibility for Guard and Reserve members</p>]]></description>
+					<description><![CDATA[<p>RETR analysis of recorded transactions found that 41% of active LOs have already surpassed their 2025 volumes</p>]]></description>
 		
-					<wfw:commentRss>https://www.housingwire.com/articles/congress-veterans-bill-drops-va-refi-assumption-fee-hikes/feed/</wfw:commentRss>
+					<wfw:commentRss>https://www.housingwire.com/articles/2026-loan-officer-production-mixed/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
-		<post-id xmlns="com-wordpress:feed-additions:1">614784</post-id>	</item>
+		<post-id xmlns="com-wordpress:feed-additions:1">614940</post-id>	</item>
 		<item>
-		<title>Single-family starts plunge to COVID-level low, with no relief in sight</title>
-		<link>https://www.housingwire.com/articles/single-family-starts-2027-forecast/</link>
-					<comments>https://www.housingwire.com/articles/single-family-starts-2027-forecast/#respond</comments>
-		
-		<dc:creator><![CDATA[Tyler Williams]]></dc:creator>
-		<pubDate>Thu, 17 Dec 2026 20:10:56 +0000</pubDate>
-				<category><![CDATA[Housing Market]]></category>
-		<category><![CDATA[Leadership]]></category>
-		<category><![CDATA[The Builder's Daily]]></category>
-		<category><![CDATA[Homebuilders]]></category>
-		<category><![CDATA[Housing Starts]]></category>
-		<category><![CDATA[HWmember]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=614748</guid>
-
-					<description><![CDATA[<p>Most forecasters now expect single-family starts to fall roughly 1% to 4% 2027, as high rates and cost pressures linger</p>]]></description>
-		
-					<wfw:commentRss>https://www.housingwire.com/articles/single-family-starts-2027-forecast/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">614748</post-id>	</item>
-		<item>
-		<title>New York City may crack down on edited listing photos</title>
-		<link>https://www.housingwire.com/articles/nyc-ai-disclosure-listing-photos/</link>
-					<comments>https://www.housingwire.com/articles/nyc-ai-disclosure-listing-photos/#respond</comments>
+		<title>This week in real estate: Agent moves, CEO changes and a Zillow MLS data reset</title>
+		<link>https://www.housingwire.com/articles/real-estate-business-roundup/</link>
+					<comments>https://www.housingwire.com/articles/real-estate-business-roundup/#respond</comments>
 		
 		<dc:creator><![CDATA[Brooklee Han]]></dc:creator>
-		<pubDate>Thu, 17 Dec 2026 20:06:00 +0000</pubDate>
-				<category><![CDATA[Agent]]></category>
-		<category><![CDATA[Legislation]]></category>
+		<pubDate>Fri, 18 Dec 2026 19:42:24 +0000</pubDate>
+				<category><![CDATA[People Movers]]></category>
 		<category><![CDATA[Real Estate]]></category>
-		<category><![CDATA[Artificial Intelligence]]></category>
 		<category><![CDATA[HWmember]]></category>
-		<category><![CDATA[New York City]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=614751</guid>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=614927</guid>
 
-					<description><![CDATA[<p>The proposed rule sets a Jan. 8, 2027 public hearing and could take effect after a 30-day comment period</p>]]></description>
+					<description><![CDATA[<p>Includes Brown Harris Stevens adding 70 agents, a new Zillow NTREIS data license, and multiple 2027 leadership updates</p>]]></description>
 		
-					<wfw:commentRss>https://www.housingwire.com/articles/nyc-ai-disclosure-listing-photos/feed/</wfw:commentRss>
+					<wfw:commentRss>https://www.housingwire.com/articles/real-estate-business-roundup/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
-		<post-id xmlns="com-wordpress:feed-additions:1">614751</post-id>	</item>
+		<post-id xmlns="com-wordpress:feed-additions:1">614927</post-id>	</item>
 		<item>
-		<title>More retirees could delay Social Security with better savings access</title>
-		<link>https://www.housingwire.com/articles/retirement-savings-social-security/</link>
-					<comments>https://www.housingwire.com/articles/retirement-savings-social-security/#respond</comments>
+		<title>Trump to receive recommendation on whether to remove Fed&#8217;s Lisa Cook</title>
+		<link>https://www.housingwire.com/articles/trump-fed-lisa-cook-removal/</link>
+					<comments>https://www.housingwire.com/articles/trump-fed-lisa-cook-removal/#respond</comments>
 		
 		<dc:creator><![CDATA[Sarah Wolak]]></dc:creator>
-		<pubDate>Thu, 17 Dec 2026 19:20:04 +0000</pubDate>
-				<category><![CDATA[Reverse]]></category>
-		<category><![CDATA[HWmember]]></category>
-		<category><![CDATA[Retirement]]></category>
-		<category><![CDATA[Social Security]]></category>
-		<category><![CDATA[Urban Institute]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=614743</guid>
-
-					<description><![CDATA[<p>Urban Institute says claiming at 70 vs. 62 can raise monthly benefits 77%, but many workers lack savings to cover the gap
-</p>]]></description>
-		
-					<wfw:commentRss>https://www.housingwire.com/articles/retirement-savings-social-security/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">614743</post-id>	</item>
-		<item>
-		<title>Howard Hanna acquires City Connections Realty in New York City</title>
-		<link>https://www.housingwire.com/articles/howard-hanna-city-connections-nyc/</link>
-					<comments>https://www.housingwire.com/articles/howard-hanna-city-connections-nyc/#respond</comments>
-		
-		<dc:creator><![CDATA[HousingWire Automation]]></dc:creator>
-		<pubDate>Thu, 17 Dec 2026 18:29:19 +0000</pubDate>
-				<category><![CDATA[Brokerage]]></category>
-		<category><![CDATA[Real Estate]]></category>
-		<category><![CDATA[Howard Hanna Real Estate Services]]></category>
-		<category><![CDATA[HWmember]]></category>
-		<category><![CDATA[Mergers and Acquisitions]]></category>
-		<category><![CDATA[New York City]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=614735</guid>
-
-					<description><![CDATA[<p>The deal adds 60 agents and a 150-building rental portfolio; founder David Schlamm joins management</p>]]></description>
-		
-					<wfw:commentRss>https://www.housingwire.com/articles/howard-hanna-city-connections-nyc/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">614735</post-id>	</item>
-		<item>
-		<title>The housing construction recession just got worse</title>
-		<link>https://www.housingwire.com/articles/the-housing-construction-recession-just-got-worse/</link>
-					<comments>https://www.housingwire.com/articles/the-housing-construction-recession-just-got-worse/#respond</comments>
-		
-		<dc:creator><![CDATA[Logan Mohtashami]]></dc:creator>
-		<pubDate>Thu, 17 Dec 2026 18:19:27 +0000</pubDate>
-				<category><![CDATA[Housing Market]]></category>
-		<category><![CDATA[The Builder's Daily]]></category>
-		<category><![CDATA[HWmember]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=614706</guid>
-
-					<description><![CDATA[<p>This time, good profit margins can’t help the sector out as they did in 2023 
-</p>]]></description>
-		
-					<wfw:commentRss>https://www.housingwire.com/articles/the-housing-construction-recession-just-got-worse/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">614706</post-id>	</item>
-		<item>
-		<title>That Zoom link could be a scam. Here&#8217;s how agents are getting hoodwinked</title>
-		<link>https://www.housingwire.com/articles/fake-zoom-link-scam/</link>
-					<comments>https://www.housingwire.com/articles/fake-zoom-link-scam/#respond</comments>
-		
-		<dc:creator><![CDATA[Brooklee Han]]></dc:creator>
-		<pubDate>Thu, 17 Dec 2026 17:57:55 +0000</pubDate>
-				<category><![CDATA[Agent]]></category>
-		<category><![CDATA[Real Estate]]></category>
-		<category><![CDATA[Technology]]></category>
-		<category><![CDATA[Cybersecurity]]></category>
-		<category><![CDATA[fraud prevention]]></category>
-		<category><![CDATA[HWmember]]></category>
-		<category><![CDATA[Real Estate Fraud]]></category>
-		<category><![CDATA[Social Media]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=614691</guid>
-
-					<description><![CDATA[<p>A Northern Virginia agent said fraudsters tried to drain a bank account after a fake meeting invite</p>]]></description>
-		
-					<wfw:commentRss>https://www.housingwire.com/articles/fake-zoom-link-scam/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">614691</post-id>	</item>
-		<item>
-		<title>Velocity completes acquisition of Toorak lending platform</title>
-		<link>https://www.housingwire.com/articles/velocity-completes-toorak-platform-acquisition/</link>
-					<comments>https://www.housingwire.com/articles/velocity-completes-toorak-platform-acquisition/#respond</comments>
-		
-		<dc:creator><![CDATA[Flávia Furlan Nunes]]></dc:creator>
-		<pubDate>Thu, 17 Dec 2026 17:33:37 +0000</pubDate>
-				<category><![CDATA[Mortgage]]></category>
-		<category><![CDATA[Origination]]></category>
-		<category><![CDATA[HWmember]]></category>
-		<category><![CDATA[Lenders]]></category>
-		<category><![CDATA[Mergers and Acquisitions]]></category>
-		<category><![CDATA[Real Estate Investing]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=614700</guid>
-
-					<description><![CDATA[<p>The platform will retain its brands and leadership </p>]]></description>
-		
-					<wfw:commentRss>https://www.housingwire.com/articles/velocity-completes-toorak-platform-acquisition/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">614700</post-id>	</item>
-		<item>
-		<title>Pending home sales hit another record low in November, NAR says</title>
-		<link>https://www.housingwire.com/articles/pending-home-sales-record-low-3/</link>
-					<comments>https://www.housingwire.com/articles/pending-home-sales-record-low-3/#respond</comments>
-		
-		<dc:creator><![CDATA[Brooklee Han]]></dc:creator>
-		<pubDate>Thu, 17 Dec 2026 17:22:32 +0000</pubDate>
-				<category><![CDATA[Housing Market]]></category>
+		<pubDate>Fri, 18 Dec 2026 19:32:32 +0000</pubDate>
+				<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Regulatory]]></category>
+		<category><![CDATA[Donald Trump]]></category>
 		<category><![CDATA[Federal Reserve]]></category>
 		<category><![CDATA[HWmember]]></category>
-		<category><![CDATA[National Association of Realtors]]></category>
-		<category><![CDATA[Pending Home Sales]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=614707</guid>
+		<category><![CDATA[Mortgage Fraud]]></category>
+		<category><![CDATA[White House]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=614918</guid>
 
-					<description><![CDATA[<p>NAR index fell to 62.7, down 18.8% year over year as affordability pressures persist</p>]]></description>
+					<description><![CDATA[<p>Kevin Hassett told CNBC that the White House finished its fact finding on the Federal Reserve governor</p>]]></description>
 		
-					<wfw:commentRss>https://www.housingwire.com/articles/pending-home-sales-record-low-3/feed/</wfw:commentRss>
+					<wfw:commentRss>https://www.housingwire.com/articles/trump-fed-lisa-cook-removal/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
-		<post-id xmlns="com-wordpress:feed-additions:1">614707</post-id>	</item>
+		<post-id xmlns="com-wordpress:feed-additions:1">614918</post-id>	</item>
+		<item>
+		<title>Private listings are not good for the industry. That’s what California just said</title>
+		<link>https://www.housingwire.com/articles/california-private-listings-warning/</link>
+					<comments>https://www.housingwire.com/articles/california-private-listings-warning/#respond</comments>
+		
+		<dc:creator><![CDATA[Darryl Davis]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 19:22:54 +0000</pubDate>
+				<category><![CDATA[Agent]]></category>
+		<category><![CDATA[Contributors]]></category>
+		<category><![CDATA[Real Estate]]></category>
+		<category><![CDATA[HWmember]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=614922</guid>
+
+					<description><![CDATA[<p>We were supposed to fix this ourselves</p>]]></description>
+		
+					<wfw:commentRss>https://www.housingwire.com/articles/california-private-listings-warning/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">614922</post-id>	</item>
+		<item>
+		<title>PrimeLending CEO Steve Thompson to retire in March 2027</title>
+		<link>https://www.housingwire.com/articles/primelending-ceo-retires-2027/</link>
+					<comments>https://www.housingwire.com/articles/primelending-ceo-retires-2027/#respond</comments>
+		
+		<dc:creator><![CDATA[Sarah Wolak]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 16:20:47 +0000</pubDate>
+				<category><![CDATA[Mortgage]]></category>
+		<category><![CDATA[People Movers]]></category>
+		<category><![CDATA[Dallas]]></category>
+		<category><![CDATA[HWmember]]></category>
+		<category><![CDATA[PrimeLending]]></category>
+		<category><![CDATA[Team Leaders]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=614874</guid>
+
+					<description><![CDATA[<p>Thompson joined PrimeLending in 2011 and has served as president and CEO since 2019</p>]]></description>
+		
+					<wfw:commentRss>https://www.housingwire.com/articles/primelending-ceo-retires-2027/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">614874</post-id>	</item>
+		<item>
+		<title>ARA revenue fell after a strong first year from founding members</title>
+		<link>https://www.housingwire.com/articles/ara-2025-revenue-990/</link>
+					<comments>https://www.housingwire.com/articles/ara-2025-revenue-990/#respond</comments>
+		
+		<dc:creator><![CDATA[Brooklee Han]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 16:12:59 +0000</pubDate>
+				<category><![CDATA[MLS/Associations]]></category>
+		<category><![CDATA[Real Estate]]></category>
+		<category><![CDATA[American Real Estate Association]]></category>
+		<category><![CDATA[HWmember]]></category>
+		<category><![CDATA[Mauricio Umansky]]></category>
+		<category><![CDATA[National Association of Realtors]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=614872</guid>
+
+					<description><![CDATA[<p>Membership dues made up $21,275 of 2025 revenue, with $23,426 spent on events and $22,002 on professional fees</p>]]></description>
+		
+					<wfw:commentRss>https://www.housingwire.com/articles/ara-2025-revenue-990/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">614872</post-id>	</item>
+		<item>
+		<title>Mortgage lenders focus on strategic hires ahead of 2027</title>
+		<link>https://www.housingwire.com/articles/mortgage-industry-hires-expansions/</link>
+					<comments>https://www.housingwire.com/articles/mortgage-industry-hires-expansions/#respond</comments>
+		
+		<dc:creator><![CDATA[HousingWire Automation]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 14:39:00 +0000</pubDate>
+				<category><![CDATA[People Movers]]></category>
+		<category><![CDATA[HWmember]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=614856</guid>
+
+					<description><![CDATA[<p>NEXA, Planet Home Lending, ServiceLink, Key Mortgage and Rate announce leadership hires and business expansions</p>]]></description>
+		
+					<wfw:commentRss>https://www.housingwire.com/articles/mortgage-industry-hires-expansions/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">614856</post-id>	</item>
+		<item>
+		<title>The leadership gap brokerages miss, managing brokers in the middle</title>
+		<link>https://www.housingwire.com/articles/managing-broker-buy-in/</link>
+					<comments>https://www.housingwire.com/articles/managing-broker-buy-in/#respond</comments>
+		
+		<dc:creator><![CDATA[Thomas Downing]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 14:00:00 +0000</pubDate>
+				<category><![CDATA[Brokerage]]></category>
+		<category><![CDATA[Contributors]]></category>
+		<category><![CDATA[Real Estate]]></category>
+		<category><![CDATA[HWmember]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=613905</guid>
+
+					<description><![CDATA[<p>Performance can look stable even as managing broker ownership and trust in strategy declines</p>]]></description>
+		
+					<wfw:commentRss>https://www.housingwire.com/articles/managing-broker-buy-in/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">613905</post-id>	</item>
 	</channel>
 </rss>
