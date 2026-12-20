@@ -12,7 +12,7 @@
 	<atom:link href="https://www.housingwire.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.housingwire.com/</link>
 	<description>HousingWire is the nation&#039;s most influential source of news and information on housing and mortgage lending.</description>
-	<lastBuildDate>Fri, 18 Dec 2026 21:47:00 +0000</lastBuildDate>
+	<lastBuildDate>Sat, 19 Dec 2026 20:50:16 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,26 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">165477913</site>	<item>
+		<title>The housing market in 2026: A tale of two halves</title>
+		<link>https://www.housingwire.com/articles/2026-10-year-yield/</link>
+					<comments>https://www.housingwire.com/articles/2026-10-year-yield/#respond</comments>
+		
+		<dc:creator><![CDATA[Logan Mohtashami]]></dc:creator>
+		<pubDate>Sat, 19 Dec 2026 20:50:14 +0000</pubDate>
+				<category><![CDATA[Housing Market]]></category>
+		<category><![CDATA[Mortgage Rates]]></category>
+		<category><![CDATA[Housing Market Tracker]]></category>
+		<category><![CDATA[HWmember]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=614983</guid>
+
+					<description><![CDATA[<p>The key mortgage rate level held up once again in the data in 2026 </p>]]></description>
+		
+					<wfw:commentRss>https://www.housingwire.com/articles/2026-10-year-yield/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">614983</post-id>	</item>
+		<item>
 		<title>Dream Finders Marketplace highlights builders’ 2027 demand risk</title>
 		<link>https://www.housingwire.com/articles/dream-finders-absorption-risk-2027/</link>
 					<comments>https://www.housingwire.com/articles/dream-finders-absorption-risk-2027/#respond</comments>
@@ -221,25 +241,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">614856</post-id>	</item>
-		<item>
-		<title>The leadership gap brokerages miss, managing brokers in the middle</title>
-		<link>https://www.housingwire.com/articles/managing-broker-buy-in/</link>
-					<comments>https://www.housingwire.com/articles/managing-broker-buy-in/#respond</comments>
-		
-		<dc:creator><![CDATA[Thomas Downing]]></dc:creator>
-		<pubDate>Fri, 18 Dec 2026 14:00:00 +0000</pubDate>
-				<category><![CDATA[Brokerage]]></category>
-		<category><![CDATA[Contributors]]></category>
-		<category><![CDATA[Real Estate]]></category>
-		<category><![CDATA[HWmember]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=613905</guid>
-
-					<description><![CDATA[<p>Performance can look stable even as managing broker ownership and trust in strategy declines</p>]]></description>
-		
-					<wfw:commentRss>https://www.housingwire.com/articles/managing-broker-buy-in/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">613905</post-id>	</item>
 	</channel>
 </rss>
