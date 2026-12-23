@@ -12,7 +12,7 @@
 	<atom:link href="https://www.housingwire.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.housingwire.com/</link>
 	<description>HousingWire is the nation&#039;s most influential source of news and information on housing and mortgage lending.</description>
-	<lastBuildDate>Mon, 21 Dec 2026 22:28:58 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 22 Dec 2026 23:43:15 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,214 +28,221 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">165477913</site>	<item>
-		<title>Mortgage credit report costs to rise about 15% in 2027</title>
-		<link>https://www.housingwire.com/articles/mortgage-credit-report-costs-2027/</link>
-					<comments>https://www.housingwire.com/articles/mortgage-credit-report-costs-2027/#respond</comments>
+		<title>Who gets to call the shots on home listings? Compass takes another MLS to court</title>
+		<link>https://www.housingwire.com/articles/compass-coldwell-banker-sue-maris-over-mls-listing-rules/</link>
+					<comments>https://www.housingwire.com/articles/compass-coldwell-banker-sue-maris-over-mls-listing-rules/#respond</comments>
 		
-		<dc:creator><![CDATA[Flávia Furlan Nunes]]></dc:creator>
-		<pubDate>Mon, 21 Dec 2026 23:00:00 +0000</pubDate>
-				<category><![CDATA[LendingLife]]></category>
-		<category><![CDATA[Mortgage]]></category>
-		<category><![CDATA[Origination]]></category>
-		<category><![CDATA[FICO]]></category>
-		<category><![CDATA[HWmember]]></category>
-		<category><![CDATA[VantageScore]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=615059</guid>
-
-					<description><![CDATA[<p>It comes amid regulatory changes and subdued origination market </p>]]></description>
-		
-					<wfw:commentRss>https://www.housingwire.com/articles/mortgage-credit-report-costs-2027/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">615059</post-id>	</item>
-		<item>
-		<title>JPAR Real Estate to close Texas brokerage operations on Dec. 31</title>
-		<link>https://www.housingwire.com/articles/jpar-exits-texas-operations/</link>
-					<comments>https://www.housingwire.com/articles/jpar-exits-texas-operations/#respond</comments>
-		
-		<dc:creator><![CDATA[Sarah Wolak]]></dc:creator>
-		<pubDate>Mon, 21 Dec 2026 22:21:33 +0000</pubDate>
+		<dc:creator><![CDATA[HousingWire Automation]]></dc:creator>
+		<pubDate>Tue, 22 Dec 2026 21:46:37 +0000</pubDate>
 				<category><![CDATA[Brokerage]]></category>
+		<category><![CDATA[MLS/Associations]]></category>
 		<category><![CDATA[Real Estate]]></category>
+		<category><![CDATA[Coldwell Banker]]></category>
+		<category><![CDATA[Compass]]></category>
 		<category><![CDATA[HWmember]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=615078</guid>
+		<category><![CDATA[MLS]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=615222</guid>
 
-					<description><![CDATA[<p>Independently owned JPAR affiliate offices outside Texas will not be affected by the decision, CEO Rick Davidson said</p>]]></description>
+					<description><![CDATA[<p>MARIS CEO Cameron Paine defends its listing-sharing rules as fair competition that ensures buyers see more homes and sellers get broader exposure</p>]]></description>
 		
-					<wfw:commentRss>https://www.housingwire.com/articles/jpar-exits-texas-operations/feed/</wfw:commentRss>
+					<wfw:commentRss>https://www.housingwire.com/articles/compass-coldwell-banker-sue-maris-over-mls-listing-rules/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
-		<post-id xmlns="com-wordpress:feed-additions:1">615078</post-id>	</item>
+		<post-id xmlns="com-wordpress:feed-additions:1">615222</post-id>	</item>
 		<item>
-		<title>Homebuilder land strategy in 2027; why re-trading options is back</title>
-		<link>https://www.housingwire.com/articles/homebuilder-land-retrade-options/</link>
-					<comments>https://www.housingwire.com/articles/homebuilder-land-retrade-options/#respond</comments>
+		<title>Homeowner credit strength helps explain why there’s been no recession in 2026</title>
+		<link>https://www.housingwire.com/articles/homeowner-credit-no-recession-2026/</link>
+					<comments>https://www.housingwire.com/articles/homeowner-credit-no-recession-2026/#respond</comments>
 		
-		<dc:creator><![CDATA[Scott Cox]]></dc:creator>
-		<pubDate>Mon, 21 Dec 2026 20:56:50 +0000</pubDate>
+		<dc:creator><![CDATA[Logan Mohtashami]]></dc:creator>
+		<pubDate>Tue, 22 Dec 2026 21:44:12 +0000</pubDate>
+				<category><![CDATA[Housing Market]]></category>
+		<category><![CDATA[Mortgage Rates]]></category>
+		<category><![CDATA[HWmember]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=615153</guid>
+
+					<description><![CDATA[<p>Most people have a 30-year fixed loan, fixed debt costs and rising wages</p>]]></description>
+		
+					<wfw:commentRss>https://www.housingwire.com/articles/homeowner-credit-no-recession-2026/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">615153</post-id>	</item>
+		<item>
+		<title>Why Parkland Communities picked now to try the for-sale market</title>
+		<link>https://www.housingwire.com/articles/parkland-communities-for-sale-expansion/</link>
+					<comments>https://www.housingwire.com/articles/parkland-communities-for-sale-expansion/#respond</comments>
+		
+		<dc:creator><![CDATA[Tyler Williams]]></dc:creator>
+		<pubDate>Tue, 22 Dec 2026 21:07:15 +0000</pubDate>
 				<category><![CDATA[Housing Market]]></category>
 		<category><![CDATA[Leadership]]></category>
 		<category><![CDATA[The Builder's Daily]]></category>
-		<category><![CDATA[homebuilder]]></category>
+		<category><![CDATA[Georgia]]></category>
+		<category><![CDATA[Homebuilders]]></category>
 		<category><![CDATA[HWmember]]></category>
-		<category><![CDATA[Residential Real Estate]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=615002</guid>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=615138</guid>
 
-					<description><![CDATA[<p>Slow absorption raises carry costs, and public builders may buy once pricing turns fair, not distressed</p>]]></description>
+					<description><![CDATA[<p>Parkland president Jim Jacobi believes available talent and discounted lots make this downturn a time to expand</p>]]></description>
 		
-					<wfw:commentRss>https://www.housingwire.com/articles/homebuilder-land-retrade-options/feed/</wfw:commentRss>
+					<wfw:commentRss>https://www.housingwire.com/articles/parkland-communities-for-sale-expansion/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
-		<post-id xmlns="com-wordpress:feed-additions:1">615002</post-id>	</item>
+		<post-id xmlns="com-wordpress:feed-additions:1">615138</post-id>	</item>
 		<item>
-		<title>The Mortgage Collaborative names Michael Brady COO</title>
-		<link>https://www.housingwire.com/articles/the-mortgage-collaborative-brady-coo/</link>
-					<comments>https://www.housingwire.com/articles/the-mortgage-collaborative-brady-coo/#respond</comments>
+		<title>Mortgage rates barely moved this week, but AI inflation risk could weaken housing in 2027</title>
+		<link>https://www.housingwire.com/articles/ai-inflation-mortgage-rates/</link>
+					<comments>https://www.housingwire.com/articles/ai-inflation-mortgage-rates/#respond</comments>
 		
-		<dc:creator><![CDATA[HousingWire Automation]]></dc:creator>
-		<pubDate>Mon, 21 Dec 2026 20:25:28 +0000</pubDate>
-				<category><![CDATA[People Movers]]></category>
+		<dc:creator><![CDATA[Neil Pierson]]></dc:creator>
+		<pubDate>Tue, 22 Dec 2026 20:37:42 +0000</pubDate>
+				<category><![CDATA[Mortgage]]></category>
+		<category><![CDATA[Mortgage Rates]]></category>
+		<category><![CDATA[Artificial Intelligence]]></category>
 		<category><![CDATA[HWmember]]></category>
-		<category><![CDATA[Team Leaders]]></category>
-		<category><![CDATA[The Mortgage Collaborative]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=615050</guid>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=615126</guid>
 
-					<description><![CDATA[<p>Brady will run member engagement, oversee TMC Insight, and help scale operations starting Jan. 1, 2027</p>]]></description>
+					<description><![CDATA[<p>Despite the stabilization in rates, application data shows purchase and refi demand is down significantly from a year ago</p>]]></description>
 		
-					<wfw:commentRss>https://www.housingwire.com/articles/the-mortgage-collaborative-brady-coo/feed/</wfw:commentRss>
+					<wfw:commentRss>https://www.housingwire.com/articles/ai-inflation-mortgage-rates/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
-		<post-id xmlns="com-wordpress:feed-additions:1">615050</post-id>	</item>
+		<post-id xmlns="com-wordpress:feed-additions:1">615126</post-id>	</item>
 		<item>
-		<title>Homebuilders should watch these six policy pressure points in 2027</title>
-		<link>https://www.housingwire.com/articles/2027-homebuilder-housing-policy-outlook/</link>
-					<comments>https://www.housingwire.com/articles/2027-homebuilder-housing-policy-outlook/#respond</comments>
-		
-		<dc:creator><![CDATA[Tyler Williams]]></dc:creator>
-		<pubDate>Mon, 21 Dec 2026 20:20:04 +0000</pubDate>
-				<category><![CDATA[Housing Market]]></category>
-		<category><![CDATA[Policy]]></category>
-		<category><![CDATA[The Builder's Daily]]></category>
-		<category><![CDATA[homebuilder]]></category>
-		<category><![CDATA[Housing Policy]]></category>
-		<category><![CDATA[HWmember]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=614955</guid>
-
-					<description><![CDATA[<p>Rule on the Hill: ROAD roll-out, a ROAD 2.0 follow-up, BTR regs, manufactured home updates, tariffs and immigration</p>]]></description>
-		
-					<wfw:commentRss>https://www.housingwire.com/articles/2027-homebuilder-housing-policy-outlook/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">614955</post-id>	</item>
-		<item>
-		<title>Planet boosts MSR financing by $475M as portfolio grows</title>
-		<link>https://www.housingwire.com/articles/planet-msr-financing-liquidity-servicing-growth/</link>
-					<comments>https://www.housingwire.com/articles/planet-msr-financing-liquidity-servicing-growth/#respond</comments>
+		<title>Lawsuit claims Onity unlawfully retained HECM insurance funds</title>
+		<link>https://www.housingwire.com/articles/seattle-reverse-mortgage-borrower-sues-onity-over-fire-insurance-proceeds/</link>
+					<comments>https://www.housingwire.com/articles/seattle-reverse-mortgage-borrower-sues-onity-over-fire-insurance-proceeds/#respond</comments>
 		
 		<dc:creator><![CDATA[Flávia Furlan Nunes]]></dc:creator>
-		<pubDate>Mon, 21 Dec 2026 16:26:42 +0000</pubDate>
-				<category><![CDATA[LendingLife]]></category>
-		<category><![CDATA[Mortgage]]></category>
-		<category><![CDATA[Servicing]]></category>
+		<pubDate>Tue, 22 Dec 2026 20:00:00 +0000</pubDate>
+				<category><![CDATA[Legal]]></category>
+		<category><![CDATA[Reverse]]></category>
+		<category><![CDATA[Foreclosure]]></category>
 		<category><![CDATA[HWmember]]></category>
-		<category><![CDATA[MSRs]]></category>
-		<category><![CDATA[Planet Home Lending]]></category>
-		<category><![CDATA[Warehouse Lending]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=615038</guid>
+		<category><![CDATA[Lawsuit]]></category>
+		<category><![CDATA[Mortgage Servicing]]></category>
+		<category><![CDATA[Onity Mortgage]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=615115</guid>
 
-					<description><![CDATA[<p>Planet’s servicing portfolio totaled $167 billion as of November </p>]]></description>
+					<description><![CDATA[<p>Borrower claims company unlawfully retained nearly $482,000 for about two years </p>]]></description>
 		
-					<wfw:commentRss>https://www.housingwire.com/articles/planet-msr-financing-liquidity-servicing-growth/feed/</wfw:commentRss>
+					<wfw:commentRss>https://www.housingwire.com/articles/seattle-reverse-mortgage-borrower-sues-onity-over-fire-insurance-proceeds/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
-		<post-id xmlns="com-wordpress:feed-additions:1">615038</post-id>	</item>
+		<post-id xmlns="com-wordpress:feed-additions:1">615115</post-id>	</item>
 		<item>
-		<title>Figure names Evangelos Perros CFO, succeeding Macrina Kgil</title>
-		<link>https://www.housingwire.com/articles/figure-evangelos-perros-cfo/</link>
-					<comments>https://www.housingwire.com/articles/figure-evangelos-perros-cfo/#respond</comments>
-		
-		<dc:creator><![CDATA[Sarah Wolak]]></dc:creator>
-		<pubDate>Mon, 21 Dec 2026 16:02:09 +0000</pubDate>
-				<category><![CDATA[People Movers]]></category>
-		<category><![CDATA[Figure Technologies]]></category>
-		<category><![CDATA[HWmember]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=615012</guid>
-
-					<description><![CDATA[<p>Perros, who previously served as CFO of Pagaya Technologies, will take over Jan. 1, 2027</p>]]></description>
-		
-					<wfw:commentRss>https://www.housingwire.com/articles/figure-evangelos-perros-cfo/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">615012</post-id>	</item>
-		<item>
-		<title>Making ADUs legal won a battle, not the war, for a Midwest city</title>
-		<link>https://www.housingwire.com/articles/milwaukee-legalizing-adus/</link>
-					<comments>https://www.housingwire.com/articles/milwaukee-legalizing-adus/#respond</comments>
+		<title>Modular housing is supposed to be cheaper. It&#8217;s complicated.</title>
+		<link>https://www.housingwire.com/articles/modular-housing-was-supposed-to-be-cheaper/</link>
+					<comments>https://www.housingwire.com/articles/modular-housing-was-supposed-to-be-cheaper/#respond</comments>
 		
 		<dc:creator><![CDATA[Richard Lawson]]></dc:creator>
-		<pubDate>Mon, 21 Dec 2026 16:00:35 +0000</pubDate>
-				<category><![CDATA[Policy]]></category>
+		<pubDate>Tue, 22 Dec 2026 19:37:27 +0000</pubDate>
+				<category><![CDATA[Architecture]]></category>
+		<category><![CDATA[Housing Market]]></category>
+		<category><![CDATA[Policy]]></category>
 		<category><![CDATA[The Builder's Daily]]></category>
-		<category><![CDATA[accessory dwelling units]]></category>
 		<category><![CDATA[HWmember]]></category>
+		<category><![CDATA[Manufactured Housing]]></category>
 		<category><![CDATA[Reform]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=614915</guid>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=615085</guid>
 
-					<description><![CDATA[<p>Milwaukee cut utility costs and offered free plans after legalization alone yielded no detached backyard homes</p>]]></description>
+					<description><![CDATA[<p>Two 30-unit projects broke ground days apart, at $270,000 and $500,000 per unit</p>]]></description>
 		
-					<wfw:commentRss>https://www.housingwire.com/articles/milwaukee-legalizing-adus/feed/</wfw:commentRss>
+					<wfw:commentRss>https://www.housingwire.com/articles/modular-housing-was-supposed-to-be-cheaper/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
-		<post-id xmlns="com-wordpress:feed-additions:1">614915</post-id>	</item>
+		<post-id xmlns="com-wordpress:feed-additions:1">615085</post-id>	</item>
 		<item>
-		<title>Senate confirms Brian Johnson to lead CFPB, Matt Jones as FHA commissioner</title>
-		<link>https://www.housingwire.com/articles/senate-brian-johnson-cfpb-matt-jones-fha-commissioner/</link>
-					<comments>https://www.housingwire.com/articles/senate-brian-johnson-cfpb-matt-jones-fha-commissioner/#respond</comments>
+		<title>Best real estate continuing education schools for license renewal in 2026</title>
+		<link>https://www.housingwire.com/articles/real-estate-continuing-education/</link>
+					<comments>https://www.housingwire.com/articles/real-estate-continuing-education/#respond</comments>
 		
-		<dc:creator><![CDATA[Flávia Furlan Nunes]]></dc:creator>
-		<pubDate>Mon, 21 Dec 2026 15:09:46 +0000</pubDate>
-				<category><![CDATA[LendingLife]]></category>
-		<category><![CDATA[Mortgage]]></category>
-		<category><![CDATA[Regulatory]]></category>
-		<category><![CDATA[CFPB]]></category>
-		<category><![CDATA[HUD]]></category>
+		<dc:creator><![CDATA[Sara Stover, Meghan Thibault]]></dc:creator>
+		<pubDate>Tue, 22 Dec 2026 17:23:55 +0000</pubDate>
+				<category><![CDATA[Real Estate]]></category>
+		<category><![CDATA[Real Estate Education]]></category>
+		<category><![CDATA[Vetted by HousingWire]]></category>
+		<category><![CDATA[Buyer Guide]]></category>
+		<category><![CDATA[Real Estate Licensing]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=454972</guid>
+
+					<description><![CDATA[<p>Need to renew your real estate license? Use our guide to the best online real estate schools for fulfilling your continuing education requirements in 2024</p>]]></description>
+		
+					<wfw:commentRss>https://www.housingwire.com/articles/real-estate-continuing-education/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">454972</post-id>	</item>
+		<item>
+		<title>Biggest stories of 2026: Listing control debate grows</title>
+		<link>https://www.housingwire.com/articles/open-real-estate-listing-data/</link>
+					<comments>https://www.housingwire.com/articles/open-real-estate-listing-data/#respond</comments>
+		
+		<dc:creator><![CDATA[Brooklee Han]]></dc:creator>
+		<pubDate>Tue, 22 Dec 2026 16:00:00 +0000</pubDate>
+				<category><![CDATA[MLS/Associations]]></category>
+		<category><![CDATA[Real Estate]]></category>
+		<category><![CDATA[Cotality]]></category>
 		<category><![CDATA[HWmember]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=615014</guid>
+		<category><![CDATA[MLS]]></category>
+		<category><![CDATA[Open Real Estate]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=614807</guid>
 
-					<description><![CDATA[<p>Move installs two key regulators who will shape mortgage and housing policy over the next year </p>]]></description>
+					<description><![CDATA[<p>Open Real Estate targets Q1 2027 launch, while MLS leaders report mixed support and a strong push to influence the build</p>]]></description>
 		
-					<wfw:commentRss>https://www.housingwire.com/articles/senate-brian-johnson-cfpb-matt-jones-fha-commissioner/feed/</wfw:commentRss>
+					<wfw:commentRss>https://www.housingwire.com/articles/open-real-estate-listing-data/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
-		<post-id xmlns="com-wordpress:feed-additions:1">615014</post-id>	</item>
+		<post-id xmlns="com-wordpress:feed-additions:1">614807</post-id>	</item>
 		<item>
-		<title>New-home purchase applications dropped 11% in November</title>
-		<link>https://www.housingwire.com/articles/mba-new-home-applications-drop/</link>
-					<comments>https://www.housingwire.com/articles/mba-new-home-applications-drop/#respond</comments>
+		<title>Mortgage affordability improved slightly in November, MBA says</title>
+		<link>https://www.housingwire.com/articles/mba-papi-november-2026-mortgage-affordability/</link>
+					<comments>https://www.housingwire.com/articles/mba-papi-november-2026-mortgage-affordability/#respond</comments>
 		
 		<dc:creator><![CDATA[HousingWire Automation]]></dc:creator>
-		<pubDate>Mon, 21 Dec 2026 14:35:36 +0000</pubDate>
-				<category><![CDATA[Mortgage]]></category>
+		<pubDate>Tue, 22 Dec 2026 14:59:03 +0000</pubDate>
+				<category><![CDATA[LendingLife]]></category>
+		<category><![CDATA[Mortgage]]></category>
+		<category><![CDATA[Origination]]></category>
 		<category><![CDATA[HWmember]]></category>
 		<category><![CDATA[Mortgage Bankers Association]]></category>
 		<category><![CDATA[Purchase Applications]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=615007</guid>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=615107</guid>
 
-					<description><![CDATA[<p>MBA data also showed an 11% monthly drop, while the seasonally adjusted sales estimate rose to 606,000 units</p>]]></description>
+					<description><![CDATA[<p>National median mortgage payment for purchase applicants fell 0.9% to $2,216 in November</p>]]></description>
 		
-					<wfw:commentRss>https://www.housingwire.com/articles/mba-new-home-applications-drop/feed/</wfw:commentRss>
+					<wfw:commentRss>https://www.housingwire.com/articles/mba-papi-november-2026-mortgage-affordability/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
-		<post-id xmlns="com-wordpress:feed-additions:1">615007</post-id>	</item>
+		<post-id xmlns="com-wordpress:feed-additions:1">615107</post-id>	</item>
+		<item>
+		<title>The seller is stuck, the buyer is scared, use this buydown pitch</title>
+		<link>https://www.housingwire.com/articles/mortgage-buydown-agent-script/</link>
+					<comments>https://www.housingwire.com/articles/mortgage-buydown-agent-script/#respond</comments>
+		
+		<dc:creator><![CDATA[Greg McDaniel]]></dc:creator>
+		<pubDate>Tue, 22 Dec 2026 14:00:00 +0000</pubDate>
+				<category><![CDATA[Agent]]></category>
+		<category><![CDATA[Contributors]]></category>
+		<category><![CDATA[Real Estate]]></category>
+		<category><![CDATA[home price]]></category>
+		<category><![CDATA[HWmember]]></category>
+		<category><![CDATA[mortgage]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=614184</guid>
+
+					<description><![CDATA[<p>The piece cites NAR sales at the slowest pace since 2010 and Freddie Mac rates near 7.28% as payments stall deals</p>]]></description>
+		
+					<wfw:commentRss>https://www.housingwire.com/articles/mortgage-buydown-agent-script/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">614184</post-id>	</item>
 	</channel>
 </rss>
