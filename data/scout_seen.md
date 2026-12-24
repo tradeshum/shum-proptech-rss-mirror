@@ -64,6 +64,10 @@ Match by SUBJECT (brand + project, person, place, event), not by article headlin
 2026-12-21 | sent | Waldorf Astoria Residences Miami supertall tops out
 2026-12-21 | sent | Raffles London The OWO, $50M penthouse sale
 2026-12-21 | sent | NYC 220 Central Park South, billionaires row resale
+2026-12-24 | sent | NYC townhouse buying surge, $218M on 4 townhouses (PropertyShark)
+2026-12-24 | sent | NYC, Ron Perelman townhouses, East 63rd Street, $60M mystery buyer
+2026-12-24 | sent | NYC, Larry Ellison, The Pierre apartment resale
+2026-12-24 | sent | London, William Morris mansion reborn as six homes
 
 ## Marked skip by the owner
 2026-11-18 | skip | Waldorf Astoria Residences (the UAE projects in Ras Al Khaimah and Abu Dhabi are sold out, nothing to offer or link to for now; revisit only if resales or a new UAE launch appear)
