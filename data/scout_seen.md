@@ -68,6 +68,10 @@ Match by SUBJECT (brand + project, person, place, event), not by article headlin
 2026-12-24 | sent | NYC, Ron Perelman townhouses, East 63rd Street, $60M mystery buyer
 2026-12-24 | sent | NYC, Larry Ellison, The Pierre apartment resale
 2026-12-24 | sent | London, William Morris mansion reborn as six homes
+2026-12-28 | sent | NYC mansion, $136.25M record sale, unfinished, former restaurant and garage, anonymous buyer (NY Post)
+2026-12-28 | sent | Los Angeles, two mansions sold for combined $82M (NY Post)
+2026-12-28 | sent | Beverly Hills, Noah Walker glass-walled Carla House, $60M listing (Robb Report)
+2026-12-28 | sent | Wealthy Texans, Florida luxury real estate migration
 
 ## Marked skip by the owner
 2026-11-18 | skip | Waldorf Astoria Residences (the UAE projects in Ras Al Khaimah and Abu Dhabi are sold out, nothing to offer or link to for now; revisit only if resales or a new UAE launch appear)
