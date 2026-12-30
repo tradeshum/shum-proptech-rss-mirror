@@ -12,7 +12,7 @@
 	<atom:link href="https://www.housingwire.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.housingwire.com/</link>
 	<description>HousingWire is the nation&#039;s most influential source of news and information on housing and mortgage lending.</description>
-	<lastBuildDate>Tue, 29 Dec 2026 02:29:16 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 29 Dec 2026 22:40:58 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,227 +28,221 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">165477913</site>	<item>
-		<title>The mortgage rate lockdown premise now looks even more suspicious</title>
-		<link>https://www.housingwire.com/articles/fhfa-mortgage-rate-lockdown/</link>
-					<comments>https://www.housingwire.com/articles/fhfa-mortgage-rate-lockdown/#respond</comments>
+		<title>ARIVE responds to massive document deletion error</title>
+		<link>https://www.housingwire.com/articles/arive-recovery-efforts-compliance/</link>
+					<comments>https://www.housingwire.com/articles/arive-recovery-efforts-compliance/#respond</comments>
 		
-		<dc:creator><![CDATA[Logan Mohtashami]]></dc:creator>
-		<pubDate>Mon, 28 Dec 2026 22:45:09 +0000</pubDate>
-				<category><![CDATA[Housing Market]]></category>
-		<category><![CDATA[Mortgage Rates]]></category>
+		<dc:creator><![CDATA[Sarah Wolak]]></dc:creator>
+		<pubDate>Tue, 29 Dec 2026 22:40:56 +0000</pubDate>
+				<category><![CDATA[Mortgage]]></category>
+		<category><![CDATA[Origination]]></category>
 		<category><![CDATA[HWmember]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=615499</guid>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=615720</guid>
 
-					<description><![CDATA[<p>There are more people with 6% + rates than those with under 3% rates 
-</p>]]></description>
+					<description><![CDATA[<p>Mortgage brokers are scrambling to recover documents and shore up data retention</p>]]></description>
 		
-					<wfw:commentRss>https://www.housingwire.com/articles/fhfa-mortgage-rate-lockdown/feed/</wfw:commentRss>
+					<wfw:commentRss>https://www.housingwire.com/articles/arive-recovery-efforts-compliance/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
-		<post-id xmlns="com-wordpress:feed-additions:1">615499</post-id>	</item>
+		<post-id xmlns="com-wordpress:feed-additions:1">615720</post-id>	</item>
 		<item>
-		<title>Why Keller Williams is betting on Open Real Estate in 2027</title>
-		<link>https://www.housingwire.com/articles/open-real-estate-q1-2027/</link>
-					<comments>https://www.housingwire.com/articles/open-real-estate-q1-2027/#respond</comments>
+		<title>Who&#8217;s the real estate brokerage boss: You or your AI?</title>
+		<link>https://www.housingwire.com/articles/real-estate-ai-marketing-risk-governance/</link>
+					<comments>https://www.housingwire.com/articles/real-estate-ai-marketing-risk-governance/#respond</comments>
 		
-		<dc:creator><![CDATA[Brooklee Han]]></dc:creator>
-		<pubDate>Mon, 28 Dec 2026 20:13:04 +0000</pubDate>
+		<dc:creator><![CDATA[Kevin Hawkins]]></dc:creator>
+		<pubDate>Tue, 29 Dec 2026 20:27:43 +0000</pubDate>
 				<category><![CDATA[Brokerage]]></category>
+		<category><![CDATA[Contributors]]></category>
+		<category><![CDATA[Opinion]]></category>
 		<category><![CDATA[Real Estate]]></category>
-		<category><![CDATA[HWmember]]></category>
-		<category><![CDATA[Jason Mitchell Group]]></category>
-		<category><![CDATA[Keller Williams]]></category>
-		<category><![CDATA[Open Real Estate]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=615485</guid>
+		<category><![CDATA[Technology]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=615684</guid>
 
-					<description><![CDATA[<p>Founders issued an RFP to tech vendors and look to name an independent leadership team as early as January</p>]]></description>
+					<description><![CDATA[<p>The column flags listing photo edits, fair housing exposure, and data access controls as near-term issues for brokerages</p>]]></description>
 		
-					<wfw:commentRss>https://www.housingwire.com/articles/open-real-estate-q1-2027/feed/</wfw:commentRss>
+					<wfw:commentRss>https://www.housingwire.com/articles/real-estate-ai-marketing-risk-governance/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
-		<post-id xmlns="com-wordpress:feed-additions:1">615485</post-id>	</item>
+		<post-id xmlns="com-wordpress:feed-additions:1">615684</post-id>	</item>
 		<item>
-		<title>Private builders deploy AI to compete with national homebuilders</title>
-		<link>https://www.housingwire.com/articles/homebuilder-ai-scale-gap/</link>
-					<comments>https://www.housingwire.com/articles/homebuilder-ai-scale-gap/#respond</comments>
+		<title>Reverse Mastermind Summit returns in 2027 as industry seeks a better sales blueprint</title>
+		<link>https://www.housingwire.com/articles/reverse-mastermind-summit-2027/</link>
+					<comments>https://www.housingwire.com/articles/reverse-mastermind-summit-2027/#respond</comments>
+		
+		<dc:creator><![CDATA[Neil Pierson]]></dc:creator>
+		<pubDate>Tue, 29 Dec 2026 19:58:37 +0000</pubDate>
+				<category><![CDATA[Reverse]]></category>
+		<category><![CDATA[Financial Adviser]]></category>
+		<category><![CDATA[HECM]]></category>
+		<category><![CDATA[NEXA Lending]]></category>
+		<category><![CDATA[Reverse Mortgage Daily]]></category>
+		<category><![CDATA[Sales Techniques]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=615721</guid>
+
+					<description><![CDATA[<p>The May event in Tennessee is viewed as a path for better reverse lending distribution across the mortgage industry</p>]]></description>
+		
+					<wfw:commentRss>https://www.housingwire.com/articles/reverse-mastermind-summit-2027/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">615721</post-id>	</item>
+		<item>
+		<title>He asked to learn building inside-out; now he&#8217;s built an AI platform</title>
+		<link>https://www.housingwire.com/articles/ai-platform-builder-margins/</link>
+					<comments>https://www.housingwire.com/articles/ai-platform-builder-margins/#respond</comments>
 		
 		<dc:creator><![CDATA[John McManus]]></dc:creator>
-		<pubDate>Mon, 28 Dec 2026 20:12:49 +0000</pubDate>
+		<pubDate>Tue, 29 Dec 2026 19:36:51 +0000</pubDate>
 				<category><![CDATA[Housing Market]]></category>
-		<category><![CDATA[Leadership]]></category>
+		<category><![CDATA[Technology]]></category>
 		<category><![CDATA[The Builder's Daily]]></category>
 		<category><![CDATA[Artificial Intelligence]]></category>
 		<category><![CDATA[homebuilder]]></category>
 		<category><![CDATA[HWmember]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=615486</guid>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=615722</guid>
 
-					<description><![CDATA[<p>Alex Akel is using AI to connect marketing, inventory, pricing, and follow-up to scale without adding overhead</p>]]></description>
+					<description><![CDATA[<p>Brown Haven Homes president Bogdan Constantin says Oasis is helping lift gross margin from 29% in 2026 to 36.7% by yearend</p>]]></description>
 		
-					<wfw:commentRss>https://www.housingwire.com/articles/homebuilder-ai-scale-gap/feed/</wfw:commentRss>
+					<wfw:commentRss>https://www.housingwire.com/articles/ai-platform-builder-margins/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
-		<post-id xmlns="com-wordpress:feed-additions:1">615486</post-id>	</item>
+		<post-id xmlns="com-wordpress:feed-additions:1">615722</post-id>	</item>
 		<item>
-		<title>A Clint Eastwood technique for your real estate listings</title>
-		<link>https://www.housingwire.com/articles/quiet-listing-appointment-technique/</link>
-					<comments>https://www.housingwire.com/articles/quiet-listing-appointment-technique/#respond</comments>
+		<title>MLS data due diligence checklist for real estate tech leaders</title>
+		<link>https://www.housingwire.com/articles/mls-data-due-diligence/</link>
+					<comments>https://www.housingwire.com/articles/mls-data-due-diligence/#respond</comments>
 		
-		<dc:creator><![CDATA[Darryl Davis]]></dc:creator>
-		<pubDate>Mon, 28 Dec 2026 17:54:18 +0000</pubDate>
-				<category><![CDATA[Agent]]></category>
-		<category><![CDATA[Brokerage]]></category>
+		<dc:creator><![CDATA[Rick Herrera]]></dc:creator>
+		<pubDate>Tue, 29 Dec 2026 18:22:27 +0000</pubDate>
+				<category><![CDATA[Brokerage]]></category>
 		<category><![CDATA[Contributors]]></category>
+		<category><![CDATA[MLS/Associations]]></category>
+		<category><![CDATA[Opinion]]></category>
+		<category><![CDATA[Real Estate]]></category>
+		<category><![CDATA[HWmember]]></category>
+		<category><![CDATA[MLS]]></category>
+		<category><![CDATA[Real Estate Technology]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=615708</guid>
+
+					<description><![CDATA[<p>Validate lineage, upstream outage handling and schema change processes before committing to a multi-year agreement</p>]]></description>
+		
+					<wfw:commentRss>https://www.housingwire.com/articles/mls-data-due-diligence/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">615708</post-id>	</item>
+		<item>
+		<title>Down payment savings timeline hits 6.7 years in 2026</title>
+		<link>https://www.housingwire.com/articles/down-payment-savings-2026/</link>
+					<comments>https://www.housingwire.com/articles/down-payment-savings-2026/#respond</comments>
+		
+		<dc:creator><![CDATA[HousingWire Automation]]></dc:creator>
+		<pubDate>Tue, 29 Dec 2026 17:57:49 +0000</pubDate>
+				<category><![CDATA[Housing Market]]></category>
+		<category><![CDATA[Mortgage]]></category>
+		<category><![CDATA[Affordability]]></category>
+		<category><![CDATA[Down Payment Assistance]]></category>
+		<category><![CDATA[First-Time Homebuyers]]></category>
+		<category><![CDATA[HWmember]]></category>
+		<category><![CDATA[Realtor.com]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=615697</guid>
+
+					<description><![CDATA[<p>Realtor.com ties the longer timeline to a lower personal savings rate, even as the typical down payment fell to $26,200</p>]]></description>
+		
+					<wfw:commentRss>https://www.housingwire.com/articles/down-payment-savings-2026/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">615697</post-id>	</item>
+		<item>
+		<title>Mortgage rates hold near 7.5% as housing affordability hits 3-year low</title>
+		<link>https://www.housingwire.com/articles/mortgage-rates-affordability-low/</link>
+					<comments>https://www.housingwire.com/articles/mortgage-rates-affordability-low/#respond</comments>
+		
+		<dc:creator><![CDATA[Neil Pierson]]></dc:creator>
+		<pubDate>Tue, 29 Dec 2026 17:56:47 +0000</pubDate>
+				<category><![CDATA[Housing Market]]></category>
+		<category><![CDATA[Mortgage Rates]]></category>
+		<category><![CDATA[First American]]></category>
+		<category><![CDATA[Housing Market Data]]></category>
+		<category><![CDATA[HWmember]]></category>
+		<category><![CDATA[Mortgage Bankers Association]]></category>
+		<category><![CDATA[Refinancing]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=615655</guid>
+
+					<description><![CDATA[<p>First American and HousingWire Data found that home price declines correlate to higher inventory levels in some major metros</p>]]></description>
+		
+					<wfw:commentRss>https://www.housingwire.com/articles/mortgage-rates-affordability-low/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">615655</post-id>	</item>
+		<item>
+		<title>Private listings are here: How do we make them coexist with the MLS? </title>
+		<link>https://www.housingwire.com/articles/seller-first-private-listings-mls/</link>
+					<comments>https://www.housingwire.com/articles/seller-first-private-listings-mls/#respond</comments>
+		
+		<dc:creator><![CDATA[John S. Finn, Jr]]></dc:creator>
+		<pubDate>Tue, 29 Dec 2026 16:49:54 +0000</pubDate>
+				<category><![CDATA[Brokerage]]></category>
+		<category><![CDATA[Contributors]]></category>
+		<category><![CDATA[Opinion]]></category>
 		<category><![CDATA[Real Estate]]></category>
 		<category><![CDATA[HWmember]]></category>
 		<category><![CDATA[Real Estate Listings]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=615418</guid>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=615635</guid>
 
-					<description><![CDATA[<p>With 22% of sellers moving closer to friends and family, listening first can surface the real timeline drivers</p>]]></description>
+					<description><![CDATA[<p>Proposal focuses on documented consent, smooth moves to public marketing, and guardrails to reduce steering and conflicts</p>]]></description>
 		
-					<wfw:commentRss>https://www.housingwire.com/articles/quiet-listing-appointment-technique/feed/</wfw:commentRss>
+					<wfw:commentRss>https://www.housingwire.com/articles/seller-first-private-listings-mls/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
-		<post-id xmlns="com-wordpress:feed-additions:1">615418</post-id>	</item>
+		<post-id xmlns="com-wordpress:feed-additions:1">615635</post-id>	</item>
 		<item>
-		<title>Compass disputes MLS bullying claims in antitrust suits</title>
-		<link>https://www.housingwire.com/articles/compass-mls-antitrust-suits/</link>
-					<comments>https://www.housingwire.com/articles/compass-mls-antitrust-suits/#respond</comments>
+		<title>ARIVE cleanup error deleted borrower documents with no recovery possible</title>
+		<link>https://www.housingwire.com/articles/arive-cleanup-error-documents/</link>
+					<comments>https://www.housingwire.com/articles/arive-cleanup-error-documents/#respond</comments>
 		
-		<dc:creator><![CDATA[Brooklee Han]]></dc:creator>
-		<pubDate>Mon, 28 Dec 2026 17:16:59 +0000</pubDate>
-				<category><![CDATA[Legal]]></category>
-		<category><![CDATA[MLS/Associations]]></category>
-		<category><![CDATA[Real Estate]]></category>
-		<category><![CDATA[Clear Cooperation]]></category>
-		<category><![CDATA[Compass International Holdings]]></category>
+		<dc:creator><![CDATA[Sarah Wolak]]></dc:creator>
+		<pubDate>Tue, 29 Dec 2026 15:37:31 +0000</pubDate>
+				<category><![CDATA[Mortgage]]></category>
+		<category><![CDATA[Origination]]></category>
 		<category><![CDATA[HWmember]]></category>
-		<category><![CDATA[MLS]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=615439</guid>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=615595</guid>
 
-					<description><![CDATA[<p>Brokerage seeks dismissal or transfers, while JPML hears consolidation Jan. 28, 2027</p>]]></description>
+					<description><![CDATA[<p>Affected files include sensitive borrower information including tax returns, bank statements, pay stubs and signed disclosures</p>]]></description>
 		
-					<wfw:commentRss>https://www.housingwire.com/articles/compass-mls-antitrust-suits/feed/</wfw:commentRss>
+					<wfw:commentRss>https://www.housingwire.com/articles/arive-cleanup-error-documents/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
-		<post-id xmlns="com-wordpress:feed-additions:1">615439</post-id>	</item>
+		<post-id xmlns="com-wordpress:feed-additions:1">615595</post-id>	</item>
 		<item>
-		<title>How split lots could lower home costs in pricey markets</title>
-		<link>https://www.housingwire.com/articles/smaller-lot-missing-middle-california/</link>
-					<comments>https://www.housingwire.com/articles/smaller-lot-missing-middle-california/#respond</comments>
+		<title>The biggest obstacle to rural ADUs may lie buried in the yard</title>
+		<link>https://www.housingwire.com/articles/rural-adus-rules-loosen/</link>
+					<comments>https://www.housingwire.com/articles/rural-adus-rules-loosen/#respond</comments>
 		
 		<dc:creator><![CDATA[Richard Lawson]]></dc:creator>
-		<pubDate>Mon, 28 Dec 2026 16:45:29 +0000</pubDate>
+		<pubDate>Tue, 29 Dec 2026 15:15:54 +0000</pubDate>
 				<category><![CDATA[Housing Market]]></category>
 		<category><![CDATA[Policy]]></category>
 		<category><![CDATA[The Builder's Daily]]></category>
+		<category><![CDATA[accessory dwelling units]]></category>
 		<category><![CDATA[Affordable Housing]]></category>
 		<category><![CDATA[HWmember]]></category>
-		<category><![CDATA[missing middle]]></category>
-		<category><![CDATA[Smaller lots]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=615334</guid>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=615510</guid>
 
-					<description><![CDATA[<p>LISC modeled the idea in Los Angeles and San Diego, where high prices keep many from owning</p>]]></description>
+					<description><![CDATA[<p>States, counties and the feds are opening the door, but septic systems and wells can close it</p>]]></description>
 		
-					<wfw:commentRss>https://www.housingwire.com/articles/smaller-lot-missing-middle-california/feed/</wfw:commentRss>
+					<wfw:commentRss>https://www.housingwire.com/articles/rural-adus-rules-loosen/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
-		<post-id xmlns="com-wordpress:feed-additions:1">615334</post-id>	</item>
-		<item>
-		<title>Baton Rouge lawsuit seeks emergency order for MLS access</title>
-		<link>https://www.housingwire.com/articles/louisiana-mls-access-tro/</link>
-					<comments>https://www.housingwire.com/articles/louisiana-mls-access-tro/#respond</comments>
-		
-		<dc:creator><![CDATA[Brooklee Han]]></dc:creator>
-		<pubDate>Mon, 28 Dec 2026 16:17:08 +0000</pubDate>
-				<category><![CDATA[Legal]]></category>
-		<category><![CDATA[MLS/Associations]]></category>
-		<category><![CDATA[Real Estate]]></category>
-		<category><![CDATA[HWmember]]></category>
-		<category><![CDATA[Louisiana]]></category>
-		<category><![CDATA[MLS]]></category>
-		<category><![CDATA[National Association of Realtors]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=615420</guid>
-
-					<description><![CDATA[<p>Motion targets MLS and lockbox access while an amended complaint faces a pending dismissal bid</p>]]></description>
-		
-					<wfw:commentRss>https://www.housingwire.com/articles/louisiana-mls-access-tro/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">615420</post-id>	</item>
-		<item>
-		<title>2 foreclosure metrics that will shape home price risk in 2027</title>
-		<link>https://www.housingwire.com/articles/foreclosure-starts-2027/</link>
-					<comments>https://www.housingwire.com/articles/foreclosure-starts-2027/#respond</comments>
-		
-		<dc:creator><![CDATA[Tim and Julie Harris]]></dc:creator>
-		<pubDate>Mon, 28 Dec 2026 15:50:25 +0000</pubDate>
-				<category><![CDATA[Agent]]></category>
-		<category><![CDATA[Contributors]]></category>
-		<category><![CDATA[Housing Market]]></category>
-		<category><![CDATA[Opinion]]></category>
-		<category><![CDATA[Real Estate]]></category>
-		<category><![CDATA[Foreclosure]]></category>
-		<category><![CDATA[Home Prices]]></category>
-		<category><![CDATA[HWmember]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=615417</guid>
-
-					<description><![CDATA[<p>MBA shows 0.71% foreclosure inventory vs 4.47% in Q3 2009, equity and time in foreclosure are the swing factors</p>]]></description>
-		
-					<wfw:commentRss>https://www.housingwire.com/articles/foreclosure-starts-2027/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">615417</post-id>	</item>
-		<item>
-		<title>When more sellers walk away with nothing, agents need new language</title>
-		<link>https://www.housingwire.com/articles/seller-walks-away-nothing/</link>
-					<comments>https://www.housingwire.com/articles/seller-walks-away-nothing/#respond</comments>
-		
-		<dc:creator><![CDATA[Darryl Davis]]></dc:creator>
-		<pubDate>Mon, 28 Dec 2026 15:33:44 +0000</pubDate>
-				<category><![CDATA[Agent]]></category>
-		<category><![CDATA[Brokerage]]></category>
-		<category><![CDATA[Contributors]]></category>
-		<category><![CDATA[Real Estate]]></category>
-		<category><![CDATA[HWmember]]></category>
-		<category><![CDATA[Short Sale]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=612168</guid>
-
-					<description><![CDATA[<p>As equity thins in some markets, coaching the human side of short sales can keep files moving</p>]]></description>
-		
-					<wfw:commentRss>https://www.housingwire.com/articles/seller-walks-away-nothing/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">612168</post-id>	</item>
-		<item>
-		<title>Homebuilding’s customer value gap and what AI is changing</title>
-		<link>https://www.housingwire.com/articles/ai-homebuilding-value-gap/</link>
-					<comments>https://www.housingwire.com/articles/ai-homebuilding-value-gap/#respond</comments>
-		
-		<dc:creator><![CDATA[John McManus]]></dc:creator>
-		<pubDate>Mon, 28 Dec 2026 15:12:00 +0000</pubDate>
-				<category><![CDATA[Housing Market]]></category>
-		<category><![CDATA[Marketing & Sales]]></category>
-		<category><![CDATA[The Builder's Daily]]></category>
-		<category><![CDATA[Artificial Intelligence]]></category>
-		<category><![CDATA[homebuilder]]></category>
-		<category><![CDATA[HWmember]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=615410</guid>
-
-					<description><![CDATA[<p>Lifestyle Home Builders is testing an AI agent called Tony to speed estimating, manage workflow, and reinforce core values</p>]]></description>
-		
-					<wfw:commentRss>https://www.housingwire.com/articles/ai-homebuilding-value-gap/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">615410</post-id>	</item>
+		<post-id xmlns="com-wordpress:feed-additions:1">615510</post-id>	</item>
 	</channel>
 </rss>
