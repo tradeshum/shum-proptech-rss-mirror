@@ -72,6 +72,10 @@ Match by SUBJECT (brand + project, person, place, event), not by article headlin
 2026-12-28 | sent | Los Angeles, two mansions sold for combined $82M (NY Post)
 2026-12-28 | sent | Beverly Hills, Noah Walker glass-walled Carla House, $60M listing (Robb Report)
 2026-12-28 | sent | Wealthy Texans, Florida luxury real estate migration
+2026-12-31 | sent | Orange County, Southern California luxury market record year, $110M sale, 138 deals (NY Post)
+2026-12-31 | sent | Jim Carrey, Maui, Hawaii oceanfront home, $30M sale
+2026-12-31 | sent | Thomas Keller, Napa Valley 500-acre estate, $39M
+2026-12-31 | sent | Aman Rome, Pinciano palazzo, 2028 opening
 
 ## Marked skip by the owner
 2026-11-18 | skip | Waldorf Astoria Residences (the UAE projects in Ras Al Khaimah and Abu Dhabi are sold out, nothing to offer or link to for now; revisit only if resales or a new UAE launch appear)
