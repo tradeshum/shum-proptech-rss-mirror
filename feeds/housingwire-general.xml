@@ -12,7 +12,7 @@
 	<atom:link href="https://www.housingwire.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.housingwire.com/</link>
 	<description>HousingWire is the nation&#039;s most influential source of news and information on housing and mortgage lending.</description>
-	<lastBuildDate>Wed, 30 Dec 2026 21:48:37 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 31 Dec 2026 16:28:57 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,94 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">165477913</site>	<item>
+		<title>HousingWire 2027 housing market forecast: Chaotic variables contribute to market instability</title>
+		<link>https://www.housingwire.com/articles/2027-housing-forecast-rates/</link>
+					<comments>https://www.housingwire.com/articles/2027-housing-forecast-rates/#respond</comments>
+		
+		<dc:creator><![CDATA[Logan Mohtashami]]></dc:creator>
+		<pubDate>Thu, 31 Dec 2026 11:00:00 +0000</pubDate>
+				<category><![CDATA[Mortgage Rates]]></category>
+		<category><![CDATA[HWmember]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=615937</guid>
+
+					<description><![CDATA[<p>Outlook calls for mortgage rates between 6.65% and 7.75% amid Fed inflation concerns</p>]]></description>
+		
+					<wfw:commentRss>https://www.housingwire.com/articles/2027-housing-forecast-rates/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">615937</post-id>	</item>
+		<item>
+		<title>Growth is getting more selective: Why builders are thinking market by market, project by project</title>
+		<link>https://www.housingwire.com/articles/homebuilder-growth-2027-selective/</link>
+					<comments>https://www.housingwire.com/articles/homebuilder-growth-2027-selective/#respond</comments>
+		
+		<dc:creator><![CDATA[Builder Advisor Group]]></dc:creator>
+		<pubDate>Thu, 31 Dec 2026 08:00:00 +0000</pubDate>
+				<category><![CDATA[Capital]]></category>
+		<category><![CDATA[Sponsored]]></category>
+		<category><![CDATA[The Builder's Daily]]></category>
+		<category><![CDATA[Construction]]></category>
+		<category><![CDATA[homebuilder]]></category>
+		<category><![CDATA[Housing Market Data]]></category>
+		<category><![CDATA[HWmember]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=615717</guid>
+
+					<description><![CDATA[<p>An uneven new-home market is reshaping capital allocation strategies as builders evaluate the economics of individual growth opportunities</p>]]></description>
+		
+					<wfw:commentRss>https://www.housingwire.com/articles/homebuilder-growth-2027-selective/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">615717</post-id>	</item>
+		<item>
+		<title>When standing inventory puts the next start on hold</title>
+		<link>https://www.housingwire.com/articles/standing-inventory-management-builders/</link>
+					<comments>https://www.housingwire.com/articles/standing-inventory-management-builders/#respond</comments>
+		
+		<dc:creator><![CDATA[New Home Star]]></dc:creator>
+		<pubDate>Thu, 31 Dec 2026 08:00:00 +0000</pubDate>
+				<category><![CDATA[Marketing & Sales]]></category>
+		<category><![CDATA[Sponsored]]></category>
+		<category><![CDATA[The Builder's Daily]]></category>
+		<category><![CDATA[homebuilder]]></category>
+		<category><![CDATA[Housing Inventory]]></category>
+		<category><![CDATA[HWmember]]></category>
+		<category><![CDATA[Marketing]]></category>
+		<category><![CDATA[New Home Star]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=615766</guid>
+
+					<description><![CDATA[<p>New Home Star’s Keith McKinney on how builders can spot homes at risk of sitting and make better pricing, marketing and sales decisions</p>]]></description>
+		
+					<wfw:commentRss>https://www.housingwire.com/articles/standing-inventory-management-builders/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">615766</post-id>	</item>
+		<item>
+		<title>Why mortgage AI needs a better way to check its work</title>
+		<link>https://www.housingwire.com/articles/mortgage-ai-work-validation/</link>
+					<comments>https://www.housingwire.com/articles/mortgage-ai-work-validation/#respond</comments>
+		
+		<dc:creator><![CDATA[Oren Michaely]]></dc:creator>
+		<pubDate>Thu, 31 Dec 2026 08:00:00 +0000</pubDate>
+				<category><![CDATA[Contributors]]></category>
+		<category><![CDATA[Mortgage]]></category>
+		<category><![CDATA[Opinion]]></category>
+		<category><![CDATA[Technology]]></category>
+		<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[HWmember]]></category>
+		<category><![CDATA[mortgage]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=615879</guid>
+
+					<description><![CDATA[<p>The column points to machine-checked math and argues mortgages need fast, unambiguous feedback loops</p>]]></description>
+		
+					<wfw:commentRss>https://www.housingwire.com/articles/mortgage-ai-work-validation/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">615879</post-id>	</item>
+		<item>
 		<title>Which private homebuilders could still attract M&#038;A in 2027?</title>
 		<link>https://www.housingwire.com/articles/homebuilder-ma-2027-exceptions/</link>
 					<comments>https://www.housingwire.com/articles/homebuilder-ma-2027-exceptions/#respond</comments>
@@ -155,93 +243,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">614799</post-id>	</item>
-		<item>
-		<title>The most expensive material on the jobsite is the construction loan</title>
-		<link>https://www.housingwire.com/articles/construction-loan-carry-costs/</link>
-					<comments>https://www.housingwire.com/articles/construction-loan-carry-costs/#respond</comments>
-		
-		<dc:creator><![CDATA[Richard Osika]]></dc:creator>
-		<pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
-				<category><![CDATA[Contributors]]></category>
-		<category><![CDATA[Opinion]]></category>
-		<category><![CDATA[homebuilder]]></category>
-		<category><![CDATA[HWmember]]></category>
-		<category><![CDATA[Multifamily Housing]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=614876</guid>
-
-					<description><![CDATA[<p>Once the shovel hits the ground, interest accrues on every dollar drawn; a few practical changes between lenders and builders can shorten the carry without adding risk</p>]]></description>
-		
-					<wfw:commentRss>https://www.housingwire.com/articles/construction-loan-carry-costs/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">614876</post-id>	</item>
-		<item>
-		<title>Fannie&#8217;s Jan. 18 AI deadline isn&#8217;t about models. It&#8217;s about who is allowed to act.</title>
-		<link>https://www.housingwire.com/articles/fannie-ai-authority-deadline/</link>
-					<comments>https://www.housingwire.com/articles/fannie-ai-authority-deadline/#respond</comments>
-		
-		<dc:creator><![CDATA[Michael Oiknine]]></dc:creator>
-		<pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
-				<category><![CDATA[Contributors]]></category>
-		<category><![CDATA[Mortgage]]></category>
-		<category><![CDATA[Opinion]]></category>
-		<category><![CDATA[Technology]]></category>
-		<category><![CDATA[Artificial Intelligence]]></category>
-		<category><![CDATA[HWmember]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=614886</guid>
-
-					<description><![CDATA[<p>New rules add 36-hour incident notice, insurance and annual officer attestation for AI-enabled actions</p>]]></description>
-		
-					<wfw:commentRss>https://www.housingwire.com/articles/fannie-ai-authority-deadline/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">614886</post-id>	</item>
-		<item>
-		<title>2027 homebuilding outlook survey: Flat demand, tighter margins</title>
-		<link>https://www.housingwire.com/articles/2027-homebuilding-outlook-margins/</link>
-					<comments>https://www.housingwire.com/articles/2027-homebuilding-outlook-margins/#respond</comments>
-		
-		<dc:creator><![CDATA[HW Media Content Studio]]></dc:creator>
-		<pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
-				<category><![CDATA[Leadership]]></category>
-		<category><![CDATA[The Builder's Daily]]></category>
-		<category><![CDATA[Construction]]></category>
-		<category><![CDATA[Events]]></category>
-		<category><![CDATA[homebuilder]]></category>
-		<category><![CDATA[HWmember]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=615133</guid>
-
-					<description><![CDATA[<p>Builder forecasts for 2027 point to demand similar to 2026, but profitability pressure from incentives, land carry and cost inflation. Outperformance is expected to come from tighter starts discipline, cycle time gains and cost visibility.</p>]]></description>
-		
-					<wfw:commentRss>https://www.housingwire.com/articles/2027-homebuilding-outlook-margins/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">615133</post-id>	</item>
-		<item>
-		<title>How much land should private homebuilders commit to in 2027?</title>
-		<link>https://www.housingwire.com/articles/homebuilder-land-financing-2027/</link>
-					<comments>https://www.housingwire.com/articles/homebuilder-land-financing-2027/#respond</comments>
-		
-		<dc:creator><![CDATA[Builder Advisor Group]]></dc:creator>
-		<pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
-				<category><![CDATA[Land]]></category>
-		<category><![CDATA[Sponsored]]></category>
-		<category><![CDATA[The Builder's Daily]]></category>
-		<category><![CDATA[Builder Advisor Group]]></category>
-		<category><![CDATA[Construction]]></category>
-		<category><![CDATA[homebuilder]]></category>
-		<category><![CDATA[HWmember]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=615696</guid>
-
-					<description><![CDATA[<p>As credit tightens and inventory ties up cash, homebuilder land financing and land banking strategies will shape how builders fund their next communities</p>]]></description>
-		
-					<wfw:commentRss>https://www.housingwire.com/articles/homebuilder-land-financing-2027/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">615696</post-id>	</item>
 	</channel>
 </rss>
