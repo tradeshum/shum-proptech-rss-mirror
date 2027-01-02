@@ -12,7 +12,7 @@
 	<atom:link href="https://www.housingwire.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.housingwire.com/</link>
 	<description>HousingWire is the nation&#039;s most influential source of news and information on housing and mortgage lending.</description>
-	<lastBuildDate>Thu, 31 Dec 2026 16:28:57 +0000</lastBuildDate>
+	<lastBuildDate>Sat, 02 Jan 2027 02:22:15 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,24 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">165477913</site>	<item>
+		<title>Trump attacks Iran: What now for mortgage rates, inflation and oil?</title>
+		<link>https://www.housingwire.com/articles/iran-attacks-rates-inflation/</link>
+					<comments>https://www.housingwire.com/articles/iran-attacks-rates-inflation/#respond</comments>
+		
+		<dc:creator><![CDATA[Logan Mohtashami]]></dc:creator>
+		<pubDate>Sat, 02 Jan 2027 02:19:41 +0000</pubDate>
+				<category><![CDATA[Mortgage Rates]]></category>
+		<category><![CDATA[HWmember]]></category>
+		<guid isPermaLink="false">https://www.housingwire.com/?p=615971</guid>
+
+					<description><![CDATA[<p>The escalation raises the risk for higher rates, but a new Congress may be able to limit the damage</p>]]></description>
+		
+					<wfw:commentRss>https://www.housingwire.com/articles/iran-attacks-rates-inflation/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">615971</post-id>	</item>
+		<item>
 		<title>HousingWire 2027 housing market forecast: Chaotic variables contribute to market instability</title>
 		<link>https://www.housingwire.com/articles/2027-housing-forecast-rates/</link>
 					<comments>https://www.housingwire.com/articles/2027-housing-forecast-rates/#respond</comments>
@@ -224,24 +242,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">615752</post-id>	</item>
-		<item>
-		<title>Consolidation, policy and margins will be the 2027 mortgage story</title>
-		<link>https://www.housingwire.com/articles/2027-mortgage-consolidation/</link>
-					<comments>https://www.housingwire.com/articles/2027-mortgage-consolidation/#respond</comments>
-		
-		<dc:creator><![CDATA[Sarah Wolak]]></dc:creator>
-		<pubDate>Wed, 30 Dec 2026 12:00:00 +0000</pubDate>
-				<category><![CDATA[Mortgage]]></category>
-		<category><![CDATA[FHFA]]></category>
-		<category><![CDATA[HWmember]]></category>
-		<guid isPermaLink="false">https://www.housingwire.com/?p=614799</guid>
-
-					<description><![CDATA[<p>HousingWire traffic in 2026 showed sustained focus on M&amp;A, GSE policy, credit scores and profitability pressure</p>]]></description>
-		
-					<wfw:commentRss>https://www.housingwire.com/articles/2027-mortgage-consolidation/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">614799</post-id>	</item>
 	</channel>
 </rss>
